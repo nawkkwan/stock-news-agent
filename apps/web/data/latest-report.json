@@ -1,48 +1,28 @@
 {
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21T13:33:01+07:00",
-  "status": "ok",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T14:08:03+07:00",
+  "status": "completed_with_errors",
   "notebooklm_url": "https://notebooklm.google.com/",
-  "markdown_report": "# Portfolio News Report - 2026-12-21\n\n## 1. Executive Summary\n\nThe portfolio navigates a complex macro backdrop as the Federal Reserve implements rate increases amid persistent inflation, diverging sharply from political pressure for aggressive rate cuts. Major technology and growth holdings such as Palantir and Microsoft display contrasting momentum, with Palantir extending a strong uptrend despite valuation debates while Microsoft handles defensive positioning and tech sector rallies. Meanwhile, broad market instruments like VOO show stable dividend growth and options activity, while healthcare and international sectors face distinct resistance and trend dynamics.\n\n### Daily Briefing\n\nAs markets open for the week on December 21, 2026, investors digest a flurry of conflicting monetary policy signals. The Federal Reserve has pushed key interest rates higher citing persistent inflation, directly opposing recent political appeals for a massive 300 basis point rate reduction. Despite this divergence between the central bank and growth-oriented stimulus calls, stock index futures climbed overnight following a winning week on Wall Street. Within the portfolio, attention centers on Palantir maintaining robust upside momentum following recent defense wins despite valuation concerns raised by market commentators, and Microsoft advancing technical resilience through cybersecurity and quantum-safe initiatives. Concurrently, VOO highlights a solid annual dividend increase of 9%, anchoring broad market stability, while Google faces internal workforce shifts with AI safety engineering departures and ongoing European tax scrutiny. Healthcare holdings via XLV monitor critical resistance levels near $178.40 as sector-specific M&A speculation builds around peers. Overall, the market balances resilient equity momentum against tighter monetary conditions and ongoing inflation tracking.\n\n### Cross-Portfolio Themes\n\n- Monetary policy divergence influencing broader equity sentiment and index performance.\n- Artificial intelligence integration, security, and talent retention across large-cap technology holdings.\n- Valuation scrutiny across high-momentum growth and defense-linked equities.\n\n## 2. Portfolio Impact Table\n\n| Ticker | Company | Key News | Impact | Time Horizon | Confidence |\n|---|---|---|---|---|---|\n| VOO | Vanguard S&P 500 ETF | VOO announced a December dividend payout of $2.0439, bringing annual dividend growth to 9%, while active options volumes track late-December and future expiry levels. | Steady dividend expansion reinforces the fund's appeal for income-focused equity allocations amidst broader market volatility. | Long term | High |\n| GOOGL | Alphabet Inc. | Alphabet experienced the resignation of a second AI safety engineer this month and faced discussions regarding European income tax figures, while participating in broader overnight tech futures strength. | Personnel shifts within AI safety teams may draw ongoing scrutiny regarding governance, while tax metrics reflect regional compliance costs. | Medium term | Medium |\n| XLV | Health Care Select Sector SPDR Fund | XLV faces technical resistance near $178.40 while broader healthcare headlines highlight developments across major sector components and M&A speculation in related equities. | Rejection at overhead resistance could trigger a consolidation phase toward established support levels. | Medium term | High |\n| VXUS | Vanguard Total International Stock ETF | VXUS remains influenced by global macroeconomic conditions, tokenized ETF market developments, and international equity sentiment. | Broader cross-border sentiment shifts will dictate whether international equities break out of current downtrend parameters. | Long term | Low |\n| PLTR | Palantir Technologies Inc. | Palantir continues to draw intense market debate, balancing recent Pentagon drone AI contract wins and rapid commercial growth against commentary labeling it overvalued or a momentum-driven asset. | Polarized commentary from prominent investors may increase intraday volatility even as fundamental contract wins support upward momentum. | Short term | High |\n| MSFT | Microsoft Corporation | Microsoft advanced initiatives in AI-driven cybersecurity pricing models and accelerated its quantum-safe defense timeline to 2027, riding broader technology sector recovery momentum. | Proposals for compute-priced AI cybersecurity and quantum readiness highlight ongoing product evolution and long-term enterprise positioning. | Long term | High |\n\n## 3. Stock-by-Stock News\n\n### VOO - Vanguard S&P 500 ETF\n\n**News Summary:**\nVOO announced a December dividend payout of $2.0439, bringing annual dividend growth to 9%, while active options volumes track late-December and future expiry levels.\n\n**Possible Impact:**\nSteady dividend expansion reinforces the fund's appeal for income-focused equity allocations amidst broader market volatility.\n\n**Good Points:**\n- Annual dividend growth of 9% demonstrates underlying cash generation of constituent companies.\n- Maintains stable price action near key moving averages.\n\n**Bad Points:**\n- Broader market exposure remains sensitive to ongoing Federal Reserve rate adjustments.\n- MACD remains negative despite a positive signal line cross.\n\n**Valuation Context:**\nNews highlights consistent dividend growth without specific overvaluation or undervaluation flags for the broader index.\n\n**Technical Context:**\nLast close at 670.70 with a sideways trend. RSI is neutral at 52.37, trading near the 20-day EMA (661.66) and 200-day EMA (673.70), with immediate resistance at 671.31 and support at 669.79.\n\n**Relevance:**\nMedium - Reflects core benchmark health and recent distribution updates.\n\n**Alert Tags:**\n- Macro\n- Fund flows\n\n**Why It Matters:**\nPortfolio holdings can move when company-specific or fund-specific headlines affect expectations for growth, valuation, sector sentiment, regulation, liquidity, or macro exposure.\n\n**What To Monitor Next:**\nUpcoming inflation reports and their transmission into Federal Reserve rate decisions.\n\n**Sources:**\n- [VOO Dec 2026 700.000 call (VOO261224C00700000) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiZEFVX3lxTE95djlMNjQ1VndHV2w1dEpPN09sQkhFSkNPWUcxVjdjbnhPdUJwWU1CWFVDSkZvc1BobFB0QkFuZlE1eGRXc3FmQ3VaS0ZVakpkVzVVUXY2ZkJvT2pMVEM4M1h4eWw?oc=5)\n- [VOO Jan 2029 825.000 call (VOO290119C00825000) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pQjVBZUpvNGFjZGtRY1V1eE54Q2hwd2RXR09vSlBodTA3ekU5Y2Z1MWdJd1VUbFJ6UmpSR0s2UVN4dUEzNm9lYjItNzBCLXp1YllhY1NtWmhKMmNneWZfUm53ZFk?oc=5)\n- [VOO Jul 2027 600.000 call (VOO270716C00600000) stock price, news, quote and history - Yahoo Finance Australia](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1panVFZW11M1FoY0ZCTlJWM3VucjQ3UXZEOGMzSl82eDVJeWwxWnZ5Z3Q0NGxZN0RGNGxKN0MteUphd0MyVzZ0NlBlcEJLcGc4VHFGQ012d2ZsaUNrOUdfVDJubm0?oc=5)\n- [$VOO Catalysts hitting monday - Moomoo](https://news.google.com/rss/articles/CBMiigFBVV95cUxOYWtuSGc3amFWQWRSZ0ZkaFVwVTVHUmZUakx5U1A5N0k2QzZLc0pjNWJNV1FjLWNlMDZBRk5Gb1g4WTF5bTdycy1VSmFBd254NElPTk9SWktPb25YOTN5YzlreVRHbnhzVk9aQjJpNGNobFFJMGROdU91emxhZzlpY05zVVpyODVSNWc?oc=5)\n- [VOO Dividend December 2026: $2.0439 Payout as Annual Dividends Rise 9% - EBC Financial Group](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WVFpQRTI5elRGX1BPSmR0WkZEX0NiM3lFVFBpUjFRSjhMVEVRRlBTSHBPR3VzWlowZWk2VW9tb1pXZ194LWpSWXZKc3g1YlczbThkd2xNNUNrTXAwZXZ5eXFR?oc=5)\n- [VOO Dec 2026 630.000 put (VOO261224P00630000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMibEFVX3lxTE5rWEowdE9CN1NVNjJES2VmWTBtVXpiY3pkcjJtZW1XMkhVb1AxSXV3NXlBVW5SeVAtUFZmTXBHZ0dGNGRCekhIN080UGhYWGxfdkxkZFNaSnhvUGRsZ2lYMWtmSEpuNkhUVU1RMA?oc=5)\n- [VOO Jan 2027 705.000 call (VOO270122C00705000) interactive stock chart - Yahoo Finance UK](https://news.google.com/rss/articles/CBMibEFVX3lxTE5HMkFoTWhsTTd2SmdhTl85Z08ybHFMVnQtdEpicFltTjYyU1dFR1ZEazhVNElLdFAtSzVZdGpOa05WOW9oYV9DRzFKcktWUUxfZ1RZTWIxVGRKdjdKSEo4TWtPQlUtT2FsMG1SRA?oc=5)\n- [If Another Stock Market Crash Arrives, History Says What the First Year After the Bottom Looks Like - The Motley Fool](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZHVPZWJUSmdwNkhxaTN6SlhFeUZLcVdiZ1NNeHVGSDk2VGZULWJJdG03cEt1b3BLcXE2N1AzMTJlR251N3kwUEZmbXlGZGFHMjdrb0I1R0JXTGxoYTVMU2NRdnJOVHZMWVpVaHl3WVJOU1hjSmdncVdxajB6TTBPWVUweDNnNmlTY1hybFRFY2RVVm1vM3A2VGs5YmxkLTdjVEYxQUJZTzJNdFloX18zOThNdWVRdVRiZ2J3dFUwcno5MVJMOXJHM0tsZUlqWEdOYU9RRUhoYTA?oc=5)\n\n### GOOGL - Alphabet Inc.\n\n**News Summary:**\nAlphabet experienced the resignation of a second AI safety engineer this month and faced discussions regarding European income tax figures, while participating in broader overnight tech futures strength.\n\n**Possible Impact:**\nPersonnel shifts within AI safety teams may draw ongoing scrutiny regarding governance, while tax metrics reflect regional compliance costs.\n\n**Good Points:**\n- Participating in broader Nasdaq and S&P 500 pre-market tech strength.\n- Neutral RSI indicates balanced near-term momentum.\n\n**Bad Points:**\n- Continuous departure of specialized AI safety talent could impact public relations and internal development narratives.\n- Long-term trend remains weak relative to its 200-day EMA.\n\n**Valuation Context:**\nNews coverage centers on corporate tax payments and talent turnover rather than direct valuation multiples.\n\n**Technical Context:**\nLast close at 282.49 in a weak trend. RSI reads 49.48, sitting below the 50-day (294.80) and 200-day (321.61) EMAs, with immediate support at 282.35 and resistance at 282.54.\n\n**Relevance:**\nMedium - Captures internal AI engineering turnover and regulatory context.\n\n**Alert Tags:**\n- AI\n- Regulation\n- Macro\n\n**Why It Matters:**\nPortfolio holdings can move when company-specific or fund-specific headlines affect expectations for growth, valuation, sector sentiment, regulation, liquidity, or macro exposure.\n\n**What To Monitor Next:**\nAI team stability, regulatory developments in Europe, and overall tech sector momentum.\n\n**Sources:**\n- [GOOGL Dec 2026 355.000 call (GOOGL261223C00355000) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LQXRRRmVpUlNnUWw2X2FjQXFhLUFjVDQ1anpkbTM2bHZ6dUxNSGw5VWZaWEZObjhSY2dmLWtrdFJtMlhHRG9ZeDNFZ3RweWxnbC1Tck9uZk5kcGhIblJCaGxaa2p4Rkk?oc=5)\n- [Google loses second AI safety engineer this month as Neel Nanda resigns - Seeking Alpha](https://news.google.com/rss/articles/CBMirgFBVV95cUxOV2pmODBHb3VxSUcwSndEaVdJOVlQSHJGUnZMWWdtYnFPdHBpSW5wc0tWTG85eVItdVdoaHVSSHowTVZlZ1F4YkF0Q3ZXYWVwVWg2RjhNdXpLWmNTVFJHN0xZbUUzR2taU05QWnZoOHZSMHl3UlVRcE03WFRqYXk0N1JQSmtvbW85bHVDQnQ5SlNZd2s3Y0tZY2dGNW1sTnJjSlowRE1lQ0tKSmxxcnc?oc=5)\n- [GOOGL: Alphabet Paid Only $362M EU Income Tax in 2025 - GuruFocus](https://news.google.com/rss/articles/CBMilAFBVV95cUxOOE5EaFdVSkVEc2JwLVVBVkQ2UUh5bUZBS2MwbUFQdUE2OEdCR1pwRklIeFRxZDYza0VERjUxWWk4Q3JYOHlZYnhhVDh0UFE0UkpZVjYwd04zc0o0R0dFUWpadHk4UFVEeklEM3ctS2hwWmFJZ1BpV2dkSXhYd0dyZTFfVHhlZHZkQUFYNmp4S0dXMFkx?oc=5)\n- [Dow Futures Slip, S&P 500, Nasdaq Futures Climb Overnight After Winning Week On Wall Street — ANT, META, GOOGL, AMZN Stocks In Focus - Yahoo Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxNVjBuV21FWHJzM3p6ZGJDZjlUQ3NFVllHRUJGT0R5emhtZURJTlVsRjViWmkyNkZzN2RsREdaLWEzRDJueWpYbEhLbm1LSl96ZS12YlBfY1Q3WDJuRkhoZGpURzBxQmxzbURfd0NUNmc1TE1OWDNNeDV0Ymp4TDljSEs5d2RqWExCT1RTa1hiZXk?oc=5)\n- [GOOGL Dec 2026 260.000 put (GOOGL261221P00260000) stock price, news, quote and history - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1Z0tUQllpTzl5cUxmbHRkT0xJSnUwb2I1M24wZHk2UUxGMDNoVXNpcUxLOEpPNUxKSzRGYmZ0NEI3ckNiUXE0OHFKdFF0dmk2OUN3cGZqR0JlQmRFVDhLMXpTRVlmSkE?oc=5)\n- [GOOGL Dec 2026 322.500 call (GOOGL261221C00322500) stock price, news, quote and history - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SYzNRQ2dLcGVMd05OT3d0QUR2LWV3OTNHYjBlLUtveDZiN0hzei12X2xUX0JEVzhBcFRBWnRzNTFGUmQ5UU1iWWxCbVZVdm12V3VJS0FjTzkxTENOZFR3TUZOOEkwVms?oc=5)\n- [GOOGL Dec 2026 295.000 put (GOOGL261221P00295000) stock price, news, quote and history - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NOU92SWZXVUZzYXRCZVhLcmNwTWZnUG1CS0ZXMUlNcUhvMTBiSkxNNjBDeVBIV1B1T1RjaVd5Q09CbmFhaVhxbWQwX1pFZnNJOEU2OS1oVXM0Z0FCcG9EZnFYb2h3S3M?oc=5)\n- [GOOGL Dec 2026 265.000 call (GOOGL261221C00265000) stock price, news, quote and history - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yRWJ6aUpsMDhoWDgwb09EOFZXM2d4TjlEMTByWmM4WER0eDg5M3BqTDJRYkJfT1dBbW5ROGJZWkJNXzhOYVJXQV96WTY1cTcta0lFNndDR1d5WTRsN1VTaHFPX2UwYVU?oc=5)\n\n### XLV - Health Care Select Sector SPDR Fund\n\n**News Summary:**\nXLV faces technical resistance near $178.40 while broader healthcare headlines highlight developments across major sector components and M&A speculation in related equities.\n\n**Possible Impact:**\nRejection at overhead resistance could trigger a consolidation phase toward established support levels.\n\n**Good Points:**\n- Trading comfortably above its 200-day EMA (167.58), reflecting a solid structural foundation.\n- Active sector-level catalysts and buyout speculation in peer names keep investor interest high.\n\n**Bad Points:**\n- Recent price action was rejected at the $178.40 resistance level.\n- RSI at 43.10 suggests softer short-term momentum.\n\n**Valuation Context:**\nNews points to technical boundaries and sector sentiment without explicit valuation claims.\n\n**Technical Context:**\nLast close at 178.04 in a sideways/mixed trend. RSI is 43.10 with MACD below its signal line, showing immediate resistance at 178.40 and support at 177.46.\n\n**Relevance:**\nMedium - Provides clear technical resistance levels and sector headline tracking.\n\n**Alert Tags:**\n- M&A\n- Macro\n\n**Why It Matters:**\nPortfolio holdings can move when company-specific or fund-specific headlines affect expectations for growth, valuation, sector sentiment, regulation, liquidity, or macro exposure.\n\n**What To Monitor Next:**\nDefense of the $167.25-$177.46 support zones and broader healthcare regulatory headlines.\n\n**Sources:**\n- [XLV Dec 2026 176.000 put (XLV261224P00176000) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JVDhHd1gxQUstUDBKcDc3dUxiRGkxR0M2dFpXQzc4M2p1TUo5QkNkUzNDYmFSQzlMVnBfb3lUQnBuaWdzM3NaRkZSbDhuM1MwSVpGRVlYaDh4MHNMRVExcDg2d3c?oc=5)\n- [XLV Jan 2027 189.000 call (XLV270129C00189000) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1LTRLWExaX2hzSXl1cFdVbXRtVWJ2TmJsLU45T0hEZ1cyOEhoeUUydkxZTzZ2WE9wMWdZX3V6RGE2X084eVZuTnFuTl9LeDNTb3pDWG5obXktSWJqX1BNcGRxb08?oc=5)\n- [XLV Rejected at $178.40 Resistance, $167.25 Support Next - Stock Traders Daily](https://news.google.com/rss/articles/CBMivwFBVV95cUxOVl9ETHVOWFhaREJBZGVfQVQxbGxKd2pQblRWNGhfeWRFN05yU1RjOUlOWWJ1THlKaG91ZXo0UW1tcUE1V2o1RzUzMnpuMms0elktSHZsM0NMNERqelFWY196cFp6czEtSFBaT19vYzhDb2NvU2pLNlhNdXZCMHZacjg4OTJsRDdfZ0NVWlJMcm45T1hxRzg5R3pGWG5yYk9wbnU2T3VramoxSFkteUFwRFI0encwdHVnWVBBVlEzQQ?oc=5)\n- [Notable healthcare headlines for the week: UnitedHealth, Boston Scientific and Eli Lilly in focus - TradingView](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZmdhcXh2dlloeWJ4OHZEU2lQdGhzRm5yVzFMOFpEV09hSklUOWxqSnJKVFg5WS1xaTcwemRWNlpITTNxTjEtZ2ZkWFl1dXhRQkNnZjREampDUVI3cmZpQ05mUkgxeU95bF81elVhUXAwc0tqQndEQUJJU1VrQ21Ma09nN2xCODJIdTVtYXY2aThuUE9qc3ZHSHk0UlZIMndrMDJIRFZYcmVFYVJkcmYyU0ZjWUdZMlM5VzNQbl9TVHZEaTVuaFVvVGlyWGpGR0lPWjE4VlhZZG9TVXZWM19PR01JRmFWaG03RVpQWWsycw?oc=5)\n- [XLV Mar 2027 120.000 put (XLV270319P00120000) Interactive Stock Chart - Yahoo Finance](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XZzU4eGJjYWtMSTlGeUpxX3g0RGdpN3ZWYWxZTXNoeFBpZXpBWXlsellxRmpjbmtBaFg0NnZhRmhPSDZ5eS1GNDBKTG1YU3BfM0QwWXpsUW8zS3ZiVkZhcENkQjBCTmdt?oc=5)\n- [VKTX Stock Rallies 28% In Four Sessions As Buyout Speculation Builds – Here’s Why AbbVie’s Flight Trail Has Viking Traders Watching - Stocktwits](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNnNSTjB2ekhsTE9kR3h6clMxNjBWODIzQTQzZVhBOUFSX2UtRDlDemNEYjNrR3QwZ1pSaDdabFVON1RVRldPdXJCSjFKYmlkUTg3ZVNBMll0US1aMDZCbHI3Z1pwNXMtUno4OE43WUhQUEp6VnlBZlZkX25NSU4zUEN0ZjZpNkFYNmp6SExQdzJJT2FWejRWZ2x1R2VadC1kVDdkb2lQam51ZERvS05YLVRlOUFJY2J1REZiZFdJMHdwM0IyVldPT2JkVXlKOTFiQlAw?oc=5)\n- [XLV Jan 2027 189.000 put (XLV270122P00189000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMibEFVX3lxTE5FUFlOMC1iTVZFOHBVcEd6bkh4cmIxN3daUGg5N1dDRUVMTnB1SWNUTFBqMUpCWDI3VzJXMU9TT1ZHcmFqQUpQUDhlRHl3UmxXU1dNY0wwUHY3ZTViNXI0eFl2d2JGbEtpM2kxSw?oc=5)\n- [XLV Dec 2026 193.000 call (XLV261224C00193000) interactive stock chart - Yahoo Finance Australia](https://news.google.com/rss/articles/CBMibEFVX3lxTFBXZ1VPNDZGUnBCLW4ySGZfYXdGTC1DY0RndGhaWVN6ZGZBb2ExZzNkX2dwWWc4cWpwQ2JGQ0Z2NHZPVVRJRU5GYTU2TWw2ZU03cFJEZWo0NVYwUHhjUlNXekkwbEJqZWl0bGwzZA?oc=5)\n\n### VXUS - Vanguard Total International Stock ETF\n\n**News Summary:**\nVXUS remains influenced by global macroeconomic conditions, tokenized ETF market developments, and international equity sentiment.\n\n**Possible Impact:**\nBroader cross-border sentiment shifts will dictate whether international equities break out of current downtrend parameters.\n\n**Good Points:**\n- RSI sits in a neutral zone at 44.63.\n- Broader global market stability helps anchor international allocations.\n\n**Bad Points:**\n- Trading below both the 50-day (79.29) and 200-day (80.38) EMAs.\n- MACD remains below its signal line indicating persistent downward momentum.\n\n**Valuation Context:**\nNo specific valuation metrics or earnings updates were reported in the current news cycle.\n\n**Technical Context:**\nLast close at 76.92 in a downtrend. RSI is 44.63, with immediate support located at 76.61 and resistance at 77.00.\n\n**Relevance:**\nLow - News input is minimal and largely peripheral, lacking direct company catalysts.\n\n**Alert Tags:**\n- Macro\n\n**Why It Matters:**\nPortfolio holdings can move when company-specific or fund-specific headlines affect expectations for growth, valuation, sector sentiment, regulation, liquidity, or macro exposure.\n\n**What To Monitor Next:**\nInternational macroeconomic data releases and currency fluctuations affecting global indices.\n\n**Sources:**\n- [Top Tokenized ETFs by Market Cap - Coingecko](https://news.google.com/rss/articles/CBMiSEFVX3lxTE0zWFpsQ0xndFBVeFkxakVrWDVZUFpwNmRSdk9jLWQ3WTlUYXhBOWtnTjE1RXhaN0xPMEQyZGFfd1pRVTlYOF9hZg?oc=5)\n\n### PLTR - Palantir Technologies Inc.\n\n**News Summary:**\nPalantir continues to draw intense market debate, balancing recent Pentagon drone AI contract wins and rapid commercial growth against commentary labeling it overvalued or a momentum-driven asset.\n\n**Possible Impact:**\nPolarized commentary from prominent investors may increase intraday volatility even as fundamental contract wins support upward momentum.\n\n**Good Points:**\n- Strong fundamental metrics including recent revenue growth and high U.S. commercial adoption.\n- Solid uptrend with MACD well above the signal line.\n\n**Bad Points:**\n- External commentary warns of potential overvaluation relative to traditional metrics.\n- Elevated RSI near 67.60 approaches overbought territory, increasing susceptibility to short-term pullbacks.\n\n**Valuation Context:**\nExternal commentary suggests the stock could be significantly overvalued despite strong operating performance and recent defense wins.\n\n**Technical Context:**\nLast close at 204.26 in an uptrend. RSI is 67.60, with support at 200.50 and resistance at 208.67.\n\n**Relevance:**\nHigh - High visibility due to contrasting fundamental growth metrics and cautionary valuation warnings.\n\n**Alert Tags:**\n- AI\n- Fund flows\n\n**Why It Matters:**\nPortfolio holdings can move when company-specific or fund-specific headlines affect expectations for growth, valuation, sector sentiment, regulation, liquidity, or macro exposure.\n\n**What To Monitor Next:**\nContinuation of institutional contract announcements and reaction around key psychological resistance levels.\n\n**Sources:**\n- [Palantir (PLTR) Stock Could Be 30% Overvalued Despite Pentagon Drone AI Win - Simply Wall St](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPT2ZrNDdoaG5IcExuWVJIbEEzSGNQd0tUb0NLcXp6cWNKeGRQY3Q3ZktMODRWQUFlYkV0QlZEazR0NVg2el94ckJoZVE4RXVJV3lyVExJY3lnUUZ3T0l6bEZMR21JSFRETzhiWU50Rnc4Wk83Um93OUpJVFJJM0JXdjFhN3VJbFZtZGVqTmRKVzR4dzNiOGFRTWxQVHN6TWJaTUxzVHRBSTRrUWVVRkZ6dkwtQmN4SFhHby1rNDlocHVNMHlKemNDWnE1RmZITU5WZzZJUjFn0gHbAUFVX3lxTE9BTk5jck1OX3dfWHBRdTlicmFNZ0tzZS1pRkxKQzNQbXZtc2J3UjRoMnZ6ZUM5RHJXZzFWVHF3RnFfekR1Wk1ldEdrOUdnbGRFQkhkQzVtY0JkQWFvMWZvN3h4ZkZsbXE1c3dYY3VucmIxR1Q1TENIeExvZm9qTHdXRzJUZFNtWFl5ZFo1Vi0xV3ExMDMxNjVVeUZxVmJ4R3d4YVNGQzZDTWw0Mm9kUnRYQkowRTIyajRPNXQ1MC1nREZ5VkdHTmxKN3pUdnFzejhqUi1JWHE1cDVUMA?oc=5)\n- [PLTR Dec 2026 125.000 call (PLTR261224C00125000) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CVUFoLXlld1p1ZU1KSGcydTlqX0ozeE9YYVQ4WUsteHBOVnhBTHlwblVsVS10QW92eG9vaDJBdkdCblFmeTBwa081bEYzQVRrNzdmcE9EQ2M0V2x1c0IzTlJTSjVFZw?oc=5)\n- [Michael Burry Calls PLTR A ‘Bubble Stock With A Cult Following’ — Eyes The ‘Other Side’ Of Cathie Wood’s NVDA Sale - Stocktwits](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYkZFb2g3aDhueDdjemdkb19heW8yWHAxT0JtRnNDOVVyMmFsWEItS2lGTjQySWxURFVRb1FjejVFRGplQVJHMWRnVS1IaXlJNU50V3FRVjcyOUtLVENpR3BfWFhhWXBoX2UtbEFla3kzbE9OcklWSm5KZkZwTGtja0p0T2kzdDNYVy04dC1Icmd6cGxZQUlleklBdDVGMV9RTkxWYXhsQmpZc0FlM3Y2ZE0tY3BkVTR6dUhUWktSTjNZRjdDdXc0XzR4c3p2R243S2hUQ1JDU204SFE?oc=5)\n- [A $21 Gain on a $2 Stock: Inside the Rare 'Spiffy-Pop' Only Long-Term Investors See - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE1DdTVtbzNpUkw0NkplYlJ2ZTVoVmtvOXJjTlJfanJXRHR1bEs1YmR1ZWNnRnNRRjIxLU1JbUxWbFdtTXZZVHpzVWY0bVVHRURPcEZfM1JwMUZKaFVzaWZLQUs0Wm0telFCNzNDbDFRQVltNHFFcGc?oc=5)\n- [Nasdaq 100 Sees Best Day In Nearly A Month As AI Rout Cools — AMZN, BE, CRWV, AAPL, PLTR In Focus - Stocktwits](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRXpISTBFQ19XY2xqVnJlWHNhNkRESFVjcVBiM3JMVFl1aElHdHFDUThnVUNhVGJZcm5mdEYtWElOcHp2V2ZGaU9iWXczS2xQNFZtZVMzd0RqOEh5Y2VZMnBwWFdGUVVONmRTSzY0STFhcW9URE9fdkx2UUFqcGYyRHdwVl9iYVJQRUpvZ0lYcmxrTHZ6VFM2VWFCaUpHUjJXYkVfUzMwQlQzUGF3UFdRaUpJdENXSFE5NmdBbl9MZjl0MlZGeDAwSGtIVGlkenNSMnRrTjVpRzhOZEFjRnBtXzgyaERxbmUwakMw?oc=5)\n- [Palantir Q2 2026: Revenue $1.935B (+93%), U.S. Commercial Surge 149%, Rule of 40 Reaches 155%, Stock Extends Breakout - TradingKey](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPWTc5YmZsSUtnQkZLNTYwNVFJSkh2R0tRMTRCanpxSXVaenQ2V1o4MTNRaXNtZkh3ZU9tMDA0STdzaEdXeHNHeThCZjNBckFrQzZ1R0RsWTJJd3l2Y05PYWRMUWZkU3FrdEdRLUc2Qi11Q19HeG5yeFl3bkJhZDB5TWRLbktZZFZxd2wya2s5Z1VOQWFrbjRpUWpRbHltVFlVODdYTGM1YnY5V0xHdHpISW16LUdNVnQxM2ZYRkd0TWUzaGtJMVFOX2gyMDlWaUZXdVdQSURubFpkY3RvYkhxcXd3UDh6VldRT2hZVHFpdTQ0a3lUdGVCV2t6UXI?oc=5)\n- [PLTR Jun 2028 15.000 call (PLTR280616C00015000) interactive stock chart - Yahoo Finance UK](https://news.google.com/rss/articles/CBMibkFVX3lxTE4yWlJzSmJ1VmpfZ3dGQmFFMGlPbHhRQ2ZHYnp2VzZEeVBWTU5JQXNFeU1YQlpRVmt1TnhUd051WUR5ckhjb3MyU0xXc0hJU2JXT0hJa3lqN2MtYkI5d1FFREdDblp2anR0TUgyTGJn?oc=5)\n- [If a Market Crash Is Coming in 2027, Here Are 5 Stocks I'm Loading Up On - Nasdaq](https://news.google.com/rss/articles/CBMikgFBVV95cUxQZlNhTGtKWEdDXzBuTzNnOWJDWjlOdEh3MzEtUURMY3E4YWM4N08yemZSRHZObDA4ZVZlNjktSUtFbTNhMUNpTnhLWlJVLTFlaUhFVjhPTUpVOW1Lc21ZLXkwYld6elFQVXc1TjJxUGlEUWp4MzJjckdnRG9PeXdNcTdyNl94dWlvaEJCYmU2SmdMQQ?oc=5)\n\n### MSFT - Microsoft Corporation\n\n**News Summary:**\nMicrosoft advanced initiatives in AI-driven cybersecurity pricing models and accelerated its quantum-safe defense timeline to 2027, riding broader technology sector recovery momentum.\n\n**Possible Impact:**\nProposals for compute-priced AI cybersecurity and quantum readiness highlight ongoing product evolution and long-term enterprise positioning.\n\n**Good Points:**\n- Proactive leadership in advanced cybersecurity and quantum-safe defense timelines.\n- Participating in broader tech sector rallies.\n\n**Bad Points:**\n- Trading below its 20-day (460.58) and 50-day (482.89) EMAs.\n- MACD remains negative, indicating that broader momentum has not fully recovered.\n\n**Valuation Context:**\nNews highlights strategic technological rollouts and analyst price discussions rather than standalone valuation ratios.\n\n**Technical Context:**\nLast close at 452.15 in a sideways/mixed trend. RSI is 43.23, with support at 450.00 and resistance at 457.89.\n\n**Relevance:**\nMedium - Provides strategic product updates regarding AI security and quantum defense timelines.\n\n**Alert Tags:**\n- AI\n- Guidance\n\n**Why It Matters:**\nPortfolio holdings can move when company-specific or fund-specific headlines affect expectations for growth, valuation, sector sentiment, regulation, liquidity, or macro exposure.\n\n**What To Monitor Next:**\nAdoption rates for new AI-driven cybersecurity offerings and enterprise cloud spending metrics.\n\n**Sources:**\n- [Why Is Microsoft Stock Up? MSFT Rises 2.9% as Tech Rallies (Dec 18) - Gotrade](https://news.google.com/rss/articles/CBMihAFBVV95cUxOU1VzNkJ1SUUtV24tSXgtd1N4Q3VrX25sNzdaVHEwOUdSQkliV1RQSjktUmJxUi0yUTF0SGt0VU9EcnJtRUZmQlVuVUxfRUF4V3liLXlLdUE0M0dlU2UySnY2U1JHMVB2WW1uNnU1aUV4MHFFcG9rVHNzSGxHaVV3Q0d0WHc?oc=5)\n- [MSFT Dec 2026 490.000 call (MSFT261228C00490000) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5ZTRTYV9uNFBtNUZzakxadEpQV2ZjVG9GZUxUMVI1emlYOFlFWHl5QVdVXzJjQUdRS0lPbzRkanh1OExOMFJmaVpmaTd2VEVyNlprQ2N2djhveVdUcUg3T05PY3JTQQ?oc=5)\n- [MSFT Stock Down 19%: Citi $650, OpenAI & $33B News - theoptimist.news](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CTDNBQVlRWmVTbmJqcnpZVHVrTEdMRm1Kc0FwV3g1U3JXcWZ0N1JWZk1NZGVVTVBwYnNSMG44d1VkYUd5M0pwVGN1eHpFOEhSR2lkRnliemZ5SXRhaW9vNUxyUGVkazg?oc=5)\n- [MSFT: Nadella Proposes AI-Driven Cyber Defense Priced by Compute - GuruFocus](https://news.google.com/rss/articles/CBMiowFBVV95cUxNVjU5WnRael9iRXcwb2RfVFF4MzZyTndJRHV1MERva2hjWVQ2eFlXcHJJbTNoZzFYYlZ6T2pxT1NlTkVTc055Sk9tcHR0bkZhd3dZd3N4dEF4OUlFaVk3a25kUmlBN211UjVhSnh1c1kySURhTGtzY21FdVlvd01lOTFiR1M4dExiS0VUNEQwQ2tKRnNTRjZqaDBzVU10Qkd5ZUdV?oc=5)\n- [MSFT Dec 2026 420.000 put (MSFT261223P00420000) stock price, news, quote and history - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Pbm1QRHJXQmlDSy1iV19DQW53RGRiWjk2eTRlcTVlcy1ESHFfSjhPZDltQ1NNaDFsMWxmTFI4Ymh0SHFDVFp1VHllTGM0OG5lSEtlNDNndWtTVWREbTJ6c3liTERIdw?oc=5)\n- [MSFT: Microsoft Accelerates Quantum-Safe Defense Timeline to 2027 - GuruFocus](https://news.google.com/rss/articles/CBMipAFBVV95cUxPUzVHRVFIRy1iZktsSzZOMHRYSzVXV0tvTTlkcmF3QWlnTWFMcHlOQ3BTYnVzcDdzaS1LYU0tN1BHUTljR1lyVC0ybHc5WlA2MnlVZVp3dnB0X3RMQVVpRVdLbnhwTUhzczZtMHdoUXJIay13Y2FSQlhnU0VkclhRcnBtOWZzVTRobll3S0xmREMxbnpHeHBxUG1CaDVMMEtiN3pXUg?oc=5)\n- [MSFT Dec 2026 360.000 call (MSFT261221C00360000) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQX2MxY3RJaWN2Y0prWFkxLWNDNXgyTkcyd0hWeHJlM2EwLTJ1SkpyMWJFYXNoYnAtcmJvY2ctOWNuT2RhcG0ybVBMcGVYWnFrWDJVOEFzakxoVTYxSXZNdGdCOE5wZw?oc=5)\n- [MSFT Nov 2027 515.000 call (MSFT271119C00515000) stock price, news, quote and history - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GNmotS2t1LWo5UF9Fb3dGTVJ1ejM2dDRYNmhJS3JRSWZFVVRWTEctTm1pQk1KSEF1d3F6SktvekhSLWRDUEVja3g2dUphNDdTaGc4UFI2X3EtblVmUjFLcF8xN2NrUQ?oc=5)\n\n\n## 4. Macro & Market Overview\n\nThe macroeconomic landscape is defined by a clash between Federal Reserve monetary tightening in response to sticky inflation and external pressures from political figures urging sharp rate cuts. Bond markets remain at odds with official central bank signals as participants weigh the probability of additional tightening cycles against broader economic growth impacts.\n\n### Market Context\n\n- Markets price in expectations around upcoming inflation releases and potential Federal Reserve policy paths.\n- US bond market yields and pricing reflect ongoing tension with central bank guidance.\n- Technology sector indices experience relief rallies following cooling concerns over AI-related rotations.\n\n## 5. Risk Alerts\n\n- Federal Reserve rate hikes contrasting with aggressive easing expectations.\n- Elevated valuation discussions on high-flying momentum assets like Palantir.\n- This is decision support, not financial advice.\n- The report does not recommend buying, selling, holding, or trading.\n\n## 6. Read More\n\n- [VOO - VOO Dividend December 2026: $2.0439 Payout as Annual Dividends Rise 9%](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WVFpQRTI5elRGX1BPSmR0WkZEX0NiM3lFVFBpUjFRSjhMVEVRRlBTSHBPR3VzWlowZWk2VW9tb1pXZ194LWpSWXZKc3g1YlczbThkd2xNNUNrTXAwZXZ5eXFR?oc=5) | EBC Financial Group | Provides concrete data on index-level dividend growth and payout metrics.\n- [PLTR - Palantir (PLTR) Stock Could Be 30% Overvalued Despite Pentagon Drone AI Win](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPT2ZrNDdoaG5IcExuWVJIbEEzSGNQd0tUb0NLcXp6cWNKeGRQY3Q3ZktMODRWQUFlYkV0QlZEazR0NVg2el94ckJoZVE4RXVJV3lyVExJY3lnUUZ3T0l6bEZMR21JSFRETzhiWU50Rnc4Wk83Um93OUpJVFJJM0JXdjFhN3VJbFZtZGVqTmRKVzR4dzNiOGFRTWxQVHN6TWJaTUxzVHRBSTRrUWVVRkZ6dkwtQmN4SFHHby1rNDlocHVNMHlKemNDWnE1RmZITU5WZzZJUjFn0gHbAUFVX3lxTE9BTk5jck1OX3dfWHBRdTlicmFNZ0tzZS1pRkxKQzNQbXZtc2J3UjRoMnZ6ZUM5RHJXZzFWVHF3RnFfekR1Wk1ldEdrOUdnbGRFQkhkQzVtY0JkQWFvMWZvN3h4ZkZsbXE1c3dYY3VucmIxR1Q1TENIeExvZm9qTHdXRzJUZFNtWFl5ZFo1Vi0xV3ExMDMxNjVVeUZxVmJ4R3d4YVNGQzZDTWw0Mm9kUnRYQkowRTIyajRPNXQ1MC1nREZ5VkdHTmxKN3pUdnFzejhqUi1JWHE1cDVUMA?oc=5) | Simply Wall St | Outlines fundamental valuation counterweights against recent contract catalysts.\n\n## 7. Stocks With No Important News Today\n\n- Every configured stock had at least one matching RSS headline.\n\n## 8. Notes / Errors\n\n- None.",
+  "markdown_report": "# Portfolio News Report - 2026-12-22\n\n## 1. Executive Summary\n\nOpenAI API key was not found, so this report used the basic non-AI fallback. It lists recent RSS headlines and source links without making recommendations.\n\n## 2. Portfolio Impact Table\n\n| Ticker | Company | Key News | Impact | Time Horizon | Confidence |\n|---|---|---|---|---|---|\n| VOO | Vanguard S&P 500 ETF | VOO Dec 2026 717.500 put (VOO261224P00717500) Stock Price, News, Quote & History - Yahoo! Finance Canada; VOO Feb 2027 715.000 put (VOO270219P00715000) Stock Price, News, Quote & History - Yahoo! Finance Canada; VOO Jan 2027 685.000 put (VOO270108P00685000) Stock Price, News, Quote & History - Yahoo! Finance Canada | News-only summary; impact needs review. | Short to medium term | Low |\n| GOOGL | Alphabet Inc. | GOOGL Dec 2026 302.500 put (GOOGL261216P00302500) stock price, news, quote and history - Yahoo Finance UK; Why Alphabet (GOOGL) Stock Is Up Today: New Gemini Helium Model - GuruFocus; Why Is Google Stock Rising in Premarket Trading Today, December 21? - TipRanks | News-only summary; impact needs review. | Short to medium term | Low |\n| XLV | Health Care Select Sector SPDR Fund | UnitedHealth Fell Most In 4 Of XLV’s 8 Falls - Trefis; XLV Jan 2027 182.000 call (XLV270129C00182000) stock price, news, quote and history - Yahoo Finance UK; XLV Dec 2026 177.500 call (XLV261224C00177500) Stock Price, News, Quote & History - Yahoo! Finance Canada | News-only summary; impact needs review. | Short to medium term | Low |\n| VXUS | Vanguard Total International Stock ETF | VXUS Vs VTI: Foreign Stocks Led, Then Lagged - Yahoo Finance; VXUS Offers Global Diversification as US Stocks Maintain Their Lead - Peradaban.id; VXUS Trails US Stocks as Investors Weigh Global Diversification - cwibc.co.id | News-only summary; impact needs review. | Short to medium term | Low |\n| PLTR | Palantir Technologies Inc. | Why Is Palantir Technologies (PLTR) Being Seen As A Top AI Stock For 2027? - Yahoo Finance; Why is Palantir stock rising today? Alex Karp's comments, FAA contract news and JPMorgan's PLTR price targ - The Economic Times; Palantir Technologies Inc. (PLTR) Stock Forecasts - Yahoo! Finance Canada | News-only summary; impact needs review. | Short to medium term | Low |\n| MSFT | Microsoft Corporation | Microsoft Corporation (MSFT.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada; Microsoft CDR (CAD Hedged)(MSFT) Stock Price Today / Quotes & News - Moomoo; Microsoft, Palantir, Apple among Yorkville Ives favorite stocks for 2027 (MSFT) - Seeking Alpha | News-only summary; impact needs review. | Short to medium term | Low |\n\n## 3. Stock-by-Stock News\n\n### VOO - Vanguard S&P 500 ETF\n\n**News Summary:**\nVOO Dec 2026 717.500 put (VOO261224P00717500) Stock Price, News, Quote & History - Yahoo! Finance Canada; VOO Feb 2027 715.000 put (VOO270219P00715000) Stock Price, News, Quote & History - Yahoo! Finance Canada; VOO Jan 2027 685.000 put (VOO270108P00685000) Stock Price, News, Quote & History - Yahoo! Finance Canada\n\n**Possible Impact:**\nThis non-AI fallback report found related headlines only. Review the linked sources to assess revenue, cost, regulation, demand, sentiment, or competitive implications.\n\n**Why It Matters:**\nPortfolio holdings can move when company-specific headlines affect expectations for growth, margins, regulation, liquidity, or investor sentiment.\n\n**What To Monitor Next:**\nFollow official company announcements, exchange filings, earnings dates, management commentary, analyst coverage, and sector news.\n\n**Sources:**\n- [VOO Dec 2026 717.500 put (VOO261224P00717500) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VWkpWWXFsT1pWNjFjRXFrbjBtN1g4MHRObXlPY3d1WEVYaHkxYURKeXBqOVVBMDhUOWp6alFIc2hYLXAydlExU1ZYRkcwcVpWSTk3X3lfaklNZWhpa1E5T3V2R3g?oc=5)\n- [VOO Feb 2027 715.000 put (VOO270219P00715000) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tX29NOTlCZWV2aW9nQUx3Znh4aktRYTZ1cFVkOWtsb0poWDhVNVZ4N2pON0QyOUhmbkZuV2RDLWNpYzZPb3ZXOFBRa2lFWDREaWNfdXN3cktPV0xBZGtoWmw3eVk?oc=5)\n- [VOO Jan 2027 685.000 put (VOO270108P00685000) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OOVViOS1MbFh4X0NNX3BSdkZ6Y0V6OW55MTVGMjhGV3poX1QwUThIOThidG5mYk5OVEdHelF1aG9VNy05SW54UkdXWnVCczRINng0T2hCbGoxRWZ5Sl90ZWNWMHo?oc=5)\n- [VOO Jan 2027 570.000 put (VOO270129P00570000) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiZEFVX3lxTE54RmtubGcyYklObGVnVnpXeUc4eUdfN0ZQcy1LcGtlSi13WTg5ZzR0NzJhckZCMkUySEpWU0NlQkF5UTVleVRDUktCbzc4Y3A2SHdSVmk3aFBqSndxMG12M2dJUFY?oc=5)\n- [VOO vs. SPY: One Pulled In About $200 Billion in 2026. The Other Got Just $422 Million - 24/7 Wall St.](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMnMzOWVabTdteGdkd0MtRXBLMmlpVDBzMGFZT0JaNXBoT2VJalRXd3YySEN4U2pQOW1sRFdWenpxdUpXcjVhemVlUlRRdEdLTGU0Mm1PSGdsbVNwREhUbENYRGRDMnFDYVBMZFZEMURsbEQ3RE05c2VvSzE5X0lycVFDNTltVlhCUENZRXVsLU1meG1udjVBV3NLU2FLSERrT29zN0FnY2FfZTBFQWFzU3VPYTRIVUM0Vk12SUdvTWQ0VUU?oc=5)\n- [3 Market Risks That Could Define 2027, and an ETF for Each - The Motley Fool](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQXNHcFdjUHh4UUFMYnd3eldaN0w5NGxNSDJJQnM4Y3lrTzc0dWlxa1NHVlc1ZzNTbG5WVDh0Q2UyNndBZml0Mk9sU2RtbXI3MVZwTW14Um1zUFZBdTVfd3kyNHpybmZVY2pkeXh6N3BRRXRNSEItc0JsaGVreWstV2ZpNkFiYWJZQUtZU25lZXVqYzZROWo2Q1owQjFKME83VGthRGdEMA?oc=5)\n- [VOO Jan 2027 605.000 call (VOO270129C00605000) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tNTNJZEpLM0JNdFFSeEdGZTQzYU9rTjhMbzJuUEhkSjdDR3FabWdRLTJyaUxpSExXMGRySnlibTRGUEstUjNBeE1OSVQ5T0QxX2dfa3hjVUpFVlI5UzM2VjVqUDY?oc=5)\n- [VOO Jan 2027 610.000 call (VOO270129C00610000) stock price, news, quote and history - Yahoo Finance Australia](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRdmZKSXVma2dYaVBGRUo1dWl3c1JKeGpRejNqanhhNE83cVB4RDh4RzV4MUUwam1hX0s4VUxKSWJXanljR25ydDg3elBzWGZoNnBTNzF0NDd0RDZBZUxabWFTQjY?oc=5)\n\n### GOOGL - Alphabet Inc.\n\n**News Summary:**\nGOOGL Dec 2026 302.500 put (GOOGL261216P00302500) stock price, news, quote and history - Yahoo Finance UK; Why Alphabet (GOOGL) Stock Is Up Today: New Gemini Helium Model - GuruFocus; Why Is Google Stock Rising in Premarket Trading Today, December 21? - TipRanks\n\n**Possible Impact:**\nThis non-AI fallback report found related headlines only. Review the linked sources to assess revenue, cost, regulation, demand, sentiment, or competitive implications.\n\n**Why It Matters:**\nPortfolio holdings can move when company-specific headlines affect expectations for growth, margins, regulation, liquidity, or investor sentiment.\n\n**What To Monitor Next:**\nFollow official company announcements, exchange filings, earnings dates, management commentary, analyst coverage, and sector news.\n\n**Sources:**\n- [GOOGL Dec 2026 302.500 put (GOOGL261216P00302500) stock price, news, quote and history - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uMGtHSk95TFU1QVowbG9sQjRLSHcxcXNieHNZUjNGTG82OFAwcE1YRXVrR2lGOTRqRnpGZ1drQUIwOEExMXlOQVVWMEVTVWw0Y3ptQ0FNRk0xZUdIbDlkUDNpR1Bpanc?oc=5)\n- [Why Alphabet (GOOGL) Stock Is Up Today: New Gemini Helium Model - GuruFocus](https://news.google.com/rss/articles/CBMioAFBVV95cUxNclNWb21NeXNtMW9yRlpSdWhucTZNQWJSNXdiY1FicnFOVW1iU1ZSNXNwa3hpR0pKeE1OYVdqZDlQb2VyN1hCV2pSSEtta3I3LVhaUVN3cFFJY2dlckZwOWNfM2k2bThCM3VFMnBlT3pyZWdaY1A2Y2sybW94QnFlNVZONm1FNXl2Wm04VTFZRkFtTTVIbFBfLURRN1lwUzhJ?oc=5)\n- [Why Is Google Stock Rising in Premarket Trading Today, December 21? - TipRanks](https://news.google.com/rss/articles/CBMimwFBVV95cUxQYUVmRnhCdEF0OUJVUG45UndUVUpyeWV2cnZnQ3BHYndJU1U4QjRJWHk0OHRSa25DX2pXdlBlTXVXYk53Z1BPU1ZrQy1tZnJJMW1kQlI3TGYwTmFsb052c09zMUFOZzNLSER3X2dVOVktNFkyYlFOYncyZEQtVkNlNWhWWWZzdVdZQkVySnpENmRyVmo2OHFmNWE2Yw?oc=5)\n- [SPY is up 0.7% today, on GOOGL stock price movement - Quiver Quantitative](https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUc3RndYVTY1N2ZBcmhhMEx3Ml9sTVFaNmttQjllMTJUY0ZkQkNmUFktejktbDFOWmpxdGFpRFVWODg1VlgzWFpxTzFIS3VFS0xRbTRnaEZjZk8teFduZTZmUFlqQW5TSGZidG05Q19XTnZ5OEdGalZ1SkkyOU4zODlRWGoxdWtPQnRXRzlzcUZDdw?oc=5)\n- [GOOGL Dec 2026 307.500 call (GOOGL261223C00307500) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZWGlPQUFPdkZlSThIZ2ZqMU5JLXBWekNEZ0E2bnNTeDVoZzdkZkV0Tk9RWk5nS1UwQUllNGxvcHYxSTZnS1F4QlloUl9KXzNFTF9pSmJablo3MVFDZE9jcGxKQWhVT0U?oc=5)\n- [S&P 500 SPX, Nasdaq IXIC, Dow DJI Extend Rally as GOOGL Jumps 4%; SPX Eyes 7,500 - TradingNEWS](https://news.google.com/rss/articles/CBMixAFBVV95cUxOYnFZTzFpVm53alJqY0tyd1BjLVZxSm82RjMzWlM0SzR1QTVTTGQ5OGdSZVJ0WDc2aW95SS1haENSeXRsMWt2MzN6VXdKaGQzemdlblAxdVV0MUVIajhMdzVfSzk2cHZGbEFxMG9qa2NzZzNtVzQ5NTFCYmxaTFVwX1VRQl9RdUpyZVVTSERTcGlBWHk4WmRCYTBBd0JORWUwRUhGWldiN29QOWwwZjRIWlI4TW53S2MtSy05OFFWaUdsZUlf?oc=5)\n- [(GOOGL) Google Tests New AI Search Ads to Boost Revenue - GuruFocus](https://news.google.com/rss/articles/CBMilwFBVV95cUxPcW5kbEdhd0szVmhRWXA2ZFA1MFZvNm9MdzF3NTNWSjI2amMxaDItMDh1NHFfczdVbWFMel9IOVJpT0x0MUVZMmdESUt1RTlyam9wQzJqUGFfR0tmc3JrMGh3RkdUelBqSVVJRTZKTHBqR2YxRWlmUUZLZS1sMGppM2t6bU5VNmhpZWZCR0tCRXVwcHRrbWdr?oc=5)\n- [Alphabet Inc Stock (GOOGL) Moved Up by 4.18% on Dec 21: Facts Behind the Movement - TradingKey](https://news.google.com/rss/articles/CBMijAFBVV95cUxOQTh6aG8zODdYVWNZWThnRUNfOGFPMF9Rb1BIVktTRWxPUjdMcTZkZ2ZGVVllZDFaVzQxcWRvUG5SVmtOb3ZIcWpSWnFMbGtjYy03MXFCaTFzYmhkcWZSdTJxd0VaQW5LUnJ4NkE3bmI1VzE1c0JwdjZ5MzFocjJnSm1CZXczN0owWVM2SQ?oc=5)\n\n### XLV - Health Care Select Sector SPDR Fund\n\n**News Summary:**\nUnitedHealth Fell Most In 4 Of XLV’s 8 Falls - Trefis; XLV Jan 2027 182.000 call (XLV270129C00182000) stock price, news, quote and history - Yahoo Finance UK; XLV Dec 2026 177.500 call (XLV261224C00177500) Stock Price, News, Quote & History - Yahoo! Finance Canada\n\n**Possible Impact:**\nThis non-AI fallback report found related headlines only. Review the linked sources to assess revenue, cost, regulation, demand, sentiment, or competitive implications.\n\n**Why It Matters:**\nPortfolio holdings can move when company-specific headlines affect expectations for growth, margins, regulation, liquidity, or investor sentiment.\n\n**What To Monitor Next:**\nFollow official company announcements, exchange filings, earnings dates, management commentary, analyst coverage, and sector news.\n\n**Sources:**\n- [UnitedHealth Fell Most In 4 Of XLV’s 8 Falls - Trefis](https://news.google.com/rss/articles/CBMiygFBVV95cUxOUHRIMlZSNlpfUmJjRHQ2MlVYVUJzRjhSMEpLR0U2bmZZQ2FrLUxUQm1NOHkxMDZOaDFpNDJ5enBKZUFaZ0lObXlTc3NwM2h1elVUbHVZVUJXUnFSMVBHWVhTU3BOdHAzZ3B6b3RHTTJpaThNejdMdmlBT3M0akgwbkJxSWVqVHkzTm5LZTBRbHZOdVFhMjEyNVlyNDk4Ylpyb0lJZHlfLVVrcUYtb0NNYm5va0xyX3hoRjdZQXMyLVQ0RmtyNXE5SnVR?oc=5)\n- [XLV Jan 2027 182.000 call (XLV270129C00182000) stock price, news, quote and history - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fUzZhdUNmdnUxNEd5dW9waWNxcXJObDc4bUJRRTFGT1hjLXdhTDFoZ010NEJoRGhQMHc1WloydHgzcmJ5OGJidzNnME44Q3hwQXhiYUxOSDhMa2FZNEdGOUItMjU?oc=5)\n- [XLV Dec 2026 177.500 call (XLV261224C00177500) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YTmZlMkJpOXJxSlMzMnhrS2lwbWJ3UlhyWG9jcnJuYjdDc2hNY1BITUpHSnlOdDhuN2xDclJzb19pVG1TT2pXOXdpNVBpUFZqcmRtU1U3d1VGYVFVandRSW5YU3c?oc=5)\n- [XLV Dec 2026 171.000 call (XLV261224C00171000) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DS1Y3RlQ0YmtiZTF2TTJPSGtHakRwMFFBSGtjenRVcjhBNGRmUzlORUZoNl81OEJWVktEMVpKejdRYUxjNkx0ZVdKUlRDTjFLUkxrVG5ZODE3RlAzalV4LUkxejI?oc=5)\n- [XLV Dec 2026 190.000 call (XLV261224C00190000) stock price, news, quote and history - Yahoo Finance Australia](https://news.google.com/rss/articles/CBMiZEFVX3lxTE95YmEzcHdvNllHSGtRcDkxWWlqdGlfT2txM3BGTElGR2xlMzdrTWhUTGhVV1I4ajZtQ1RrOFN3Y0Vsb0lPdnBXakNtMXNuYnlyRmxxTFMyNHJvNmtGdGI4cVFyWlk?oc=5)\n- [XLV Dec 2026 187.500 call (XLV261224C00187500) stock price, news, quote and history - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYMmtQVWFGbjRIaUNpWWNUdHY0SGlRZ2NHUTVDekhOZ29lZ3ZkUFdpTkNHMGtaOHlNNzRBMk4waEFpc1ZzbHRzT3c1X0NhZ0h2Y0dUVUU0bUJFa0tldXFwWmRBOEg?oc=5)\n- [XLV Dec 2026 191.000 put (XLV261224P00191000) stock price, news, quote and history - Yahoo Finance Australia](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PZFBhT1NnRlU4cDRVd1FobV83ZW4xSnNZbHZtTkFBczRLOUoySFVJNHRSUDU0czNtZU9nT1VJTnNjS1REVDZFSmZFWWppN0lOWUFIZzJCQm5iXzFnT3FVUzZsckU?oc=5)\n- [XLV Dec 2026 155.000 call (XLV261224C00155000) stock price, news, quote and history - Yahoo Finance Australia](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBOTUVqQ3AyYlJOZEx4LWxsOXkzZHRleHRLV0xFZmNUWDBGbnF1SGhzNnBxOUhnY3pBQ2FMMmZ6YVM2UUltVHFHNWxpRGU3QkpQYUhIMWZZeGpkWm9JejRLeVBjOWQ?oc=5)\n\n### VXUS - Vanguard Total International Stock ETF\n\n**News Summary:**\nVXUS Vs VTI: Foreign Stocks Led, Then Lagged - Yahoo Finance; VXUS Offers Global Diversification as US Stocks Maintain Their Lead - Peradaban.id; VXUS Trails US Stocks as Investors Weigh Global Diversification - cwibc.co.id\n\n**Possible Impact:**\nThis non-AI fallback report found related headlines only. Review the linked sources to assess revenue, cost, regulation, demand, sentiment, or competitive implications.\n\n**Why It Matters:**\nPortfolio holdings can move when company-specific headlines affect expectations for growth, margins, regulation, liquidity, or investor sentiment.\n\n**What To Monitor Next:**\nFollow official company announcements, exchange filings, earnings dates, management commentary, analyst coverage, and sector news.\n\n**Sources:**\n- [VXUS Vs VTI: Foreign Stocks Led, Then Lagged - Yahoo Finance](https://news.google.com/rss/articles/CBMinwFBVV95cUxNUEtXV1cxb092MU84LTB5aHd3NkdFVnlJOFgyUGM0dW0wRzVDVWt3MGFQMDZ6WHh5QUVWOHhjWTZmZjF1UnJLY3VUdzdPTjVkS3dBeXU4Umkzckd2azVoVGtpMW1NVXQtcFdCTzFmRHNKTzFZbzY4UjFVcTVITG1lYTVMalg4UUxVd0JFV1kyYWdILWFKMzVmUUREOFZfeVk?oc=5)\n- [VXUS Offers Global Diversification as US Stocks Maintain Their Lead - Peradaban.id](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xUFVSNUVzYXVQSUtZcTlqcmZmU3ZHZ3lPN2x3ZGZJcXd5VS0yV1ZiUjdFbE1Tc1FBMmc5d0VWSUJlT3l3QzR6bUtnYkkxcnpYRHd2d2p0UU5EOTJZVmoxN3laemxvek0x?oc=5)\n- [VXUS Trails US Stocks as Investors Weigh Global Diversification - cwibc.co.id](https://news.google.com/rss/articles/CBMia0FVX3lxTE9CZThoMkdsM2dmdHpRZ0I0ZWpTZVo3M2RndExMbEpjREhTVFl3ejBjUksteUIxN1ZORGlJWjB1YTA2MXJUZzhqZzRjMDJXOWdGQ0hVQ0t3SmVVdGFsUmhNdTBvM1VCb3prcWkw?oc=5)\n- [3 Market Risks That Could Define 2027, and an ETF for Each - The Motley Fool](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQXNHcFdjUHh4UUFMYnd3eldaN0w5NGxNSDJJQnM4Y3lrTzc0dWlxa1NHVlc1ZzNTbG5WVDh0Q2UyNndBZml0Mk9sU2RtbXI3MVZwTW14Um1zUFZBdTVfd3kyNHpybmZVY2pkeXh6N3BRRXRNSEItc0JsaGVreWstV2ZpNkFiYWJZQUtZU25lZXVqYzZROWo2Q1owQjFKME83VGthRGdEMA?oc=5)\n- [International ETF Adds Diversification as US Stocks Lead - Limapagi](https://news.google.com/rss/articles/CBMiekFVX3lxTE1XMXpJZ3MtRENYSzNDd0dPcGhKU09pejF3X3hKcjZmRmozNXNRYnBxX0J1SEtuS0dnYlpWd0lsRnlOYjd3VDRJQ3B3YnRTX1VvTzAtQzlDVzBhWFZrQ0xXT2ppZ09CcUFZd0Rzb3EtS0t4aExLenBRMnh3?oc=5)\n- [VXUS Expands Global Exposure as US Stocks Maintain Their Lead - BeritaJejaring.co.id](https://news.google.com/rss/articles/CBMic0FVX3lxTFBPN00zS21QOG9mYWpQaUZvR1d5YWptY1JsaDRzYzV5T0NfRkRmUmtfQUY0WC1MZnlEdklTMWNDZ3pTRUxnMHZnTkxTTHNRQ29CeTNNbGxTdGRKaXREQUxDU0NGZnpWb3dYQ0tHb0plcWd0bDA?oc=5)\n- [VXUS Trails VTI as International Stocks Face Long-Term Headwinds - bsinews.id](https://news.google.com/rss/articles/CBMibEFVX3lxTE8wb2pEazFqWTV5RWdVc0hVYmFoNG02Q0hvM1F0c2tURUlzU2lSZnFiODRReHZodWRTbWdWM2JjU1p2MmhQOGNETHFDd1ZpcXJTWFA4TE1pWmxua2tvN3AzczIwS2VtTnlpeHpmag?oc=5)\n- [VXUS Expands International Stock Exposure With Low Fund Costs - Demokratis.co.id](https://news.google.com/rss/articles/CBMibkFVX3lxTE1NY1BOT1pqTGNsTlVVeUIxUmlicTlmdlJFWjYzN0NSMnhOa1FjRDZuOHJFZEdGNG5jc09PVFh5YlZCcmRUYnJUWS1wclcxZTJ5YndKN0dBQThSVWpROVlHeXAtSWpnbnVkVGZJaS1B?oc=5)\n\n### PLTR - Palantir Technologies Inc.\n\n**News Summary:**\nWhy Is Palantir Technologies (PLTR) Being Seen As A Top AI Stock For 2027? - Yahoo Finance; Why is Palantir stock rising today? Alex Karp's comments, FAA contract news and JPMorgan's PLTR price targ - The Economic Times; Palantir Technologies Inc. (PLTR) Stock Forecasts - Yahoo! Finance Canada\n\n**Possible Impact:**\nThis non-AI fallback report found related headlines only. Review the linked sources to assess revenue, cost, regulation, demand, sentiment, or competitive implications.\n\n**Why It Matters:**\nPortfolio holdings can move when company-specific headlines affect expectations for growth, margins, regulation, liquidity, or investor sentiment.\n\n**What To Monitor Next:**\nFollow official company announcements, exchange filings, earnings dates, management commentary, analyst coverage, and sector news.\n\n**Sources:**\n- [Why Is Palantir Technologies (PLTR) Being Seen As A Top AI Stock For 2027? - Yahoo Finance](https://news.google.com/rss/articles/CBMiogFBVV95cUxQMi1sVGhwOTBlYXZjWEtrcEhqamh6enVBSjVyMHNSU1gzNmZlYmZ0R0NodmtqdUZMUmFmQndneF9tc2FZNEQ1b2d0R2YxVW5Wd1FxOURSVTRZOU84QlhVcG1FUTQ1aG1UV01yY2k3SUlJMUhmRURhVVNHTUcwMEZEaWxXMG8xZWdDT0JBaEg3RkxDcWU4TlgwTzB6bjdzYUlKMmc?oc=5)\n- [Why is Palantir stock rising today? Alex Karp's comments, FAA contract news and JPMorgan's PLTR price targ - The Economic Times](https://news.google.com/rss/articles/CBMikAJBVV95cUxNVGdVdEk0TnhxQU1MZXNSUzJTS1hDLVFsNXF2bWVySEZscjk5MmVVa1FXSXdMaXd0SHFiSVp5LThweWlsbXNab01HYWZwYWVXR0Z1RUozWHlvc0JQRXNQWWVRU05NOVVNX2pyLVY0WUdhTVFwUEhoRXRCX0RGSGNRLUVUSUhpUl8yaG5mVVhPSjJHTllXRm00bFBNMDlYQWhuX1ZWS21uazY4ZnZQRHJPNGNEcHhsYXV3Njh6YnAyUEtxSnpEazQ5NXV4cHpaamVSVHZPQUR4Y1VYeGNTMVVvOHRtTl9paFJvNDdWWm5uSVJNcEYxTklQM3FlQXR0X3ZBa2c0Y3J5M3NwS05zTHZhbdIBlgJBVV95cUxPa2tONk9hclVfVlQyTVgwSkd3T2hERmtLdzFvc3Z0djdaVm5jeG5HN2EyOGFXSC04TGF4Q3ZoenFxbDBLbktfS3A3VUd6TDdtM3Jsd0VVdjNobUtRUGhBcGN5NTVxZllRVGUtZUlGdEE2bzY2WWJkalFkaDZKMEl1TjhtZFpXbUQ0Ukpxc0tHMjA1eFNDbTR6Y1Mtcm1seVJOclk2ajJudWg4LUd2b1VKRUkwaWxpVkYwQlY5QWJoRmltN3ZORE1UZlVQTzktQS1NVS1HWElMaUJNdlVZeFZoQTRKTDhHVHlLNFlybzdiT01icFhXX3hGVDc1d2xWMVdXV2VZdWQ0Um5jcV9vRkV5bXg5eXVnZw?oc=5)\n- [Palantir Technologies Inc. (PLTR) Stock Forecasts - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMikAFBVV95cUxNZGpfWVo0YlZva2NSYzI5MEpTTkJjNktDcGdoeUxJay11UnlHWElwNVgzWER5bkhqeU5vOTVTUlFyVWZIN3lkMDNkLWhzbm9oVmpySFVXclF6V1Z3UVlocXo3SWNvQWJTTmxGUEhZMm1iekNMeTRoRlpJeUFJUXJFbUhtMWNFOXR3NDF0aC0tTVc?oc=5)\n- [Palantir Stock (PLTR): Revenue, Insider Trades and News, Tracked - FourWeekMBA](https://news.google.com/rss/articles/CBMiUEFVX3lxTE11OUNFSF8xWWpVcGp1ZU94dDBNb0I1S21DdW1xMzJ2ZmRPX3VhMmdyc0dMS3NfbnAwRGpuYjg0SUkzdjA4SE9SY0RmZWJJbS1B?oc=5)\n- [PLTR Stock Rises Overnight: Alex Karp Says Products Of Companies Copying Palantir’s Sovereign AI ‘Will Not Work’ - Stocktwits](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRXhacUNJZ0hwT1lIdUpyYTdwemsxUUZjM2hjTFB0OWFKTUIyQjJ1TWo2bWxNTERoWW1TODZxNExZZHNjZnFJUW5FbDRuaHRmMWh4NTQzZGs3eUVuUDZUZjRqX3NQOGEyc2Nxd3QxZHlNQzl4c2huNWFsQlNpaXRaLVRPemk0N2RadUhNRUxYeW41TVRjSGI3ajdyWU5CWHNSakI4a0VLZU9admVtQUFyZmQ2bk5aNlJzQm1Td2xhZkNBeGs?oc=5)\n- [Palantir stock gains as CEO Karp signals AI growth without hiring - TradingView](https://news.google.com/rss/articles/CBMivwFBVV95cUxPUk1kS1g5Y2VWQkVKUHp1ZkxjTUQzNnpSR1BzdVdnUWNscEdjS1F5WWRHc00zRGY5UWU5MU1ZVExjLTZxVEpfYVBKNzdUcWQ2cG9TLVUtLVJhMW5JcFhQbHpHVndDMTdrQkpQcFBLVS16aEJiSnJNU1lZdzFDZUxfdGp6aXJDWVlwbDVCWlBOMHpIRzdCbE9VMW9FRE9jVHlTNGlZZlhKSS1SQ0hyRU5LZUxXdnFEcVRRRmk3d2lkUQ?oc=5)\n- [Palantir CFO Glazer Exercises Options, Sells 9,000 Shares - StockTitan](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSko3Q1M4bzdNa1JKQ19JZWY4UHpxamhyaTg4emUwMXg5a1I3eEw2MjRDY1MtVzlSeDdJTEd2NklFZnpNMHItejVIX1JpRGgwSkpVcThleWtZeWpOVnFRQl9BN1lLaE50b0JFQ3p5dnZDQlVDemY0dnZvV2pHVnF6VmVRMjZfWUNGcDlWZ2drZmJabnFGT1BYMldLeXVnaldxNzZBN2lzRkJUa3ZBM2l4djIzZzBpSXMzbkJv?oc=5)\n- [Microsoft, Palantir, Apple among Yorkville Ives favorite stocks for 2027 (MSFT) - Seeking Alpha](https://news.google.com/rss/articles/CBMirAFBVV95cUxOTFgtUUxkengycklYakpIOU9pT0RuY0l4ZlU5aVk4al90ZUdIQlAyOFEtWEpRZEdDYVJTWHdQeWF3b0g3MWFkdS1rZVNIV25aaU1Hei0wLUlNNElfbmpsMUFNNDdqam9GWnVHMkRJaG13SnhzLTF3X0I2TnJVcmN1TmVqUmhMMERTUUoxQUtVaDR5Rm1vNGd0WThsUjJhREZESWxrSXBWQkNCdDBD?oc=5)\n\n### MSFT - Microsoft Corporation\n\n**News Summary:**\nMicrosoft Corporation (MSFT.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada; Microsoft CDR (CAD Hedged)(MSFT) Stock Price Today | Quotes & News - Moomoo; Microsoft, Palantir, Apple among Yorkville Ives favorite stocks for 2027 (MSFT) - Seeking Alpha\n\n**Possible Impact:**\nThis non-AI fallback report found related headlines only. Review the linked sources to assess revenue, cost, regulation, demand, sentiment, or competitive implications.\n\n**Why It Matters:**\nPortfolio holdings can move when company-specific headlines affect expectations for growth, margins, regulation, liquidity, or investor sentiment.\n\n**What To Monitor Next:**\nFollow official company announcements, exchange filings, earnings dates, management commentary, analyst coverage, and sector news.\n\n**Sources:**\n- [Microsoft Corporation (MSFT.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiVkFVX3lxTFByeG85WUo5YTRjSlB5MHpqM3RwOTBXLUctMHBLeGs3c0l1d3VEbnhub2lwSW9yZEh2MW54M1dWZmZJeXVQdTg3bUJ4OWQ5dzZQNVgxWE9n?oc=5)\n- [Microsoft CDR (CAD Hedged)(MSFT) Stock Price Today | Quotes & News - Moomoo](https://news.google.com/rss/articles/CBMirgJBVV95cUxPd1V1YlFCbExELUJSYlVCWDJCZlhsWUlqaHVqTUpPRWFVX3NFUU9KaTl0em9DbjdMRmlPZjdNLWhud1hIYzItd2NKd1lob0F1aG1Ga2ZOVHd3eGNycFZwMm91YzhVR21NOS1qZVRxRVdHMEJWVjVHVTQ4TVZFU0NKVE1DZEhRS2Nqay1Ucy1hS3pvUlE3YzQtc3Nzb1NrdWdhTDJPZXVsLVRBb3FSQW0yTWNEWURfb0treFZLM3lTVEpwdE9tT2xHX2ZCZnFoeU4xenJJSXFYR19WQ1RFRmYzdFUtN29EdW8zRVJCdTVVSDNFVjc3Z2gzUlZRWmtiT0dGTnFMSnk1TzAxZmdyS21IeURfRG5xX1NwZzhWN3RmM1JWekNzemRRUzc4TjRDUQ?oc=5)\n- [Microsoft, Palantir, Apple among Yorkville Ives favorite stocks for 2027 (MSFT) - Seeking Alpha](https://news.google.com/rss/articles/CBMirAFBVV95cUxOTFgtUUxkengycklYakpIOU9pT0RuY0l4ZlU5aVk4al90ZUdIQlAyOFEtWEpRZEdDYVJTWHdQeWF3b0g3MWFkdS1rZVNIV25aaU1Hei0wLUlNNElfbmpsMUFNNDdqam9GWnVHMkRJaG13SnhzLTF3X0I2TnJVcmN1TmVqUmhMMERTUUoxQUtVaDR5Rm1vNGd0WThsUjJhREZESWxrSXBWQkNCdDBD?oc=5)\n- [VTI is up 0.7% today, on MSFT stock price movement - Quiver Quantitative](https://news.google.com/rss/articles/CBMikAFBVV95cUxOYk9XSHZrNWduQ3ljTnQ1TUFqOXItWGQ4Rl9qUk1xN19OTVBkLTB0STN0R29kMnJwVnJJNnlua3FlOVplN0tmbk0ydl82R1oxLVdjeFlaOHRrS2pySnJnd2RIY1RfTEo5MXIxckVtcWd6MHVlQ0VUeTBrYzJPSXc3Y3BjMGgyMEFzTHU1VzNmTTU?oc=5)\n- [MSFT Dec 2026 397.500 call (MSFT261223C00397500) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiZkFVX3lxTFAzdURYOFBLd2xEODMwZGQ5Z2htRXFpZlN0c0k5UGY4LXpGVEJEcjZXWnEyNEJhZFliOUk5WGxueFgzTTdwZkl6S1lvZlBZM0kzdEtmc0xGQUhWU2VzbzlHN193c1ZfUQ?oc=5)\n- [Microsoft Stock (NASDAQ:MSFT) Gains amid Reports that Copilot is Handling On-Premises Systems - TipRanks](https://news.google.com/rss/articles/CBMivAFBVV95cUxOMF9ybTNFdnUxRjFmSXlxaUJmRlZZZWplVGVaTFZxRlVKVk9tMm5MQmo3Zm9QWUJPYm5WaVl5WmhDaFc2ekRPMl83azVjQWtVd05DTlBIVDlKSW9VeE5IWW9JUWZhTkZxNllSVEhtWXRsbXN5c2Y1aHJGenA5MjJlZ3lhVk0zTWY5SU9YWUVTZzI3ZlpSR0pEbkNLSmxKcDJTak95R2kya1lWZmRKcWhVWFRHdUg2Vk4wQ3R0Mg?oc=5)\n- [Microsoft Tokenized Stock (Backpack Securities) - CryptoRank](https://news.google.com/rss/articles/CBMigwFBVV95cUxNQmR0ZFlnZzNQbUowRnZneGF0d2EtUGd5clRtWndOdVNFdTg1Rk55c292SGc2LS1hc0NfMFUwQ0pxc1l4YmV1RjVHd2lzcTRwQjV1dW9rT2d2YlZNQkdnRHliMXZOdDhvbk1lb2NrV1c3N1lxSkVVbklpZndnRlNLSU9MUQ?oc=5)\n- [SaaSpocalypse returns as AI spending threatens software budgets, Piper Sandler says (MSFT) - Seeking Alpha](https://news.google.com/rss/articles/CBMivAFBVV95cUxOTEtGZlpxeDNhTk5QNHdNc3VTOUlqV3AzTUxzaUdSOGw5ZGlvbVQ2UmREYmRvVlZ1bWJKcGVuRXhxV1R2c1E3VG5pQUJlMlhGd0ZIQlF6cy1ENU51UFV1Q2p4eDBBeWpsdXhSNzJZbERnR2VEeWEwS18tejhnQUVGUW1zN2JOZDJaalhYc3dnc0NNLUlRZXJKcFVfM2VLWW91SHlrci0zMGpvWUhtVlNqUW5MSG1Mb1NvdFVoZw?oc=5)\n\n\n## 4. Macro & Market Overview\n\nNo AI-generated macro synthesis was produced. Review broad market indexes, interest rates, sector performance, currency moves, oil prices, and Thailand or US market headlines as relevant to the portfolio.\n\n## 5. Risk Alerts\n\n- This is a news summary, not financial advice.\n- RSS search results can miss important filings or include duplicated syndicated stories.\n- Verify important claims with primary sources before making decisions.\n\n## 6. Stocks With No Important News Today\n\n- Every configured stock had at least one matching RSS headline.\n\n## 7. Notes / Errors\n\n- US inflation CPI PCE when:1d: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=8)\n- S&P 500 Nasdaq market today when:1d: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=S%26P+500+Nasdaq+market+today+when%3A1d&hl=en-US&gl=US&ceid=US:en",
   "summary": {
-    "mode": "gemini",
-    "portfolio_summary": "The portfolio navigates a complex macro backdrop as the Federal Reserve implements rate increases amid persistent inflation, diverging sharply from political pressure for aggressive rate cuts. Major technology and growth holdings such as Palantir and Microsoft display contrasting momentum, with Palantir extending a strong uptrend despite valuation debates while Microsoft handles defensive positioning and tech sector rallies. Meanwhile, broad market instruments like VOO show stable dividend growth and options activity, while healthcare and international sectors face distinct resistance and trend dynamics.",
-    "daily_briefing": "As markets open for the week on December 21, 2026, investors digest a flurry of conflicting monetary policy signals. The Federal Reserve has pushed key interest rates higher citing persistent inflation, directly opposing recent political appeals for a massive 300 basis point rate reduction. Despite this divergence between the central bank and growth-oriented stimulus calls, stock index futures climbed overnight following a winning week on Wall Street. Within the portfolio, attention centers on Palantir maintaining robust upside momentum following recent defense wins despite valuation concerns raised by market commentators, and Microsoft advancing technical resilience through cybersecurity and quantum-safe initiatives. Concurrently, VOO highlights a solid annual dividend increase of 9%, anchoring broad market stability, while Google faces internal workforce shifts with AI safety engineering departures and ongoing European tax scrutiny. Healthcare holdings via XLV monitor critical resistance levels near $178.40 as sector-specific M&A speculation builds around peers. Overall, the market balances resilient equity momentum against tighter monetary conditions and ongoing inflation tracking.",
-    "macro_overview": "The macroeconomic landscape is defined by a clash between Federal Reserve monetary tightening in response to sticky inflation and external pressures from political figures urging sharp rate cuts. Bond markets remain at odds with official central bank signals as participants weigh the probability of additional tightening cycles against broader economic growth impacts.",
-    "market_context": [
-      "Markets price in expectations around upcoming inflation releases and potential Federal Reserve policy paths.",
-      "US bond market yields and pricing reflect ongoing tension with central bank guidance.",
-      "Technology sector indices experience relief rallies following cooling concerns over AI-related rotations."
-    ],
-    "cross_portfolio_themes": [
-      "Monetary policy divergence influencing broader equity sentiment and index performance.",
-      "Artificial intelligence integration, security, and talent retention across large-cap technology holdings.",
-      "Valuation scrutiny across high-momentum growth and defense-linked equities."
-    ],
+    "mode": "basic",
+    "portfolio_summary": "OpenAI API key was not found, so only basic headline-based analysis was generated.",
+    "daily_briefing": "Basic mode cannot generate a full portfolio briefing. Add GEMINI_API_KEY or OPENAI_API_KEY for contextual analysis.",
+    "macro_overview": "No AI macro synthesis was generated.",
+    "market_context": [],
+    "cross_portfolio_themes": [],
     "risk_alerts": [
-      "Federal Reserve rate hikes contrasting with aggressive easing expectations.",
-      "Elevated valuation discussions on high-flying momentum assets like Palantir."
+      "This is a news summary, not financial advice.",
+      "The report does not recommend buying, selling, or trading."
     ],
-    "read_more": [
-      {
-        "ticker": "VOO",
-        "title": "VOO Dividend December 2026: $2.0439 Payout as Annual Dividends Rise 9%",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WVFpQRTI5elRGX1BPSmR0WkZEX0NiM3lFVFBpUjFRSjhMVEVRRlBTSHBPR3VzWlowZWk2VW9tb1pXZ194LWpSWXZKc3g1YlczbThkd2xNNUNrTXAwZXZ5eXFR?oc=5",
-        "source": "EBC Financial Group",
-        "why_read": "Provides concrete data on index-level dividend growth and payout metrics."
-      },
-      {
-        "ticker": "PLTR",
-        "title": "Palantir (PLTR) Stock Could Be 30% Overvalued Despite Pentagon Drone AI Win",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPT2ZrNDdoaG5IcExuWVJIbEEzSGNQd0tUb0NLcXp6cWNKeGRQY3Q3ZktMODRWQUFlYkV0QlZEazR0NVg2el94ckJoZVE4RXVJV3lyVExJY3lnUUZ3T0l6bEZMR21JSFRETzhiWU50Rnc4Wk83Um93OUpJVFJJM0JXdjFhN3VJbFZtZGVqTmRKVzR4dzNiOGFRTWxQVHN6TWJaTUxzVHRBSTRrUWVVRkZ6dkwtQmN4SFHHby1rNDlocHVNMHlKemNDWnE1RmZITU5WZzZJUjFn0gHbAUFVX3lxTE9BTk5jck1OX3dfWHBRdTlicmFNZ0tzZS1pRkxKQzNQbXZtc2J3UjRoMnZ6ZUM5RHJXZzFWVHF3RnFfekR1Wk1ldEdrOUdnbGRFQkhkQzVtY0JkQWFvMWZvN3h4ZkZsbXE1c3dYY3VucmIxR1Q1TENIeExvZm9qTHdXRzJUZFNtWFl5ZFo1Vi0xV3ExMDMxNjVVeUZxVmJ4R3d4YVNGQzZDTWw0Mm9kUnRYQkowRTIyajRPNXQ1MC1nREZ5VkdHTmxKN3pUdnFzejhqUi1JWHE1cDVUMA?oc=5",
-        "source": "Simply Wall St",
-        "why_read": "Outlines fundamental valuation counterweights against recent contract catalysts."
-      }
-    ],
+    "read_more": [],
     "stock_count": 6,
-    "total_articles": 140,
+    "total_articles": 243,
     "total_portfolio_value_thb": 18571.04,
-    "errors": [],
+    "errors": [
+      "US inflation CPI PCE when:1d: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=8)",
+      "S&P 500 Nasdaq market today when:1d: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=S%26P+500+Nasdaq+market+today+when%3A1d&hl=en-US&gl=US&ceid=US:en"
+    ],
     "technical_errors": []
   },
   "stocks": [
@@ -55,105 +35,96 @@
       "target_weight_pct": 45.56,
       "weight_gap_pct": 0.0,
       "allocation_status": "Near target",
-      "article_count": 9,
-      "key_news": "VOO announced a December dividend payout of $2.0439, bringing annual dividend growth to 9%, while active options volumes track late-December and future expiry levels.",
-      "key_takeaway": "VOO announced a December dividend payout of $2.0439, bringing annual dividend growth to 9%, while active options volumes track late-December and future expiry levels.",
-      "impact": "Steady dividend expansion reinforces the fund's appeal for income-focused equity allocations amidst broader market volatility.",
-      "possible_impact": "Steady dividend expansion reinforces the fund's appeal for income-focused equity allocations amidst broader market volatility.",
-      "bullish_points": [
-        "Annual dividend growth of 9% demonstrates underlying cash generation of constituent companies.",
-        "Maintains stable price action near key moving averages."
-      ],
-      "bearish_points": [
-        "Broader market exposure remains sensitive to ongoing Federal Reserve rate adjustments.",
-        "MACD remains negative despite a positive signal line cross."
-      ],
-      "valuation_context": "News highlights consistent dividend growth without specific overvaluation or undervaluation flags for the broader index.",
-      "technical_summary": "Last close at 670.70 with a sideways trend. RSI is neutral at 52.37, trading near the 20-day EMA (661.66) and 200-day EMA (673.70), with immediate resistance at 671.31 and support at 669.79.",
+      "article_count": 26,
+      "key_news": "VOO Dec 2026 717.500 put (VOO261224P00717500) Stock Price, News, Quote & History - Yahoo! Finance Canada; VOO Feb 2027 715.000 put (VOO270219P00715000) Stock Price, News, Quote & History - Yahoo! Finance Canada; VOO Jan 2027 685.000 put (VOO270108P00685000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "key_takeaway": "VOO Dec 2026 717.500 put (VOO261224P00717500) Stock Price, News, Quote & History - Yahoo! Finance Canada; VOO Feb 2027 715.000 put (VOO270219P00715000) Stock Price, News, Quote & History - Yahoo! Finance Canada; VOO Jan 2027 685.000 put (VOO270108P00685000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "impact": "Basic mode: review the linked sources to judge possible effects on sentiment, fundamentals, sector trends, or valuation.",
+      "possible_impact": "Basic mode: review the linked sources to judge possible effects on sentiment, fundamentals, sector trends, or valuation.",
+      "bullish_points": [],
+      "bearish_points": [],
+      "valuation_context": "No AI valuation context was generated. This is not a buy or sell recommendation.",
+      "technical_summary": "No technical analysis was generated.",
       "technical": {
         "ticker": "VOO",
         "company": "Vanguard S&P 500 ETF",
-        "last_close": 670.7,
-        "last_date": "2026-12-18",
-        "ema20": 661.66,
-        "ema50": 675.33,
-        "ema200": 673.7,
-        "rsi14": 52.37,
-        "macd": -8.04,
-        "macd_signal": -9.05,
+        "last_close": 672.5,
+        "last_date": "2026-12-21",
+        "ema20": 660.87,
+        "ema50": 673.24,
+        "ema200": 671.12,
+        "rsi14": 54.04,
+        "macd": -6.04,
+        "macd_signal": -8.42,
         "trend": "Sideways/Mixed",
         "support_zones": [
-          669.79,
-          669.37,
-          668.91
+          671.92,
+          671.14,
+          669.26
         ],
         "resistance_zones": [
-          671.31,
-          672.84,
-          673.19
+          677.14,
+          677.26,
+          677.41
         ],
-        "volume_latest": 14742500,
+        "volume_latest": 14365000,
         "technical_note": "RSI is in a neutral range. MACD is above signal, suggesting positive momentum.",
         "disclaimer": "Technical levels are context only, not buy or sell advice."
       },
-      "what_to_monitor": "Upcoming inflation reports and their transmission into Federal Reserve rate decisions.",
-      "risk_level": "Low",
+      "what_to_monitor": "Earnings, guidance, sector news, macro data, valuation changes, and official company or fund updates.",
+      "risk_level": "Unknown",
       "relevance_score": "Medium",
-      "relevance_reason": "Reflects core benchmark health and recent distribution updates.",
-      "alert_tags": [
-        "Macro",
-        "Fund flows"
-      ],
-      "time_horizon": "Long term",
-      "confidence": "High",
+      "relevance_reason": "Basic mode cannot judge detailed relevance.",
+      "alert_tags": [],
+      "time_horizon": "Short to medium term",
+      "confidence": "Low",
       "articles": [
         {
-          "title": "VOO Dec 2026 700.000 call (VOO261224C00700000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE95djlMNjQ1VndHV2w1dEpPN09sQkhFSkNPWUcxVjdjbnhPdUJwWU1CWFVDSkZvc1BobFB0QkFuZlE1eGRXc3FmQ3VaS0ZVakpkVzVVUXY2ZkJvT2pMVEM4M1h4eWw?oc=5",
+          "title": "VOO Dec 2026 717.500 put (VOO261224P00717500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VWkpWWXFsT1pWNjFjRXFrbjBtN1g4MHRObXlPY3d1WEVYaHkxYURKeXBqOVVBMDhUOWp6alFIc2hYLXAydlExU1ZYRkcwcVpWSTk3X3lfaklNZWhpa1E5T3V2R3g?oc=5",
           "source": "Yahoo! Finance Canada",
-          "published": "Sun, 20 Dec 2026 16:14:35 GMT"
+          "published": "Mon, 21 Dec 2026 20:40:58 GMT"
         },
         {
-          "title": "VOO Jan 2029 825.000 call (VOO290119C00825000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pQjVBZUpvNGFjZGtRY1V1eE54Q2hwd2RXR09vSlBodTA3ekU5Y2Z1MWdJd1VUbFJ6UmpSR0s2UVN4dUEzNm9lYjItNzBCLXp1YllhY1NtWmhKMmNneWZfUm53ZFk?oc=5",
+          "title": "VOO Feb 2027 715.000 put (VOO270219P00715000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tX29NOTlCZWV2aW9nQUx3Znh4aktRYTZ1cFVkOWtsb0poWDhVNVZ4N2pON0QyOUhmbkZuV2RDLWNpYzZPb3ZXOFBRa2lFWDREaWNfdXN3cktPV0xBZGtoWmw3eVk?oc=5",
           "source": "Yahoo! Finance Canada",
-          "published": "Sun, 20 Dec 2026 15:17:31 GMT"
+          "published": "Mon, 21 Dec 2026 19:25:45 GMT"
         },
         {
-          "title": "VOO Jul 2027 600.000 call (VOO270716C00600000) stock price, news, quote and history - Yahoo Finance Australia",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1panVFZW11M1FoY0ZCTlJWM3VucjQ3UXZEOGMzSl82eDVJeWwxWnZ5Z3Q0NGxZN0RGNGxKN0MteUphd0MyVzZ0NlBlcEJLcGc4VHFGQ012d2ZsaUNrOUdfVDJubm0?oc=5",
-          "source": "Yahoo Finance Australia",
-          "published": "Sun, 20 Dec 2026 12:52:10 GMT"
-        },
-        {
-          "title": "$VOO Catalysts hitting monday - Moomoo",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYWtuSGc3amFWQWRSZ0ZkaFVwVTVHUmZUakx5U1A5N0k2QzZLc0pjNWJNV1FjLWNlMDZBRk5Gb1g4WTF5bTdycy1VSmFBd254NElPTk9SWktPb25YOTN5YzlreVRHbnhzVk9aQjJpNGNobFFJMGROdU91emxhZzlpY05zVVpyODVSNWc?oc=5",
-          "source": "Moomoo",
-          "published": "Sun, 20 Dec 2026 15:24:55 GMT"
-        },
-        {
-          "title": "VOO Dividend December 2026: $2.0439 Payout as Annual Dividends Rise 9% - EBC Financial Group",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WVFpQRTI5elRGX1BPSmR0WkZEX0NiM3lFVFBpUjFRSjhMVEVRRlBTSHBPR3VzWlowZWk2VW9tb1pXZ194LWpSWXZKc3g1YlczbThkd2xNNUNrTXAwZXZ5eXFR?oc=5",
-          "source": "EBC Financial Group",
-          "published": "Mon, 21 Dec 2026 03:35:00 GMT"
-        },
-        {
-          "title": "VOO Dec 2026 630.000 put (VOO261224P00630000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rWEowdE9CN1NVNjJES2VmWTBtVXpiY3pkcjJtZW1XMkhVb1AxSXV3NXlBVW5SeVAtUFZmTXBHZ0dGNGRCekhIN080UGhYWGxfdkxkZFNaSnhvUGRsZ2lYMWtmSEpuNkhUVU1RMA?oc=5",
+          "title": "VOO Jan 2027 685.000 put (VOO270108P00685000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OOVViOS1MbFh4X0NNX3BSdkZ6Y0V6OW55MTVGMjhGV3poX1QwUThIOThidG5mYk5OVEdHelF1aG9VNy05SW54UkdXWnVCczRINng0T2hCbGoxRWZ5Sl90ZWNWMHo?oc=5",
           "source": "Yahoo! Finance Canada",
-          "published": "Sun, 20 Dec 2026 21:31:13 GMT"
+          "published": "Mon, 21 Dec 2026 18:03:33 GMT"
         },
         {
-          "title": "VOO Jan 2027 705.000 call (VOO270122C00705000) interactive stock chart - Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HMkFoTWhsTTd2SmdhTl85Z08ybHFMVnQtdEpicFltTjYyU1dFR1ZEazhVNElLdFAtSzVZdGpOa05WOW9oYV9DRzFKcktWUUxfZ1RZTWIxVGRKdjdKSEo4TWtPQlUtT2FsMG1SRA?oc=5",
-          "source": "Yahoo Finance UK",
-          "published": "Sun, 20 Dec 2026 08:21:56 GMT"
+          "title": "VOO Jan 2027 570.000 put (VOO270129P00570000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54RmtubGcyYklObGVnVnpXeUc4eUdfN0ZQcy1LcGtlSi13WTg5ZzR0NzJhckZCMkUySEpWU0NlQkF5UTVleVRDUktCbzc4Y3A2SHdSVmk3aFBqSndxMG12M2dJUFY?oc=5",
+          "source": "Yahoo! Finance Canada",
+          "published": "Mon, 21 Dec 2026 13:45:02 GMT"
         },
         {
-          "title": "If Another Stock Market Crash Arrives, History Says What the First Year After the Bottom Looks Like - The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZHVPZWJUSmdwNkhxaTN6SlhFeUZLcVdiZ1NNeHVGSDk2VGZULWJJdG03cEt1b3BLcXE2N1AzMTJlR251N3kwUEZmbXlGZGFHMjdrb0I1R0JXTGxoYTVMU2NRdnJOVHZMWVpVaHl3WVJOU1hjSmdncVdxajB6TTBPWVUweDNnNmlTY1hybFRFY2RVVm1vM3A2VGs5YmxkLTdjVEYxQUJZTzJNdFloX18zOThNdWVRdVRiZ2J3dFUwcno5MVJMOXJHM0tsZUlqWEdOYU9RRUhoYTA?oc=5",
+          "title": "VOO vs. SPY: One Pulled In About $200 Billion in 2026. The Other Got Just $422 Million - 24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMnMzOWVabTdteGdkd0MtRXBLMmlpVDBzMGFZT0JaNXBoT2VJalRXd3YySEN4U2pQOW1sRFdWenpxdUpXcjVhemVlUlRRdEdLTGU0Mm1PSGdsbVNwREhUbENYRGRDMnFDYVBMZFZEMURsbEQ3RE05c2VvSzE5X0lycVFDNTltVlhCUENZRXVsLU1meG1udjVBV3NLU2FLSERrT29zN0FnY2FfZTBFQWFzU3VPYTRIVUM0Vk12SUdvTWQ0VUU?oc=5",
+          "source": "24/7 Wall St.",
+          "published": "Mon, 21 Dec 2026 20:02:00 GMT"
+        },
+        {
+          "title": "3 Market Risks That Could Define 2027, and an ETF for Each - The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQXNHcFdjUHh4UUFMYnd3eldaN0w5NGxNSDJJQnM4Y3lrTzc0dWlxa1NHVlc1ZzNTbG5WVDh0Q2UyNndBZml0Mk9sU2RtbXI3MVZwTW14Um1zUFZBdTVfd3kyNHpybmZVY2pkeXh6N3BRRXRNSEItc0JsaGVreWstV2ZpNkFiYWJZQUtZU25lZXVqYzZROWo2Q1owQjFKME83VGthRGdEMA?oc=5",
           "source": "The Motley Fool",
-          "published": "Sun, 20 Dec 2026 22:43:02 GMT"
+          "published": "Mon, 21 Dec 2026 19:45:01 GMT"
+        },
+        {
+          "title": "VOO Jan 2027 605.000 call (VOO270129C00605000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tNTNJZEpLM0JNdFFSeEdGZTQzYU9rTjhMbzJuUEhkSjdDR3FabWdRLTJyaUxpSExXMGRySnlibTRGUEstUjNBeE1OSVQ5T0QxX2dfa3hjVUpFVlI5UzM2VjVqUDY?oc=5",
+          "source": "Yahoo! Finance Canada",
+          "published": "Mon, 21 Dec 2026 12:04:41 GMT"
+        },
+        {
+          "title": "VOO Jan 2027 610.000 call (VOO270129C00610000) stock price, news, quote and history - Yahoo Finance Australia",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRdmZKSXVma2dYaVBGRUo1dWl3c1JKeGpRejNqanhhNE83cVB4RDh4RzV4MUUwam1hX0s4VUxKSWJXanljR25ydDg3elBzWGZoNnBTNzF0NDd0RDZBZUxabWFTQjY?oc=5",
+          "source": "Yahoo Finance Australia",
+          "published": "Mon, 21 Dec 2026 17:47:41 GMT"
         }
       ]
     },
@@ -166,106 +137,96 @@
       "target_weight_pct": 22.8,
       "weight_gap_pct": 0.0,
       "allocation_status": "Near target",
-      "article_count": 55,
-      "key_news": "Alphabet experienced the resignation of a second AI safety engineer this month and faced discussions regarding European income tax figures, while participating in broader overnight tech futures strength.",
-      "key_takeaway": "Alphabet experienced the resignation of a second AI safety engineer this month and faced discussions regarding European income tax figures, while participating in broader overnight tech futures strength.",
-      "impact": "Personnel shifts within AI safety teams may draw ongoing scrutiny regarding governance, while tax metrics reflect regional compliance costs.",
-      "possible_impact": "Personnel shifts within AI safety teams may draw ongoing scrutiny regarding governance, while tax metrics reflect regional compliance costs.",
-      "bullish_points": [
-        "Participating in broader Nasdaq and S&P 500 pre-market tech strength.",
-        "Neutral RSI indicates balanced near-term momentum."
-      ],
-      "bearish_points": [
-        "Continuous departure of specialized AI safety talent could impact public relations and internal development narratives.",
-        "Long-term trend remains weak relative to its 200-day EMA."
-      ],
-      "valuation_context": "News coverage centers on corporate tax payments and talent turnover rather than direct valuation multiples.",
-      "technical_summary": "Last close at 282.49 in a weak trend. RSI reads 49.48, sitting below the 50-day (294.80) and 200-day (321.61) EMAs, with immediate support at 282.35 and resistance at 282.54.",
+      "article_count": 85,
+      "key_news": "GOOGL Dec 2026 302.500 put (GOOGL261216P00302500) stock price, news, quote and history - Yahoo Finance UK; Why Alphabet (GOOGL) Stock Is Up Today: New Gemini Helium Model - GuruFocus; Why Is Google Stock Rising in Premarket Trading Today, December 21? - TipRanks",
+      "key_takeaway": "GOOGL Dec 2026 302.500 put (GOOGL261216P00302500) stock price, news, quote and history - Yahoo Finance UK; Why Alphabet (GOOGL) Stock Is Up Today: New Gemini Helium Model - GuruFocus; Why Is Google Stock Rising in Premarket Trading Today, December 21? - TipRanks",
+      "impact": "Basic mode: review the linked sources to judge possible effects on sentiment, fundamentals, sector trends, or valuation.",
+      "possible_impact": "Basic mode: review the linked sources to judge possible effects on sentiment, fundamentals, sector trends, or valuation.",
+      "bullish_points": [],
+      "bearish_points": [],
+      "valuation_context": "No AI valuation context was generated. This is not a buy or sell recommendation.",
+      "technical_summary": "No technical analysis was generated.",
       "technical": {
         "ticker": "GOOGL",
         "company": "Alphabet Inc.",
-        "last_close": 282.49,
-        "last_date": "2026-12-18",
-        "ema20": 279.9,
-        "ema50": 294.8,
-        "ema200": 321.61,
-        "rsi14": 49.48,
-        "macd": -5.97,
-        "macd_signal": -6.78,
+        "last_close": 290.16,
+        "last_date": "2026-12-21",
+        "ema20": 280.87,
+        "ema50": 294.62,
+        "ema200": 320.52,
+        "rsi14": 54.24,
+        "macd": -4.46,
+        "macd_signal": -6.32,
         "trend": "Weak",
         "support_zones": [
-          282.35,
-          279.98,
-          279.81
+          287.16,
+          285.17,
+          284.56
         ],
         "resistance_zones": [
-          282.54,
-          283.5,
-          284.55
+          291.49,
+          293.22,
+          294.93
         ],
-        "volume_latest": 59295200,
+        "volume_latest": 37730500,
         "technical_note": "RSI is in a neutral range. MACD is above signal, suggesting positive momentum.",
         "disclaimer": "Technical levels are context only, not buy or sell advice."
       },
-      "what_to_monitor": "AI team stability, regulatory developments in Europe, and overall tech sector momentum.",
-      "risk_level": "Medium",
+      "what_to_monitor": "Earnings, guidance, sector news, macro data, valuation changes, and official company or fund updates.",
+      "risk_level": "Unknown",
       "relevance_score": "Medium",
-      "relevance_reason": "Captures internal AI engineering turnover and regulatory context.",
-      "alert_tags": [
-        "AI",
-        "Regulation",
-        "Macro"
-      ],
-      "time_horizon": "Medium term",
-      "confidence": "Medium",
+      "relevance_reason": "Basic mode cannot judge detailed relevance.",
+      "alert_tags": [],
+      "time_horizon": "Short to medium term",
+      "confidence": "Low",
       "articles": [
         {
-          "title": "GOOGL Dec 2026 355.000 call (GOOGL261223C00355000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LQXRRRmVpUlNnUWw2X2FjQXFhLUFjVDQ1anpkbTM2bHZ6dUxNSGw5VWZaWEZObjhSY2dmLWtrdFJtMlhHRG9ZeDNFZ3RweWxnbC1Tck9uZk5kcGhIblJCaGxaa2p4Rkk?oc=5",
-          "source": "Yahoo! Finance Canada",
-          "published": "Mon, 21 Dec 2026 00:12:19 GMT"
+          "title": "GOOGL Dec 2026 302.500 put (GOOGL261216P00302500) stock price, news, quote and history - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uMGtHSk95TFU1QVowbG9sQjRLSHcxcXNieHNZUjNGTG82OFAwcE1YRXVrR2lGOTRqRnpGZ1drQUIwOEExMXlOQVVWMEVTVWw0Y3ptQ0FNRk0xZUdIbDlkUDNpR1Bpanc?oc=5",
+          "source": "Yahoo Finance UK",
+          "published": "Tue, 22 Dec 2026 00:48:28 GMT"
         },
         {
-          "title": "Google loses second AI safety engineer this month as Neel Nanda resigns - Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV2pmODBHb3VxSUcwSndEaVdJOVlQSHJGUnZMWWdtYnFPdHBpSW5wc0tWTG85eVItdVdoaHVSSHowTVZlZ1F4YkF0Q3ZXYWVwVWg2RjhNdXpLWmNTVFJHN0xZbUUzR2taU05QWnZoOHZSMHl3UlVRcE03WFRqYXk0N1JQSmtvbW85bHVDQnQ5SlNZd2s3Y0tZY2dGNW1sTnJjSlowRE1lQ0tKSmxxcnc?oc=5",
-          "source": "Seeking Alpha",
-          "published": "Mon, 21 Dec 2026 05:38:55 GMT"
-        },
-        {
-          "title": "GOOGL: Alphabet Paid Only $362M EU Income Tax in 2025 - GuruFocus",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOE5EaFdVSkVEc2JwLVVBVkQ2UUh5bUZBS2MwbUFQdUE2OEdCR1pwRklIeFRxZDYza0VERjUxWWk4Q3JYOHlZYnhhVDh0UFE0UkpZVjYwd04zc0o0R0dFUWpadHk4UFVEeklEM3ctS2hwWmFJZ1BpV2dkSXhYd0dyZTFfVHhlZHZkQUFYNmp4S0dXMFkx?oc=5",
+          "title": "Why Alphabet (GOOGL) Stock Is Up Today: New Gemini Helium Model - GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNclNWb21NeXNtMW9yRlpSdWhucTZNQWJSNXdiY1FicnFOVW1iU1ZSNXNwa3hpR0pKeE1OYVdqZDlQb2VyN1hCV2pSSEtta3I3LVhaUVN3cFFJY2dlckZwOWNfM2k2bThCM3VFMnBlT3pyZWdaY1A2Y2sybW94QnFlNVZONm1FNXl2Wm04VTFZRkFtTTVIbFBfLURRN1lwUzhJ?oc=5",
           "source": "GuruFocus",
-          "published": "Mon, 21 Dec 2026 03:52:37 GMT"
+          "published": "Mon, 21 Dec 2026 15:22:26 GMT"
         },
         {
-          "title": "Dow Futures Slip, S&P 500, Nasdaq Futures Climb Overnight After Winning Week On Wall Street — ANT, META, GOOGL, AMZN Stocks In Focus - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVjBuV21FWHJzM3p6ZGJDZjlUQ3NFVllHRUJGT0R5emhtZURJTlVsRjViWmkyNkZzN2RsREdaLWEzRDJueWpYbEhLbm1LSl96ZS12YlBfY1Q3WDJuRkhoZGpURzBxQmxzbURfd0NUNmc1TE1OWDNNeDV0Ymp4TDljSEs5d2RqWExCT1RTa1hiZXk?oc=5",
-          "source": "Yahoo Finance",
-          "published": "Mon, 21 Dec 2026 04:01:00 GMT"
+          "title": "Why Is Google Stock Rising in Premarket Trading Today, December 21? - TipRanks",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYUVmRnhCdEF0OUJVUG45UndUVUpyeWV2cnZnQ3BHYndJU1U4QjRJWHk0OHRSa25DX2pXdlBlTXVXYk53Z1BPU1ZrQy1tZnJJMW1kQlI3TGYwTmFsb052c09zMUFOZzNLSER3X2dVOVktNFkyYlFOYncyZEQtVkNlNWhWWWZzdVdZQkVySnpENmRyVmo2OHFmNWE2Yw?oc=5",
+          "source": "TipRanks",
+          "published": "Mon, 21 Dec 2026 13:00:56 GMT"
         },
         {
-          "title": "GOOGL Dec 2026 260.000 put (GOOGL261221P00260000) stock price, news, quote and history - Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1Z0tUQllpTzl5cUxmbHRkT0xJSnUwb2I1M24wZHk2UUxGMDNoVXNpcUxLOEpPNUxKSzRGYmZ0NEI3ckNiUXE0OHFKdFF0dmk2OUN3cGZqR0JlQmRFVDhLMXpTRVlmSkE?oc=5",
-          "source": "Yahoo Finance UK",
-          "published": "Sun, 20 Dec 2026 20:52:37 GMT"
+          "title": "SPY is up 0.7% today, on GOOGL stock price movement - Quiver Quantitative",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUc3RndYVTY1N2ZBcmhhMEx3Ml9sTVFaNmttQjllMTJUY0ZkQkNmUFktejktbDFOWmpxdGFpRFVWODg1VlgzWFpxTzFIS3VFS0xRbTRnaEZjZk8teFduZTZmUFlqQW5TSGZidG05Q19XTnZ5OEdGalZ1SkkyOU4zODlRWGoxdWtPQnRXRzlzcUZDdw?oc=5",
+          "source": "Quiver Quantitative",
+          "published": "Mon, 21 Dec 2026 16:15:00 GMT"
         },
         {
-          "title": "GOOGL Dec 2026 322.500 call (GOOGL261221C00322500) stock price, news, quote and history - Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SYzNRQ2dLcGVMd05OT3d0QUR2LWV3OTNHYjBlLUtveDZiN0hzei12X2xUX0JEVzhBcFRBWnRzNTFGUmQ5UU1iWWxCbVZVdm12V3VJS0FjTzkxTENOZFR3TUZOOEkwVms?oc=5",
-          "source": "Yahoo Finance UK",
-          "published": "Sun, 20 Dec 2026 20:24:05 GMT"
+          "title": "GOOGL Dec 2026 307.500 call (GOOGL261223C00307500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZWGlPQUFPdkZlSThIZ2ZqMU5JLXBWekNEZ0E2bnNTeDVoZzdkZkV0Tk9RWk5nS1UwQUllNGxvcHYxSTZnS1F4QlloUl9KXzNFTF9pSmJablo3MVFDZE9jcGxKQWhVT0U?oc=5",
+          "source": "Yahoo! Finance Canada",
+          "published": "Mon, 21 Dec 2026 22:47:09 GMT"
         },
         {
-          "title": "GOOGL Dec 2026 295.000 put (GOOGL261221P00295000) stock price, news, quote and history - Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NOU92SWZXVUZzYXRCZVhLcmNwTWZnUG1CS0ZXMUlNcUhvMTBiSkxNNjBDeVBIV1B1T1RjaVd5Q09CbmFhaVhxbWQwX1pFZnNJOEU2OS1oVXM0Z0FCcG9EZnFYb2h3S3M?oc=5",
-          "source": "Yahoo Finance UK",
-          "published": "Sun, 20 Dec 2026 19:59:47 GMT"
+          "title": "S&P 500 SPX, Nasdaq IXIC, Dow DJI Extend Rally as GOOGL Jumps 4%; SPX Eyes 7,500 - TradingNEWS",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYnFZTzFpVm53alJqY0tyd1BjLVZxSm82RjMzWlM0SzR1QTVTTGQ5OGdSZVJ0WDc2aW95SS1haENSeXRsMWt2MzN6VXdKaGQzemdlblAxdVV0MUVIajhMdzVfSzk2cHZGbEFxMG9qa2NzZzNtVzQ5NTFCYmxaTFVwX1VRQl9RdUpyZVVTSERTcGlBWHk4WmRCYTBBd0JORWUwRUhGWldiN29QOWwwZjRIWlI4TW53S2MtSy05OFFWaUdsZUlf?oc=5",
+          "source": "TradingNEWS",
+          "published": "Mon, 21 Dec 2026 16:35:19 GMT"
         },
         {
-          "title": "GOOGL Dec 2026 265.000 call (GOOGL261221C00265000) stock price, news, quote and history - Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yRWJ6aUpsMDhoWDgwb09EOFZXM2d4TjlEMTByWmM4WER0eDg5M3BqTDJRYkJfT1dBbW5ROGJZWkJNXzhOYVJXQV96WTY1cTcta0lFNndDR1d5WTRsN1VTaHFPX2UwYVU?oc=5",
-          "source": "Yahoo Finance UK",
-          "published": "Sun, 20 Dec 2026 19:43:07 GMT"
+          "title": "(GOOGL) Google Tests New AI Search Ads to Boost Revenue - GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcW5kbEdhd0szVmhRWXA2ZFA1MFZvNm9MdzF3NTNWSjI2amMxaDItMDh1NHFfczdVbWFMel9IOVJpT0x0MUVZMmdESUt1RTlyam9wQzJqUGFfR0tmc3JrMGh3RkdUelBqSVVJRTZKTHBqR2YxRWlmUUZLZS1sMGppM2t6bU5VNmhpZWZCR0tCRXVwcHRrbWdr?oc=5",
+          "source": "GuruFocus",
+          "published": "Tue, 22 Dec 2026 07:02:21 GMT"
+        },
+        {
+          "title": "Alphabet Inc Stock (GOOGL) Moved Up by 4.18% on Dec 21: Facts Behind the Movement - TradingKey",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQTh6aG8zODdYVWNZWThnRUNfOGFPMF9Rb1BIVktTRWxPUjdMcTZkZ2ZGVVllZDFaVzQxcWRvUG5SVmtOb3ZIcWpSWnFMbGtjYy03MXFCaTFzYmhkcWZSdTJxd0VaQW5LUnJ4NkE3bmI1VzE1c0JwdjZ5MzFocjJnSm1CZXczN0owWVM2SQ?oc=5",
+          "source": "TradingKey",
+          "published": "Mon, 21 Dec 2026 15:15:14 GMT"
         }
       ]
     },
@@ -278,62 +239,96 @@
       "target_weight_pct": 11.3,
       "weight_gap_pct": 0.0,
       "allocation_status": "Near target",
-      "article_count": 1,
-      "key_news": "VXUS remains influenced by global macroeconomic conditions, tokenized ETF market developments, and international equity sentiment.",
-      "key_takeaway": "VXUS remains influenced by global macroeconomic conditions, tokenized ETF market developments, and international equity sentiment.",
-      "impact": "Broader cross-border sentiment shifts will dictate whether international equities break out of current downtrend parameters.",
-      "possible_impact": "Broader cross-border sentiment shifts will dictate whether international equities break out of current downtrend parameters.",
-      "bullish_points": [
-        "RSI sits in a neutral zone at 44.63.",
-        "Broader global market stability helps anchor international allocations."
-      ],
-      "bearish_points": [
-        "Trading below both the 50-day (79.29) and 200-day (80.38) EMAs.",
-        "MACD remains below its signal line indicating persistent downward momentum."
-      ],
-      "valuation_context": "No specific valuation metrics or earnings updates were reported in the current news cycle.",
-      "technical_summary": "Last close at 76.92 in a downtrend. RSI is 44.63, with immediate support located at 76.61 and resistance at 77.00.",
+      "article_count": 8,
+      "key_news": "VXUS Vs VTI: Foreign Stocks Led, Then Lagged - Yahoo Finance; VXUS Offers Global Diversification as US Stocks Maintain Their Lead - Peradaban.id; VXUS Trails US Stocks as Investors Weigh Global Diversification - cwibc.co.id",
+      "key_takeaway": "VXUS Vs VTI: Foreign Stocks Led, Then Lagged - Yahoo Finance; VXUS Offers Global Diversification as US Stocks Maintain Their Lead - Peradaban.id; VXUS Trails US Stocks as Investors Weigh Global Diversification - cwibc.co.id",
+      "impact": "Basic mode: review the linked sources to judge possible effects on sentiment, fundamentals, sector trends, or valuation.",
+      "possible_impact": "Basic mode: review the linked sources to judge possible effects on sentiment, fundamentals, sector trends, or valuation.",
+      "bullish_points": [],
+      "bearish_points": [],
+      "valuation_context": "No AI valuation context was generated. This is not a buy or sell recommendation.",
+      "technical_summary": "No technical analysis was generated.",
       "technical": {
         "ticker": "VXUS",
         "company": "Vanguard Total International Stock ETF",
-        "last_close": 76.92,
-        "last_date": "2026-12-18",
+        "last_close": 77.59,
+        "last_date": "2026-12-21",
         "ema20": 77.57,
-        "ema50": 79.29,
-        "ema200": 80.38,
-        "rsi14": 44.63,
-        "macd": -0.92,
-        "macd_signal": -0.88,
-        "trend": "Downtrend",
+        "ema50": 79.22,
+        "ema200": 80.32,
+        "rsi14": 48.03,
+        "macd": -0.81,
+        "macd_signal": -0.87,
+        "trend": "Weak",
         "support_zones": [
           76.61,
           76.5,
           76.42
         ],
         "resistance_zones": [
-          77.0,
           77.7,
-          77.97
+          77.97,
+          78.52
         ],
-        "volume_latest": 11273200,
-        "technical_note": "RSI is in a neutral range. MACD is below signal, suggesting weaker momentum.",
+        "volume_latest": 13299200,
+        "technical_note": "RSI is in a neutral range. MACD is above signal, suggesting positive momentum.",
         "disclaimer": "Technical levels are context only, not buy or sell advice."
       },
-      "what_to_monitor": "International macroeconomic data releases and currency fluctuations affecting global indices.",
-      "risk_level": "Medium",
-      "relevance_score": "Low",
-      "relevance_reason": "News input is minimal and largely peripheral, lacking direct company catalysts.",
-      "alert_tags": [
-        "Macro"
-      ],
-      "time_horizon": "Long term",
+      "what_to_monitor": "Earnings, guidance, sector news, macro data, valuation changes, and official company or fund updates.",
+      "risk_level": "Unknown",
+      "relevance_score": "Medium",
+      "relevance_reason": "Basic mode cannot judge detailed relevance.",
+      "alert_tags": [],
+      "time_horizon": "Short to medium term",
       "confidence": "Low",
       "articles": [
         {
-          "title": "Top Tokenized ETFs by Market Cap - Coingecko",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0zWFpsQ0xndFBVeFkxakVrWDVZUFpwNmRSdk9jLWQ3WTlUYXhBOWtnTjE1RXhaN0xPMEQyZGFfd1pRVTlYOF9hZg?oc=5",
-          "source": "Coingecko",
-          "published": "Sun, 20 Dec 2026 13:04:23 GMT"
+          "title": "VXUS Vs VTI: Foreign Stocks Led, Then Lagged - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUEtXV1cxb092MU84LTB5aHd3NkdFVnlJOFgyUGM0dW0wRzVDVWt3MGFQMDZ6WHh5QUVWOHhjWTZmZjF1UnJLY3VUdzdPTjVkS3dBeXU4Umkzckd2azVoVGtpMW1NVXQtcFdCTzFmRHNKTzFZbzY4UjFVcTVITG1lYTVMalg4UUxVd0JFV1kyYWdILWFKMzVmUUREOFZfeVk?oc=5",
+          "source": "Yahoo Finance",
+          "published": "Mon, 21 Dec 2026 20:00:06 GMT"
+        },
+        {
+          "title": "VXUS Offers Global Diversification as US Stocks Maintain Their Lead - Peradaban.id",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xUFVSNUVzYXVQSUtZcTlqcmZmU3ZHZ3lPN2x3ZGZJcXd5VS0yV1ZiUjdFbE1Tc1FBMmc5d0VWSUJlT3l3QzR6bUtnYkkxcnpYRHd2d2p0UU5EOTJZVmoxN3laemxvek0x?oc=5",
+          "source": "Peradaban.id",
+          "published": "Mon, 21 Dec 2026 16:30:10 GMT"
+        },
+        {
+          "title": "VXUS Trails US Stocks as Investors Weigh Global Diversification - cwibc.co.id",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CZThoMkdsM2dmdHpRZ0I0ZWpTZVo3M2RndExMbEpjREhTVFl3ejBjUksteUIxN1ZORGlJWjB1YTA2MXJUZzhqZzRjMDJXOWdGQ0hVQ0t3SmVVdGFsUmhNdTBvM1VCb3prcWkw?oc=5",
+          "source": "cwibc.co.id",
+          "published": "Mon, 21 Dec 2026 16:31:58 GMT"
+        },
+        {
+          "title": "3 Market Risks That Could Define 2027, and an ETF for Each - The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQXNHcFdjUHh4UUFMYnd3eldaN0w5NGxNSDJJQnM4Y3lrTzc0dWlxa1NHVlc1ZzNTbG5WVDh0Q2UyNndBZml0Mk9sU2RtbXI3MVZwTW14Um1zUFZBdTVfd3kyNHpybmZVY2pkeXh6N3BRRXRNSEItc0JsaGVreWstV2ZpNkFiYWJZQUtZU25lZXVqYzZROWo2Q1owQjFKME83VGthRGdEMA?oc=5",
+          "source": "The Motley Fool",
+          "published": "Mon, 21 Dec 2026 19:45:01 GMT"
+        },
+        {
+          "title": "International ETF Adds Diversification as US Stocks Lead - Limapagi",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1XMXpJZ3MtRENYSzNDd0dPcGhKU09pejF3X3hKcjZmRmozNXNRYnBxX0J1SEtuS0dnYlpWd0lsRnlOYjd3VDRJQ3B3YnRTX1VvTzAtQzlDVzBhWFZrQ0xXT2ppZ09CcUFZd0Rzb3EtS0t4aExLenBRMnh3?oc=5",
+          "source": "Limapagi",
+          "published": "Mon, 21 Dec 2026 16:27:12 GMT"
+        },
+        {
+          "title": "VXUS Expands Global Exposure as US Stocks Maintain Their Lead - BeritaJejaring.co.id",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBPN00zS21QOG9mYWpQaUZvR1d5YWptY1JsaDRzYzV5T0NfRkRmUmtfQUY0WC1MZnlEdklTMWNDZ3pTRUxnMHZnTkxTTHNRQ29CeTNNbGxTdGRKaXREQUxDU0NGZnpWb3dYQ0tHb0plcWd0bDA?oc=5",
+          "source": "BeritaJejaring.co.id",
+          "published": "Mon, 21 Dec 2026 16:29:42 GMT"
+        },
+        {
+          "title": "VXUS Trails VTI as International Stocks Face Long-Term Headwinds - bsinews.id",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wb2pEazFqWTV5RWdVc0hVYmFoNG02Q0hvM1F0c2tURUlzU2lSZnFiODRReHZodWRTbWdWM2JjU1p2MmhQOGNETHFDd1ZpcXJTWFA4TE1pWmxua2tvN3AzczIwS2VtTnlpeHpmag?oc=5",
+          "source": "bsinews.id",
+          "published": "Mon, 21 Dec 2026 16:29:14 GMT"
+        },
+        {
+          "title": "VXUS Expands International Stock Exposure With Low Fund Costs - Demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1NY1BOT1pqTGNsTlVVeUIxUmlicTlmdlJFWjYzN0NSMnhOa1FjRDZuOHJFZEdGNG5jc09PVFh5YlZCcmRUYnJUWS1wclcxZTJ5YndKN0dBQThSVWpROVlHeXAtSWpnbnVkVGZJaS1B?oc=5",
+          "source": "Demokratis.co.id",
+          "published": "Mon, 21 Dec 2026 16:37:42 GMT"
         }
       ]
     },
@@ -346,105 +341,96 @@
       "target_weight_pct": 10.5,
       "weight_gap_pct": 0.0,
       "allocation_status": "Near target",
-      "article_count": 10,
-      "key_news": "XLV faces technical resistance near $178.40 while broader healthcare headlines highlight developments across major sector components and M&A speculation in related equities.",
-      "key_takeaway": "XLV faces technical resistance near $178.40 while broader healthcare headlines highlight developments across major sector components and M&A speculation in related equities.",
-      "impact": "Rejection at overhead resistance could trigger a consolidation phase toward established support levels.",
-      "possible_impact": "Rejection at overhead resistance could trigger a consolidation phase toward established support levels.",
-      "bullish_points": [
-        "Trading comfortably above its 200-day EMA (167.58), reflecting a solid structural foundation.",
-        "Active sector-level catalysts and buyout speculation in peer names keep investor interest high."
-      ],
-      "bearish_points": [
-        "Recent price action was rejected at the $178.40 resistance level.",
-        "RSI at 43.10 suggests softer short-term momentum."
-      ],
-      "valuation_context": "News points to technical boundaries and sector sentiment without explicit valuation claims.",
-      "technical_summary": "Last close at 178.04 in a sideways/mixed trend. RSI is 43.10 with MACD below its signal line, showing immediate resistance at 178.40 and support at 177.46.",
+      "article_count": 11,
+      "key_news": "UnitedHealth Fell Most In 4 Of XLV’s 8 Falls - Trefis; XLV Jan 2027 182.000 call (XLV270129C00182000) stock price, news, quote and history - Yahoo Finance UK; XLV Dec 2026 177.500 call (XLV261224C00177500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "key_takeaway": "UnitedHealth Fell Most In 4 Of XLV’s 8 Falls - Trefis; XLV Jan 2027 182.000 call (XLV270129C00182000) stock price, news, quote and history - Yahoo Finance UK; XLV Dec 2026 177.500 call (XLV261224C00177500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "impact": "Basic mode: review the linked sources to judge possible effects on sentiment, fundamentals, sector trends, or valuation.",
+      "possible_impact": "Basic mode: review the linked sources to judge possible effects on sentiment, fundamentals, sector trends, or valuation.",
+      "bullish_points": [],
+      "bearish_points": [],
+      "valuation_context": "No AI valuation context was generated. This is not a buy or sell recommendation.",
+      "technical_summary": "No technical analysis was generated.",
       "technical": {
         "ticker": "XLV",
         "company": "Health Care Select Sector SPDR Fund",
-        "last_close": 178.04,
-        "last_date": "2026-12-18",
-        "ema20": 180.61,
-        "ema50": 179.6,
-        "ema200": 167.58,
-        "rsi14": 43.1,
-        "macd": -1.19,
-        "macd_signal": -0.39,
+        "last_close": 178.06,
+        "last_date": "2026-12-21",
+        "ema20": 179.71,
+        "ema50": 178.84,
+        "ema200": 167.0,
+        "rsi14": 45.1,
+        "macd": -1.17,
+        "macd_signal": -0.55,
         "trend": "Sideways/Mixed",
         "support_zones": [
-          177.46,
-          177.24,
-          175.89
+          177.68,
+          176.75,
+          176.53
         ],
         "resistance_zones": [
-          178.4,
-          179.46,
-          179.64
+          178.74,
+          178.92,
+          179.1
         ],
-        "volume_latest": 14543000,
+        "volume_latest": 9250600,
         "technical_note": "RSI is in a neutral range. MACD is below signal, suggesting weaker momentum.",
         "disclaimer": "Technical levels are context only, not buy or sell advice."
       },
-      "what_to_monitor": "Defense of the $167.25-$177.46 support zones and broader healthcare regulatory headlines.",
-      "risk_level": "Low",
+      "what_to_monitor": "Earnings, guidance, sector news, macro data, valuation changes, and official company or fund updates.",
+      "risk_level": "Unknown",
       "relevance_score": "Medium",
-      "relevance_reason": "Provides clear technical resistance levels and sector headline tracking.",
-      "alert_tags": [
-        "M&A",
-        "Macro"
-      ],
-      "time_horizon": "Medium term",
-      "confidence": "High",
+      "relevance_reason": "Basic mode cannot judge detailed relevance.",
+      "alert_tags": [],
+      "time_horizon": "Short to medium term",
+      "confidence": "Low",
       "articles": [
         {
-          "title": "XLV Dec 2026 176.000 put (XLV261224P00176000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JVDhHd1gxQUstUDBKcDc3dUxiRGkxR0M2dFpXQzc4M2p1TUo5QkNkUzNDYmFSQzlMVnBfb3lUQnBuaWdzM3NaRkZSbDhuM1MwSVpGRVlYaDh4MHNMRVExcDg2d3c?oc=5",
+          "title": "UnitedHealth Fell Most In 4 Of XLV’s 8 Falls - Trefis",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUHRIMlZSNlpfUmJjRHQ2MlVYVUJzRjhSMEpLR0U2bmZZQ2FrLUxUQm1NOHkxMDZOaDFpNDJ5enBKZUFaZ0lObXlTc3NwM2h1elVUbHVZVUJXUnFSMVBHWVhTU3BOdHAzZ3B6b3RHTTJpaThNejdMdmlBT3M0akgwbkJxSWVqVHkzTm5LZTBRbHZOdVFhMjEyNVlyNDk4Ylpyb0lJZHlfLVVrcUYtb0NNYm5va0xyX3hoRjdZQXMyLVQ0RmtyNXE5SnVR?oc=5",
+          "source": "Trefis",
+          "published": "Mon, 21 Dec 2026 14:31:15 GMT"
+        },
+        {
+          "title": "XLV Jan 2027 182.000 call (XLV270129C00182000) stock price, news, quote and history - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fUzZhdUNmdnUxNEd5dW9waWNxcXJObDc4bUJRRTFGT1hjLXdhTDFoZ010NEJoRGhQMHc1WloydHgzcmJ5OGJidzNnME44Q3hwQXhiYUxOSDhMa2FZNEdGOUItMjU?oc=5",
+          "source": "Yahoo Finance UK",
+          "published": "Mon, 21 Dec 2026 20:04:15 GMT"
+        },
+        {
+          "title": "XLV Dec 2026 177.500 call (XLV261224C00177500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YTmZlMkJpOXJxSlMzMnhrS2lwbWJ3UlhyWG9jcnJuYjdDc2hNY1BITUpHSnlOdDhuN2xDclJzb19pVG1TT2pXOXdpNVBpUFZqcmRtU1U3d1VGYVFVandRSW5YU3c?oc=5",
           "source": "Yahoo! Finance Canada",
-          "published": "Sun, 20 Dec 2026 17:56:53 GMT"
+          "published": "Mon, 21 Dec 2026 14:21:27 GMT"
         },
         {
-          "title": "XLV Jan 2027 189.000 call (XLV270129C00189000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1LTRLWExaX2hzSXl1cFdVbXRtVWJ2TmJsLU45T0hEZ1cyOEhoeUUydkxZTzZ2WE9wMWdZX3V6RGE2X084eVZuTnFuTl9LeDNTb3pDWG5obXktSWJqX1BNcGRxb08?oc=5",
+          "title": "XLV Dec 2026 171.000 call (XLV261224C00171000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DS1Y3RlQ0YmtiZTF2TTJPSGtHakRwMFFBSGtjenRVcjhBNGRmUzlORUZoNl81OEJWVktEMVpKejdRYUxjNkx0ZVdKUlRDTjFLUkxrVG5ZODE3RlAzalV4LUkxejI?oc=5",
           "source": "Yahoo! Finance Canada",
-          "published": "Sun, 20 Dec 2026 08:47:45 GMT"
+          "published": "Mon, 21 Dec 2026 13:30:16 GMT"
         },
         {
-          "title": "XLV Rejected at $178.40 Resistance, $167.25 Support Next - Stock Traders Daily",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVl9ETHVOWFhaREJBZGVfQVQxbGxKd2pQblRWNGhfeWRFN05yU1RjOUlOWWJ1THlKaG91ZXo0UW1tcUE1V2o1RzUzMnpuMms0elktSHZsM0NMNERqelFWY196cFp6czEtSFBaT19vYzhDb2NvU2pLNlhNdXZCMHZacjg4OTJsRDdfZ0NVWlJMcm45T1hxRzg5R3pGWG5yYk9wbnU2T3VramoxSFkteUFwRFI0encwdHVnWVBBVlEzQQ?oc=5",
-          "source": "Stock Traders Daily",
-          "published": "Sun, 20 Dec 2026 09:56:02 GMT"
-        },
-        {
-          "title": "Notable healthcare headlines for the week: UnitedHealth, Boston Scientific and Eli Lilly in focus - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZmdhcXh2dlloeWJ4OHZEU2lQdGhzRm5yVzFMOFpEV09hSklUOWxqSnJKVFg5WS1xaTcwemRWNlpITTNxTjEtZ2ZkWFl1dXhRQkNnZjREampDUVI3cmZpQ05mUkgxeU95bF81elVhUXAwc0tqQndEQUJJU1VrQ21Ma09nN2xCODJIdTVtYXY2aThuUE9qc3ZHSHk0UlZIMndrMDJIRFZYcmVFYVJkcmYyU0ZjWUdZMlM5VzNQbl9TVHZEaTVuaFVvVGlyWGpGR0lPWjE4VlhZZG9TVXZWM19PR01JRmFWaG03RVpQWWsycw?oc=5",
-          "source": "TradingView",
-          "published": "Sun, 20 Dec 2026 14:05:58 GMT"
-        },
-        {
-          "title": "XLV Mar 2027 120.000 put (XLV270319P00120000) Interactive Stock Chart - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XZzU4eGJjYWtMSTlGeUpxX3g0RGdpN3ZWYWxZTXNoeFBpZXpBWXlsellxRmpjbmtBaFg0NnZhRmhPSDZ5eS1GNDBKTG1YU3BfM0QwWXpsUW8zS3ZiVkZhcENkQjBCTmdt?oc=5",
-          "source": "Yahoo Finance",
-          "published": "Sun, 20 Dec 2026 19:38:35 GMT"
-        },
-        {
-          "title": "VKTX Stock Rallies 28% In Four Sessions As Buyout Speculation Builds – Here’s Why AbbVie’s Flight Trail Has Viking Traders Watching - Stocktwits",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNnNSTjB2ekhsTE9kR3h6clMxNjBWODIzQTQzZVhBOUFSX2UtRDlDemNEYjNrR3QwZ1pSaDdabFVON1RVRldPdXJCSjFKYmlkUTg3ZVNBMll0US1aMDZCbHI3Z1pwNXMtUno4OE43WUhQUEp6VnlBZlZkX25NSU4zUEN0ZjZpNkFYNmp6SExQdzJJT2FWejRWZ2x1R2VadC1kVDdkb2lQam51ZERvS05YLVRlOUFJY2J1REZiZFdJMHdwM0IyVldPT2JkVXlKOTFiQlAw?oc=5",
-          "source": "Stocktwits",
-          "published": "Sun, 20 Dec 2026 13:41:02 GMT"
-        },
-        {
-          "title": "XLV Jan 2027 189.000 put (XLV270122P00189000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FUFlOMC1iTVZFOHBVcEd6bkh4cmIxN3daUGg5N1dDRUVMTnB1SWNUTFBqMUpCWDI3VzJXMU9TT1ZHcmFqQUpQUDhlRHl3UmxXU1dNY0wwUHY3ZTViNXI0eFl2d2JGbEtpM2kxSw?oc=5",
-          "source": "Yahoo! Finance Canada",
-          "published": "Sun, 20 Dec 2026 15:16:28 GMT"
-        },
-        {
-          "title": "XLV Dec 2026 193.000 call (XLV261224C00193000) interactive stock chart - Yahoo Finance Australia",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXZ1VPNDZGUnBCLW4ySGZfYXdGTC1DY0RndGhaWVN6ZGZBb2ExZzNkX2dwWWc4cWpwQ2JGQ0Z2NHZPVVRJRU5GYTU2TWw2ZU03cFJEZWo0NVYwUHhjUlNXekkwbEJqZWl0bGwzZA?oc=5",
+          "title": "XLV Dec 2026 190.000 call (XLV261224C00190000) stock price, news, quote and history - Yahoo Finance Australia",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE95YmEzcHdvNllHSGtRcDkxWWlqdGlfT2txM3BGTElGR2xlMzdrTWhUTGhVV1I4ajZtQ1RrOFN3Y0Vsb0lPdnBXakNtMXNuYnlyRmxxTFMyNHJvNmtGdGI4cVFyWlk?oc=5",
           "source": "Yahoo Finance Australia",
-          "published": "Sun, 20 Dec 2026 11:10:52 GMT"
+          "published": "Mon, 21 Dec 2026 18:09:49 GMT"
+        },
+        {
+          "title": "XLV Dec 2026 187.500 call (XLV261224C00187500) stock price, news, quote and history - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYMmtQVWFGbjRIaUNpWWNUdHY0SGlRZ2NHUTVDekhOZ29lZ3ZkUFdpTkNHMGtaOHlNNzRBMk4waEFpc1ZzbHRzT3c1X0NhZ0h2Y0dUVUU0bUJFa0tldXFwWmRBOEg?oc=5",
+          "source": "Yahoo Finance UK",
+          "published": "Mon, 21 Dec 2026 11:59:29 GMT"
+        },
+        {
+          "title": "XLV Dec 2026 191.000 put (XLV261224P00191000) stock price, news, quote and history - Yahoo Finance Australia",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PZFBhT1NnRlU4cDRVd1FobV83ZW4xSnNZbHZtTkFBczRLOUoySFVJNHRSUDU0czNtZU9nT1VJTnNjS1REVDZFSmZFWWppN0lOWUFIZzJCQm5iXzFnT3FVUzZsckU?oc=5",
+          "source": "Yahoo Finance Australia",
+          "published": "Mon, 21 Dec 2026 14:48:45 GMT"
+        },
+        {
+          "title": "XLV Dec 2026 155.000 call (XLV261224C00155000) stock price, news, quote and history - Yahoo Finance Australia",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBOTUVqQ3AyYlJOZEx4LWxsOXkzZHRleHRLV0xFZmNUWDBGbnF1SGhzNnBxOUhnY3pBQ2FMMmZ6YVM2UUltVHFHNWxpRGU3QkpQYUhIMWZZeGpkWm9JejRLeVBjOWQ?oc=5",
+          "source": "Yahoo Finance Australia",
+          "published": "Mon, 21 Dec 2026 12:55:55 GMT"
         }
       ]
     },
@@ -457,32 +443,26 @@
       "target_weight_pct": 8.01,
       "weight_gap_pct": 0.0,
       "allocation_status": "Near target",
-      "article_count": 43,
-      "key_news": "Microsoft advanced initiatives in AI-driven cybersecurity pricing models and accelerated its quantum-safe defense timeline to 2027, riding broader technology sector recovery momentum.",
-      "key_takeaway": "Microsoft advanced initiatives in AI-driven cybersecurity pricing models and accelerated its quantum-safe defense timeline to 2027, riding broader technology sector recovery momentum.",
-      "impact": "Proposals for compute-priced AI cybersecurity and quantum readiness highlight ongoing product evolution and long-term enterprise positioning.",
-      "possible_impact": "Proposals for compute-priced AI cybersecurity and quantum readiness highlight ongoing product evolution and long-term enterprise positioning.",
-      "bullish_points": [
-        "Proactive leadership in advanced cybersecurity and quantum-safe defense timelines.",
-        "Participating in broader tech sector rallies."
-      ],
-      "bearish_points": [
-        "Trading below its 20-day (460.58) and 50-day (482.89) EMAs.",
-        "MACD remains negative, indicating that broader momentum has not fully recovered."
-      ],
-      "valuation_context": "News highlights strategic technological rollouts and analyst price discussions rather than standalone valuation ratios.",
-      "technical_summary": "Last close at 452.15 in a sideways/mixed trend. RSI is 43.23, with support at 450.00 and resistance at 457.89.",
+      "article_count": 60,
+      "key_news": "Microsoft Corporation (MSFT.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada; Microsoft CDR (CAD Hedged)(MSFT) Stock Price Today | Quotes & News - Moomoo; Microsoft, Palantir, Apple among Yorkville Ives favorite stocks for 2027 (MSFT) - Seeking Alpha",
+      "key_takeaway": "Microsoft Corporation (MSFT.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada; Microsoft CDR (CAD Hedged)(MSFT) Stock Price Today | Quotes & News - Moomoo; Microsoft, Palantir, Apple among Yorkville Ives favorite stocks for 2027 (MSFT) - Seeking Alpha",
+      "impact": "Basic mode: review the linked sources to judge possible effects on sentiment, fundamentals, sector trends, or valuation.",
+      "possible_impact": "Basic mode: review the linked sources to judge possible effects on sentiment, fundamentals, sector trends, or valuation.",
+      "bullish_points": [],
+      "bearish_points": [],
+      "valuation_context": "No AI valuation context was generated. This is not a buy or sell recommendation.",
+      "technical_summary": "No technical analysis was generated.",
       "technical": {
         "ticker": "MSFT",
         "company": "Microsoft Corporation",
-        "last_close": 452.15,
-        "last_date": "2026-12-18",
-        "ema20": 460.58,
-        "ema50": 482.89,
-        "ema200": 468.27,
-        "rsi14": 43.23,
-        "macd": -19.52,
-        "macd_signal": -18.7,
+        "last_close": 458.76,
+        "last_date": "2026-12-21",
+        "ema20": 460.4,
+        "ema50": 481.95,
+        "ema200": 468.15,
+        "rsi14": 46.09,
+        "macd": -17.25,
+        "macd_signal": -18.41,
         "trend": "Sideways/Mixed",
         "support_zones": [
           450.0,
@@ -490,72 +470,69 @@
           441.6
         ],
         "resistance_zones": [
-          457.89,
           462.95,
-          476.54
+          476.54,
+          476.88
         ],
-        "volume_latest": 62650500,
-        "technical_note": "RSI is in a neutral range. MACD is below signal, suggesting weaker momentum.",
+        "volume_latest": 28457500,
+        "technical_note": "RSI is in a neutral range. MACD is above signal, suggesting positive momentum.",
         "disclaimer": "Technical levels are context only, not buy or sell advice."
       },
-      "what_to_monitor": "Adoption rates for new AI-driven cybersecurity offerings and enterprise cloud spending metrics.",
-      "risk_level": "Low",
+      "what_to_monitor": "Earnings, guidance, sector news, macro data, valuation changes, and official company or fund updates.",
+      "risk_level": "Unknown",
       "relevance_score": "Medium",
-      "relevance_reason": "Provides strategic product updates regarding AI security and quantum defense timelines.",
-      "alert_tags": [
-        "AI",
-        "Guidance"
-      ],
-      "time_horizon": "Long term",
-      "confidence": "High",
+      "relevance_reason": "Basic mode cannot judge detailed relevance.",
+      "alert_tags": [],
+      "time_horizon": "Short to medium term",
+      "confidence": "Low",
       "articles": [
         {
-          "title": "Why Is Microsoft Stock Up? MSFT Rises 2.9% as Tech Rallies (Dec 18) - Gotrade",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU1VzNkJ1SUUtV24tSXgtd1N4Q3VrX25sNzdaVHEwOUdSQkliV1RQSjktUmJxUi0yUTF0SGt0VU9EcnJtRUZmQlVuVUxfRUF4V3liLXlLdUE0M0dlU2UySnY2U1JHMVB2WW1uNnU1aUV4MHFFcG9rVHNzSGxHaVV3Q0d0WHc?oc=5",
-          "source": "Gotrade",
-          "published": "Mon, 21 Dec 2026 03:00:00 GMT"
-        },
-        {
-          "title": "MSFT Dec 2026 490.000 call (MSFT261228C00490000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5ZTRTYV9uNFBtNUZzakxadEpQV2ZjVG9GZUxUMVI1emlYOFlFWHl5QVdVXzJjQUdRS0lPbzRkanh1OExOMFJmaVpmaTd2VEVyNlprQ2N2djhveVdUcUg3T05PY3JTQQ?oc=5",
+          "title": "Microsoft Corporation (MSFT.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByeG85WUo5YTRjSlB5MHpqM3RwOTBXLUctMHBLeGs3c0l1d3VEbnhub2lwSW9yZEh2MW54M1dWZmZJeXVQdTg3bUJ4OWQ5dzZQNVgxWE9n?oc=5",
           "source": "Yahoo! Finance Canada",
-          "published": "Sun, 20 Dec 2026 18:39:15 GMT"
+          "published": "Tue, 22 Dec 2026 02:21:25 GMT"
         },
         {
-          "title": "MSFT Stock Down 19%: Citi $650, OpenAI & $33B News - theoptimist.news",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CTDNBQVlRWmVTbmJqcnpZVHVrTEdMRm1Kc0FwV3g1U3JXcWZ0N1JWZk1NZGVVTVBwYnNSMG44d1VkYUd5M0pwVGN1eHpFOEhSR2lkRnliemZ5SXRhaW9vNUxyUGVkazg?oc=5",
-          "source": "theoptimist.news",
-          "published": "Sun, 20 Dec 2026 19:48:42 GMT"
+          "title": "Microsoft CDR (CAD Hedged)(MSFT) Stock Price Today | Quotes & News - Moomoo",
+          "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPd1V1YlFCbExELUJSYlVCWDJCZlhsWUlqaHVqTUpPRWFVX3NFUU9KaTl0em9DbjdMRmlPZjdNLWhud1hIYzItd2NKd1lob0F1aG1Ga2ZOVHd3eGNycFZwMm91YzhVR21NOS1qZVRxRVdHMEJWVjVHVTQ4TVZFU0NKVE1DZEhRS2Nqay1Ucy1hS3pvUlE3YzQtc3Nzb1NrdWdhTDJPZXVsLVRBb3FSQW0yTWNEWURfb0treFZLM3lTVEpwdE9tT2xHX2ZCZnFoeU4xenJJSXFYR19WQ1RFRmYzdFUtN29EdW8zRVJCdTVVSDNFVjc3Z2gzUlZRWmtiT0dGTnFMSnk1TzAxZmdyS21IeURfRG5xX1NwZzhWN3RmM1JWekNzemRRUzc4TjRDUQ?oc=5",
+          "source": "Moomoo",
+          "published": "Mon, 21 Dec 2026 19:07:00 GMT"
         },
         {
-          "title": "MSFT: Nadella Proposes AI-Driven Cyber Defense Priced by Compute - GuruFocus",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVjU5WnRael9iRXcwb2RfVFF4MzZyTndJRHV1MERva2hjWVQ2eFlXcHJJbTNoZzFYYlZ6T2pxT1NlTkVTc055Sk9tcHR0bkZhd3dZd3N4dEF4OUlFaVk3a25kUmlBN211UjVhSnh1c1kySURhTGtzY21FdVlvd01lOTFiR1M4dExiS0VUNEQwQ2tKRnNTRjZqaDBzVU10Qkd5ZUdV?oc=5",
-          "source": "GuruFocus",
-          "published": "Mon, 21 Dec 2026 03:14:34 GMT"
+          "title": "Microsoft, Palantir, Apple among Yorkville Ives favorite stocks for 2027 (MSFT) - Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTFgtUUxkengycklYakpIOU9pT0RuY0l4ZlU5aVk4al90ZUdIQlAyOFEtWEpRZEdDYVJTWHdQeWF3b0g3MWFkdS1rZVNIV25aaU1Hei0wLUlNNElfbmpsMUFNNDdqam9GWnVHMkRJaG13SnhzLTF3X0I2TnJVcmN1TmVqUmhMMERTUUoxQUtVaDR5Rm1vNGd0WThsUjJhREZESWxrSXBWQkNCdDBD?oc=5",
+          "source": "Seeking Alpha",
+          "published": "Mon, 21 Dec 2026 12:47:57 GMT"
         },
         {
-          "title": "MSFT Dec 2026 420.000 put (MSFT261223P00420000) stock price, news, quote and history - Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Pbm1QRHJXQmlDSy1iV19DQW53RGRiWjk2eTRlcTVlcy1ESHFfSjhPZDltQ1NNaDFsMWxmTFI4Ymh0SHFDVFp1VHllTGM0OG5lSEtlNDNndWtTVWREbTJ6c3liTERIdw?oc=5",
-          "source": "Yahoo Finance UK",
-          "published": "Sun, 20 Dec 2026 20:59:25 GMT"
+          "title": "VTI is up 0.7% today, on MSFT stock price movement - Quiver Quantitative",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYk9XSHZrNWduQ3ljTnQ1TUFqOXItWGQ4Rl9qUk1xN19OTVBkLTB0STN0R29kMnJwVnJJNnlua3FlOVplN0tmbk0ydl82R1oxLVdjeFlaOHRrS2pySnJnd2RIY1RfTEo5MXIxckVtcWd6MHVlQ0VUeTBrYzJPSXc3Y3BjMGgyMEFzTHU1VzNmTTU?oc=5",
+          "source": "Quiver Quantitative",
+          "published": "Mon, 21 Dec 2026 16:15:00 GMT"
         },
         {
-          "title": "MSFT: Microsoft Accelerates Quantum-Safe Defense Timeline to 2027 - GuruFocus",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUzVHRVFIRy1iZktsSzZOMHRYSzVXV0tvTTlkcmF3QWlnTWFMcHlOQ3BTYnVzcDdzaS1LYU0tN1BHUTljR1lyVC0ybHc5WlA2MnlVZVp3dnB0X3RMQVVpRVdLbnhwTUhzczZtMHdoUXJIay13Y2FSQlhnU0VkclhRcnBtOWZzVTRobll3S0xmREMxbnpHeHBxUG1CaDVMMEtiN3pXUg?oc=5",
-          "source": "GuruFocus",
-          "published": "Mon, 21 Dec 2026 01:50:19 GMT"
-        },
-        {
-          "title": "MSFT Dec 2026 360.000 call (MSFT261221C00360000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQX2MxY3RJaWN2Y0prWFkxLWNDNXgyTkcyd0hWeHJlM2EwLTJ1SkpyMWJFYXNoYnAtcmJvY2ctOWNuT2RhcG0ybVBMcGVYWnFrWDJVOEFzakxoVTYxSXZNdGdCOE5wZw?oc=5",
+          "title": "MSFT Dec 2026 397.500 call (MSFT261223C00397500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAzdURYOFBLd2xEODMwZGQ5Z2htRXFpZlN0c0k5UGY4LXpGVEJEcjZXWnEyNEJhZFliOUk5WGxueFgzTTdwZkl6S1lvZlBZM0kzdEtmc0xGQUhWU2VzbzlHN193c1ZfUQ?oc=5",
           "source": "Yahoo! Finance Canada",
-          "published": "Sun, 20 Dec 2026 16:14:48 GMT"
+          "published": "Mon, 21 Dec 2026 21:29:37 GMT"
         },
         {
-          "title": "MSFT Nov 2027 515.000 call (MSFT271119C00515000) stock price, news, quote and history - Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GNmotS2t1LWo5UF9Fb3dGTVJ1ejM2dDRYNmhJS3JRSWZFVVRWTEctTm1pQk1KSEF1d3F6SktvekhSLWRDUEVja3g2dUphNDdTaGc4UFI2X3EtblVmUjFLcF8xN2NrUQ?oc=5",
-          "source": "Yahoo Finance UK",
-          "published": "Sun, 20 Dec 2026 19:40:40 GMT"
+          "title": "Microsoft Stock (NASDAQ:MSFT) Gains amid Reports that Copilot is Handling On-Premises Systems - TipRanks",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMF9ybTNFdnUxRjFmSXlxaUJmRlZZZWplVGVaTFZxRlVKVk9tMm5MQmo3Zm9QWUJPYm5WaVl5WmhDaFc2ekRPMl83azVjQWtVd05DTlBIVDlKSW9VeE5IWW9JUWZhTkZxNllSVEhtWXRsbXN5c2Y1aHJGenA5MjJlZ3lhVk0zTWY5SU9YWUVTZzI3ZlpSR0pEbkNLSmxKcDJTak95R2kya1lWZmRKcWhVWFRHdUg2Vk4wQ3R0Mg?oc=5",
+          "source": "TipRanks",
+          "published": "Mon, 21 Dec 2026 18:06:20 GMT"
+        },
+        {
+          "title": "Microsoft Tokenized Stock (Backpack Securities) - CryptoRank",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQmR0ZFlnZzNQbUowRnZneGF0d2EtUGd5clRtWndOdVNFdTg1Rk55c292SGc2LS1hc0NfMFUwQ0pxc1l4YmV1RjVHd2lzcTRwQjV1dW9rT2d2YlZNQkdnRHliMXZOdDhvbk1lb2NrV1c3N1lxSkVVbklpZndnRlNLSU9MUQ?oc=5",
+          "source": "CryptoRank",
+          "published": "Tue, 22 Dec 2026 00:00:58 GMT"
+        },
+        {
+          "title": "SaaSpocalypse returns as AI spending threatens software budgets, Piper Sandler says (MSFT) - Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTEtGZlpxeDNhTk5QNHdNc3VTOUlqV3AzTUxzaUdSOGw5ZGlvbVQ2UmREYmRvVlZ1bWJKcGVuRXhxV1R2c1E3VG5pQUJlMlhGd0ZIQlF6cy1ENU51UFV1Q2p4eDBBeWpsdXhSNzJZbERnR2VEeWEwS18tejhnQUVGUW1zN2JOZDJaalhYc3dnc0NNLUlRZXJKcFVfM2VLWW91SHlrci0zMGpvWUhtVlNqUW5MSG1Mb1NvdFVoZw?oc=5",
+          "source": "Seeking Alpha",
+          "published": "Mon, 21 Dec 2026 18:42:09 GMT"
         }
       ]
     },
@@ -568,32 +545,26 @@
       "target_weight_pct": 1.83,
       "weight_gap_pct": 0.0,
       "allocation_status": "Near target",
-      "article_count": 22,
-      "key_news": "Palantir continues to draw intense market debate, balancing recent Pentagon drone AI contract wins and rapid commercial growth against commentary labeling it overvalued or a momentum-driven asset.",
-      "key_takeaway": "Palantir continues to draw intense market debate, balancing recent Pentagon drone AI contract wins and rapid commercial growth against commentary labeling it overvalued or a momentum-driven asset.",
-      "impact": "Polarized commentary from prominent investors may increase intraday volatility even as fundamental contract wins support upward momentum.",
-      "possible_impact": "Polarized commentary from prominent investors may increase intraday volatility even as fundamental contract wins support upward momentum.",
-      "bullish_points": [
-        "Strong fundamental metrics including recent revenue growth and high U.S. commercial adoption.",
-        "Solid uptrend with MACD well above the signal line."
-      ],
-      "bearish_points": [
-        "External commentary warns of potential overvaluation relative to traditional metrics.",
-        "Elevated RSI near 67.60 approaches overbought territory, increasing susceptibility to short-term pullbacks."
-      ],
-      "valuation_context": "External commentary suggests the stock could be significantly overvalued despite strong operating performance and recent defense wins.",
-      "technical_summary": "Last close at 204.26 in an uptrend. RSI is 67.60, with support at 200.50 and resistance at 208.67.",
+      "article_count": 53,
+      "key_news": "Why Is Palantir Technologies (PLTR) Being Seen As A Top AI Stock For 2027? - Yahoo Finance; Why is Palantir stock rising today? Alex Karp's comments, FAA contract news and JPMorgan's PLTR price targ - The Economic Times; Palantir Technologies Inc. (PLTR) Stock Forecasts - Yahoo! Finance Canada",
+      "key_takeaway": "Why Is Palantir Technologies (PLTR) Being Seen As A Top AI Stock For 2027? - Yahoo Finance; Why is Palantir stock rising today? Alex Karp's comments, FAA contract news and JPMorgan's PLTR price targ - The Economic Times; Palantir Technologies Inc. (PLTR) Stock Forecasts - Yahoo! Finance Canada",
+      "impact": "Basic mode: review the linked sources to judge possible effects on sentiment, fundamentals, sector trends, or valuation.",
+      "possible_impact": "Basic mode: review the linked sources to judge possible effects on sentiment, fundamentals, sector trends, or valuation.",
+      "bullish_points": [],
+      "bearish_points": [],
+      "valuation_context": "No AI valuation context was generated. This is not a buy or sell recommendation.",
+      "technical_summary": "No technical analysis was generated.",
       "technical": {
         "ticker": "PLTR",
         "company": "Palantir Technologies Inc.",
-        "last_close": 204.26,
-        "last_date": "2026-12-18",
-        "ema20": 180.92,
-        "ema50": 178.04,
-        "ema200": 168.11,
-        "rsi14": 67.6,
-        "macd": 4.84,
-        "macd_signal": 2.06,
+        "last_close": 207.04,
+        "last_date": "2026-12-21",
+        "ema20": 183.41,
+        "ema50": 179.18,
+        "ema200": 167.68,
+        "rsi14": 68.83,
+        "macd": 6.27,
+        "macd_signal": 2.9,
         "trend": "Uptrend",
         "support_zones": [
           200.5,
@@ -605,68 +576,65 @@
           209.0,
           209.05
         ],
-        "volume_latest": 42158600,
+        "volume_latest": 21190900,
         "technical_note": "RSI is in a neutral range. MACD is above signal, suggesting positive momentum.",
         "disclaimer": "Technical levels are context only, not buy or sell advice."
       },
-      "what_to_monitor": "Continuation of institutional contract announcements and reaction around key psychological resistance levels.",
-      "risk_level": "High",
-      "relevance_score": "High",
-      "relevance_reason": "High visibility due to contrasting fundamental growth metrics and cautionary valuation warnings.",
-      "alert_tags": [
-        "AI",
-        "Fund flows"
-      ],
-      "time_horizon": "Short term",
-      "confidence": "High",
+      "what_to_monitor": "Earnings, guidance, sector news, macro data, valuation changes, and official company or fund updates.",
+      "risk_level": "Unknown",
+      "relevance_score": "Medium",
+      "relevance_reason": "Basic mode cannot judge detailed relevance.",
+      "alert_tags": [],
+      "time_horizon": "Short to medium term",
+      "confidence": "Low",
       "articles": [
         {
-          "title": "Palantir (PLTR) Stock Could Be 30% Overvalued Despite Pentagon Drone AI Win - Simply Wall St",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPT2ZrNDdoaG5IcExuWVJIbEEzSGNQd0tUb0NLcXp6cWNKeGRQY3Q3ZktMODRWQUFlYkV0QlZEazR0NVg2el94ckJoZVE4RXVJV3lyVExJY3lnUUZ3T0l6bEZMR21JSFRETzhiWU50Rnc4Wk83Um93OUpJVFJJM0JXdjFhN3VJbFZtZGVqTmRKVzR4dzNiOGFRTWxQVHN6TWJaTUxzVHRBSTRrUWVVRkZ6dkwtQmN4SFhHby1rNDlocHVNMHlKemNDWnE1RmZITU5WZzZJUjFn0gHbAUFVX3lxTE9BTk5jck1OX3dfWHBRdTlicmFNZ0tzZS1pRkxKQzNQbXZtc2J3UjRoMnZ6ZUM5RHJXZzFWVHF3RnFfekR1Wk1ldEdrOUdnbGRFQkhkQzVtY0JkQWFvMWZvN3h4ZkZsbXE1c3dYY3VucmIxR1Q1TENIeExvZm9qTHdXRzJUZFNtWFl5ZFo1Vi0xV3ExMDMxNjVVeUZxVmJ4R3d4YVNGQzZDTWw0Mm9kUnRYQkowRTIyajRPNXQ1MC1nREZ5VkdHTmxKN3pUdnFzejhqUi1JWHE1cDVUMA?oc=5",
-          "source": "Simply Wall St",
-          "published": "Sun, 20 Dec 2026 22:08:42 GMT"
+          "title": "Why Is Palantir Technologies (PLTR) Being Seen As A Top AI Stock For 2027? - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMi1sVGhwOTBlYXZjWEtrcEhqamh6enVBSjVyMHNSU1gzNmZlYmZ0R0NodmtqdUZMUmFmQndneF9tc2FZNEQ1b2d0R2YxVW5Wd1FxOURSVTRZOU84QlhVcG1FUTQ1aG1UV01yY2k3SUlJMUhmRURhVVNHTUcwMEZEaWxXMG8xZWdDT0JBaEg3RkxDcWU4TlgwTzB6bjdzYUlKMmc?oc=5",
+          "source": "Yahoo Finance",
+          "published": "Tue, 22 Dec 2026 06:09:00 GMT"
         },
         {
-          "title": "PLTR Dec 2026 125.000 call (PLTR261224C00125000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CVUFoLXlld1p1ZU1KSGcydTlqX0ozeE9YYVQ4WUsteHBOVnhBTHlwblVsVS10QW92eG9vaDJBdkdCblFmeTBwa081bEYzQVRrNzdmcE9EQ2M0V2x1c0IzTlJTSjVFZw?oc=5",
+          "title": "Why is Palantir stock rising today? Alex Karp's comments, FAA contract news and JPMorgan's PLTR price targ - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNVGdVdEk0TnhxQU1MZXNSUzJTS1hDLVFsNXF2bWVySEZscjk5MmVVa1FXSXdMaXd0SHFiSVp5LThweWlsbXNab01HYWZwYWVXR0Z1RUozWHlvc0JQRXNQWWVRU05NOVVNX2pyLVY0WUdhTVFwUEhoRXRCX0RGSGNRLUVUSUhpUl8yaG5mVVhPSjJHTllXRm00bFBNMDlYQWhuX1ZWS21uazY4ZnZQRHJPNGNEcHhsYXV3Njh6YnAyUEtxSnpEazQ5NXV4cHpaamVSVHZPQUR4Y1VYeGNTMVVvOHRtTl9paFJvNDdWWm5uSVJNcEYxTklQM3FlQXR0X3ZBa2c0Y3J5M3NwS05zTHZhbdIBlgJBVV95cUxPa2tONk9hclVfVlQyTVgwSkd3T2hERmtLdzFvc3Z0djdaVm5jeG5HN2EyOGFXSC04TGF4Q3ZoenFxbDBLbktfS3A3VUd6TDdtM3Jsd0VVdjNobUtRUGhBcGN5NTVxZllRVGUtZUlGdEE2bzY2WWJkalFkaDZKMEl1TjhtZFpXbUQ0Ukpxc0tHMjA1eFNDbTR6Y1Mtcm1seVJOclk2ajJudWg4LUd2b1VKRUkwaWxpVkYwQlY5QWJoRmltN3ZORE1UZlVQTzktQS1NVS1HWElMaUJNdlVZeFZoQTRKTDhHVHlLNFlybzdiT01icFhXX3hGVDc1d2xWMVdXV2VZdWQ0Um5jcV9vRkV5bXg5eXVnZw?oc=5",
+          "source": "The Economic Times",
+          "published": "Mon, 21 Dec 2026 16:23:07 GMT"
+        },
+        {
+          "title": "Palantir Technologies Inc. (PLTR) Stock Forecasts - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZGpfWVo0YlZva2NSYzI5MEpTTkJjNktDcGdoeUxJay11UnlHWElwNVgzWER5bkhqeU5vOTVTUlFyVWZIN3lkMDNkLWhzbm9oVmpySFVXclF6V1Z3UVlocXo3SWNvQWJTTmxGUEhZMm1iekNMeTRoRlpJeUFJUXJFbUhtMWNFOXR3NDF0aC0tTVc?oc=5",
           "source": "Yahoo! Finance Canada",
-          "published": "Sun, 20 Dec 2026 13:56:55 GMT"
+          "published": "Tue, 22 Dec 2026 05:54:20 GMT"
         },
         {
-          "title": "Michael Burry Calls PLTR A ‘Bubble Stock With A Cult Following’ — Eyes The ‘Other Side’ Of Cathie Wood’s NVDA Sale - Stocktwits",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYkZFb2g3aDhueDdjemdkb19heW8yWHAxT0JtRnNDOVVyMmFsWEItS2lGTjQySWxURFVRb1FjejVFRGplQVJHMWRnVS1IaXlJNU50V3FRVjcyOUtLVENpR3BfWFhhWXBoX2UtbEFla3kzbE9OcklWSm5KZkZwTGtja0p0T2kzdDNYVy04dC1Icmd6cGxZQUlleklBdDVGMV9RTkxWYXhsQmpZc0FlM3Y2ZE0tY3BkVTR6dUhUWktSTjNZRjdDdXc0XzR4c3p2R243S2hUQ1JDU204SFE?oc=5",
+          "title": "Palantir Stock (PLTR): Revenue, Insider Trades and News, Tracked - FourWeekMBA",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE11OUNFSF8xWWpVcGp1ZU94dDBNb0I1S21DdW1xMzJ2ZmRPX3VhMmdyc0dMS3NfbnAwRGpuYjg0SUkzdjA4SE9SY0RmZWJJbS1B?oc=5",
+          "source": "FourWeekMBA",
+          "published": "Mon, 21 Dec 2026 22:53:35 GMT"
+        },
+        {
+          "title": "PLTR Stock Rises Overnight: Alex Karp Says Products Of Companies Copying Palantir’s Sovereign AI ‘Will Not Work’ - Stocktwits",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRXhacUNJZ0hwT1lIdUpyYTdwemsxUUZjM2hjTFB0OWFKTUIyQjJ1TWo2bWxNTERoWW1TODZxNExZZHNjZnFJUW5FbDRuaHRmMWh4NTQzZGs3eUVuUDZUZjRqX3NQOGEyc2Nxd3QxZHlNQzl4c2huNWFsQlNpaXRaLVRPemk0N2RadUhNRUxYeW41TVRjSGI3ajdyWU5CWHNSakI4a0VLZU9admVtQUFyZmQ2bk5aNlJzQm1Td2xhZkNBeGs?oc=5",
           "source": "Stocktwits",
-          "published": "Sun, 20 Dec 2026 13:18:06 GMT"
+          "published": "Mon, 21 Dec 2026 14:32:56 GMT"
         },
         {
-          "title": "A $21 Gain on a $2 Stock: Inside the Rare 'Spiffy-Pop' Only Long-Term Investors See - BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DdTVtbzNpUkw0NkplYlJ2ZTVoVmtvOXJjTlJfanJXRHR1bEs1YmR1ZWNnRnNRRjIxLU1JbUxWbFdtTXZZVHpzVWY0bVVHRURPcEZfM1JwMUZKaFVzaWZLQUs0Wm0telFCNzNDbDFRQVltNHFFcGc?oc=5",
-          "source": "BigGo Finance",
-          "published": "Sun, 20 Dec 2026 09:38:29 GMT"
+          "title": "Palantir stock gains as CEO Karp signals AI growth without hiring - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUk1kS1g5Y2VWQkVKUHp1ZkxjTUQzNnpSR1BzdVdnUWNscEdjS1F5WWRHc00zRGY5UWU5MU1ZVExjLTZxVEpfYVBKNzdUcWQ2cG9TLVUtLVJhMW5JcFhQbHpHVndDMTdrQkpQcFBLVS16aEJiSnJNU1lZdzFDZUxfdGp6aXJDWVlwbDVCWlBOMHpIRzdCbE9VMW9FRE9jVHlTNGlZZlhKSS1SQ0hyRU5LZUxXdnFEcVRRRmk3d2lkUQ?oc=5",
+          "source": "TradingView",
+          "published": "Mon, 21 Dec 2026 19:43:13 GMT"
         },
         {
-          "title": "Nasdaq 100 Sees Best Day In Nearly A Month As AI Rout Cools — AMZN, BE, CRWV, AAPL, PLTR In Focus - Stocktwits",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRXpISTBFQ19XY2xqVnJlWHNhNkRESFVjcVBiM3JMVFl1aElHdHFDUThnVUNhVGJZcm5mdEYtWElOcHp2V2ZGaU9iWXczS2xQNFZtZVMzd0RqOEh5Y2VZMnBwWFdGUVVONmRTSzY0STFhcW9URE9fdkx2UUFqcGYyRHdwVl9iYVJQRUpvZ0lYcmxrTHZ6VFM2VWFCaUpHUjJXYkVfUzMwQlQzUGF3UFdRaUpJdENXSFE5NmdBbl9MZjl0MlZGeDAwSGtIVGlkenNSMnRrTjVpRzhOZEFjRnBtXzgyaERxbmUwakMw?oc=5",
-          "source": "Stocktwits",
-          "published": "Sun, 20 Dec 2026 14:50:34 GMT"
+          "title": "Palantir CFO Glazer Exercises Options, Sells 9,000 Shares - StockTitan",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSko3Q1M4bzdNa1JKQ19JZWY4UHpxamhyaTg4emUwMXg5a1I3eEw2MjRDY1MtVzlSeDdJTEd2NklFZnpNMHItejVIX1JpRGgwSkpVcThleWtZeWpOVnFRQl9BN1lLaE50b0JFQ3p5dnZDQlVDemY0dnZvV2pHVnF6VmVRMjZfWUNGcDlWZ2drZmJabnFGT1BYMldLeXVnaldxNzZBN2lzRkJUa3ZBM2l4djIzZzBpSXMzbkJv?oc=5",
+          "source": "StockTitan",
+          "published": "Tue, 22 Dec 2026 01:04:00 GMT"
         },
         {
-          "title": "Palantir Q2 2026: Revenue $1.935B (+93%), U.S. Commercial Surge 149%, Rule of 40 Reaches 155%, Stock Extends Breakout - TradingKey",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPWTc5YmZsSUtnQkZLNTYwNVFJSkh2R0tRMTRCanpxSXVaenQ2V1o4MTNRaXNtZkh3ZU9tMDA0STdzaEdXeHNHeThCZjNBckFrQzZ1R0RsWTJJd3l2Y05PYWRMUWZkU3FrdEdRLUc2Qi11Q19HeG5yeFl3bkJhZDB5TWRLbktZZFZxd2wya2s5Z1VOQWFrbjRpUWpRbHltVFlVODdYTGM1YnY5V0xHdHpISW16LUdNVnQxM2ZYRkd0TWUzaGtJMVFOX2gyMDlWaUZXdVdQSURubFpkY3RvYkhxcXd3UDh6VldRT2hZVHFpdTQ0a3lUdGVCV2t6UXI?oc=5",
-          "source": "TradingKey",
-          "published": "Sun, 20 Dec 2026 10:11:48 GMT"
-        },
-        {
-          "title": "PLTR Jun 2028 15.000 call (PLTR280616C00015000) interactive stock chart - Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yWlJzSmJ1VmpfZ3dGQmFFMGlPbHhRQ2ZHYnp2VzZEeVBWTU5JQXNFeU1YQlpRVmt1TnhUd051WUR5ckhjb3MyU0xXc0hJU2JXT0hJa3lqN2MtYkI5d1FFREdDblp2anR0TUgyTGJn?oc=5",
-          "source": "Yahoo Finance UK",
-          "published": "Sun, 20 Dec 2026 22:20:26 GMT"
-        },
-        {
-          "title": "If a Market Crash Is Coming in 2027, Here Are 5 Stocks I'm Loading Up On - Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZlNhTGtKWEdDXzBuTzNnOWJDWjlOdEh3MzEtUURMY3E4YWM4N08yemZSRHZObDA4ZVZlNjktSUtFbTNhMUNpTnhLWlJVLTFlaUhFVjhPTUpVOW1Lc21ZLXkwYld6elFQVXc1TjJxUGlEUWp4MzJjckdnRG9PeXdNcTdyNl94dWlvaEJCYmU2SmdMQQ?oc=5",
-          "source": "Nasdaq",
-          "published": "Sun, 20 Dec 2026 17:20:00 GMT"
+          "title": "Microsoft, Palantir, Apple among Yorkville Ives favorite stocks for 2027 (MSFT) - Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTFgtUUxkengycklYakpIOU9pT0RuY0l4ZlU5aVk4al90ZUdIQlAyOFEtWEpRZEdDYVJTWHdQeWF3b0g3MWFkdS1rZVNIV25aaU1Hei0wLUlNNElfbmpsMUFNNDdqam9GWnVHMkRJaG13SnhzLTF3X0I2TnJVcmN1TmVqUmhMMERTUUoxQUtVaDR5Rm1vNGd0WThsUjJhREZESWxrSXBWQkNCdDBD?oc=5",
+          "source": "Seeking Alpha",
+          "published": "Mon, 21 Dec 2026 12:47:57 GMT"
         }
       ]
     }
