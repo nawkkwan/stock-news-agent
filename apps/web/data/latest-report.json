@@ -1,51 +1,52 @@
 {
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27T13:42:05+07:00",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T14:33:03+07:00",
   "status": "ok",
   "notebooklm_url": "https://notebooklm.google.com/",
-  "markdown_report": "# Portfolio News Report - 2026-12-27\n\n## 1. Executive Summary\n\nThe portfolio dashboard highlights late-December positioning across broad equities, mega-cap tech, healthcare, and international indexes. Macro factors such as Federal Reserve rate expectations and potential policy friction remain central themes. Individual holdings show varying technical momentum, ranging from strong uptrends in specialized software to constructive patterns in broader index funds.\n\n### Daily Briefing\n\nAs 2026 winds down, market commentary heavily focuses on expectations for 2027, balancing enthusiasm for artificial intelligence initiatives against ongoing macroeconomic headwinds like high borrowing costs and potential Federal Reserve friction. Federal Reserve minutes and projected interest rate paths dominate the macro narrative, keeping credit conditions tight. Broad indexes like VOO reflect constructive technical structures near their EMAs, though discussions persist regarding concentration risk and whether a significant portion of stocks can outperform risk-free rates. Mega-cap names like Alphabet and Microsoft continue to navigate massive AI infrastructure outlays alongside regulatory and litigation backdrop discussions. Meanwhile, specialized tech names like Palantir remain near record ranges with robust growth metrics, even as some high-profile investors adjust risk exposure. Healthcare (XLV) maintains a steady uptrend supported by sector-specific catalysts, providing a defensive counterbalance to high-growth tech volatility as market participants prepare for January catalysts.\n\n### Cross-Portfolio Themes\n\n- Heavy artificial intelligence capital expenditure and monetization scrutiny across mega-cap technology holdings.\n- Macro sensitivity to interest rate trajectories and Federal Reserve policy directions impacting equity valuations.\n\n## 2. Portfolio Impact Table\n\n| Ticker | Company | Key News | Impact | Time Horizon | Confidence |\n|---|---|---|---|---|---|\n| VOO | Vanguard S&P 500 ETF | Broader index positioning enters 2027 amid positive institutional forecasts tempered by concentration and rate debates. | Reflects overall market sentiment regarding large-cap domestic equities as the new year approaches. | Long term | High |\n| GOOGL | Alphabet Inc. | Alphabet finishes the year with discussions centered on heavy artificial intelligence capital deployment and its ultimate valuation attractiveness. | Sentiment shifts depend on how effectively heavy infrastructure investments translate into clear commercial returns. | Medium term | Medium |\n| XLV | Health Care Select Sector SPDR Fund | The healthcare sector maintains a steady technical posture while individual components navigate clinical data milestones. | Offers a defensive sectoral cushion against volatility in high-beta technology holdings. | Medium term | High |\n| VXUS | Vanguard Total International Stock ETF | International equities face regional crosscurrents, particularly regarding U.S. monetary policy impacts and tech debt relief needs abroad. | Determines diversification benefits relative to domestic equity performance. | Long term | Medium |\n| PLTR | Palantir Technologies Inc. | Palantir trades near record levels as discussions focus on long-term growth sustainability versus rich valuation multiples. | High sensitivity to institutional positioning and momentum shifts within high-growth software segments. | Short term | Medium |\n| MSFT | Microsoft Corporation | Microsoft remains under scrutiny regarding sales growth trajectories and its competitive positioning in enterprise artificial intelligence. | Acts as a primary barometer for enterprise tech spending and cloud infrastructure demand. | Medium term | High |\n\n## 3. Stock-by-Stock News\n\n### VOO - Vanguard S&P 500 ETF\n\n**News Summary:**\nBroader index positioning enters 2027 amid positive institutional forecasts tempered by concentration and rate debates.\n\n**Possible Impact:**\nReflects overall market sentiment regarding large-cap domestic equities as the new year approaches.\n\n**Good Points:**\n- Major institutional desks maintain favorable outlooks for the S&P 500 into 2027.\n- Constructive price action holding above key moving averages.\n\n**Bad Points:**\n- A notable percentage of index components struggle to outpace risk-free Treasury yields.\n- Macro headwinds from persistent interest rate pressures.\n\n**Valuation Context:**\nEvaluated in the context of broader market multiples, with analysts weighing earnings growth against elevated historical benchmarks.\n\n**Technical Context:**\nTrading near 680.68, staying above the 20-day (664.71), 50-day (673.49), and 200-day (672.34) EMAs. RSI stands at a neutral 57.59 with positive MACD momentum.\n\n**Relevance:**\nMedium - Provides baseline index context for overall market health and sentiment.\n\n**Alert Tags:**\n- Macro\n\n**Why It Matters:**\nPortfolio holdings can move when company-specific or fund-specific headlines affect expectations for growth, valuation, sector sentiment, regulation, liquidity, or macro exposure.\n\n**What To Monitor Next:**\nSupport around 679.34 and resistance near 682.80, alongside broader macroeconomic data prints.\n\n**Sources:**\n- [VOO vs. QQQ: Which ETF Is Better for 2027? - Coinpaper](https://news.google.com/rss/articles/CBMidkFVX3lxTE1oZG5Ddkh2LUlXUGgwQ0hsMWhxckZuS1FUQ1JqenV1NC1vN1BHcEpMa1dTT2t0NUhUTzVwTUtPcUtQaXplZEFscWw2S01KNVRHd09HRVB1aWxBUkx0RDg4UERVZHFxM0d5VmgwU0NKSy1sUUFYSVE?oc=5)\n- [VOO Jan 2029 605.000 call (VOO290119C00605000) interactive stock chart - Yahoo Finance UK](https://news.google.com/rss/articles/CBMibEFVX3lxTE1hSDR6OGw1Z0hzc1V2LUZ3aTlTOTVSZGpEbURLZGJYX0NlODhZZWZ4WmxLSExob3BvQUJqZEF2TEdKSlo5ZWN0c3NlSFFOamJhNmRfMk5YRkoyUE5oTDlDbXUzSTNLWUYxVWpHUA?oc=5)\n- [Will the S&P 500 Reach 8,500 or 9,000 in 2027? I Don't Care. These 3 Numbers Matter More. - The Globe and Mail](https://news.google.com/rss/articles/CBMigAJBVV95cUxPSVdQcmFmNmFRaC13eUFDNDZSb0xxeTB5YUk1bTdxQ0Rwb0ZCNGQ4QWFFUlZQV1RhV2llNkZfeTJEYll1NU15QXJNN205YzN3dTRpa25pSWM0UDJpWl85dVFyRnV6S1ZvTXNsVEdaZzRHSWpqeXFxbTJweHFjVkROanUxeWhuYUlfMnQtcms3bVFEOWJjWmtBRnNROGdFc2xJS2hXazVESDF6NjQtY3cwaWlHRS1wX0Y1M0lYaDAwUjB4dUJxYXBKX09DOXJlU0tXUVVzQ1ZxNEdFTTBxRUtxeFhPUkViZGFjNHJ1NU5MQWE2QkY2U2QzVlRkOFJRYzBT?oc=5)\n- [Top Reasons Goldman Sachs, UBS, and Deutsche Bank Are Bullish on S&P 500 in 2027 - Benzinga](https://news.google.com/rss/articles/CBMizwFBVV95cUxQVzZnaXd1eHZrcU1Qc2RIb0QzRW9KUzR1V2ZqX0tidHEyck50SkFpUnZiQ0NtellUeldKX1lTZlZSUmNqNTZDX1ZBNThBN3MzeS1YM2M0WmxTR3l3YXZLcGVRMUEyT1hBRFZoSm04YlRKZDR4S3pNN3h4aXBPdHBTbFhQSU5tRDRZTFh1bXhMS0VmNG0tX2FNMmFLNzNmdkp3MnRjczFZWG9FU01lR3cweFBib3pWdV9RRmhCVVotdDZZcU9OYnFIcWJjay1BTDg?oc=5)\n- [SCHD ETF Had Its Best Performance in Years, But Faces a Real Test in 2027 - Benzinga](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUmpIaEZiUlJ4V19JSHdlTlRQemFLOTNLbXlsVWEtaW1Bc29jY1NPSzV1c1cxVmF4NkluRzhIVEVUcVdMOGpkYVQ3c2FQejZKWnRNSWY2VEpJNVVMZ1hlODFNNzRsV0l5M1NOYTdVd0ZSMnh5N3lid1FibUpqUTRVc2ZtNW1Sc21LbHV6QzNiY3k5SFdhbFVqcHU1ZzFQWDVYdURaTmRXdVJ2X3VtcXZwOXdINVVEczFERXNPZE0wZDNmOXVLelZVNg?oc=5)\n- [If a Recession Is Coming, History Says This Is the Single Best Investing Move to Make Right Now - The Motley Fool](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOGNHc1EzYXk4VGJhT2M5NmVYakdxUHBVY1VEdHRIZEVMd2Y1ME4tb0dTbm5DRzBRVTJjS0dyVlBmMW9vbHh0VU5kcWYtYWZzQmhMWkhsYjRvNDhjaWlDLW9ydHl6UXpycjROZF9femxiN2pEdEJnaklQN2FDLWFRZ2k1Z0s4SzdUdERYMGUxeFBtWFVuQWlRYXhKdTlObDVRc1k5SmcxUU5kei1BYUpyWVVCX3UzMTZBRkJVSjhSbkVOOXN0eTUxNHJLMmdTdG02MG9V?oc=5)\n\n### GOOGL - Alphabet Inc.\n\n**News Summary:**\nAlphabet finishes the year with discussions centered on heavy artificial intelligence capital deployment and its ultimate valuation attractiveness.\n\n**Possible Impact:**\nSentiment shifts depend on how effectively heavy infrastructure investments translate into clear commercial returns.\n\n**Good Points:**\n- Views suggesting the stock presents relative value following extensive AI spending phases.\n- Ongoing advancements across core digital and emerging quantum computing initiatives.\n\n**Bad Points:**\n- Pending securities litigation headlines and investor scrutiny over spending efficiency.\n- Short-term price weakness relative to historical moving averages.\n\n**Valuation Context:**\nNews highlights debate over whether heavy capital outlays render the equity a bargain relative to projected future earnings power.\n\n**Technical Context:**\nClosed at 292.91, positioned above the 20-day EMA (283.46) but below the 50-day (294.18) and 200-day (320.66) EMAs, showing a weak broader trend with an RSI of 56.02.\n\n**Relevance:**\nHigh - Directly addresses AI spending levels, litigation updates, and valuation positioning.\n\n**Alert Tags:**\n- AI\n- Legal\n- Earnings\n\n**Why It Matters:**\nPortfolio holdings can move when company-specific or fund-specific headlines affect expectations for growth, valuation, sector sentiment, regulation, liquidity, or macro exposure.\n\n**What To Monitor Next:**\nSupport levels near 287.16 and resistance around 293.22.\n\n**Sources:**\n- [Alphabet Could End 2026 in Red. Here’s What GOOGL Stock Investors Can Expect in 2027. - Yahoo Finance](https://news.google.com/rss/articles/CBMilwFBVV95cUxPaGtmSU9OTXNOSUx2OHhyd2syaDFGemRPMXVBSVFueUU3TUpjZUVlbGRKTW80bHNUbEx6YVVNb2J2NUpjcGFFN1N2al92by1Wc1JTVHBvNjkzWUhsMGpSaFk4eEE5N0c5S3k0ZlE3WGJoWVVZU09OTGJ6QmdQa3JmQlJBNXVZTW1wSTVaQi1hZHhiR0pNaGtB?oc=5)\n- [Alphabet (GOOGL) Stock Could Be A Bargain After Heavy AI Spending - Simply Wall St](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS0dFa1dndEg3RjJwUGN4SEJzNVNEUEVUdjh1VFAteUJwdW93Q0xDd3FISEtVMzFCUE12cXFWTUJQNGE5SUxFcWZCZTVvaW5xNmxVZ2FCQzRGNzJYYnlRZmZtaEY3Z2JzVWt5czBIck5KcjNzRnpjWmdTWHNxRElwSTNYUVRwcHFiZEhIMzA5SUFQVnpXN051dTBTWVhlUjdvdXNiejlDOWtTV1ZGNWI0X0loSWNxRGo5NV9rZi1EMnhOOXfSAcgBQVVfeXFMTlF5WFpCOGd4U1lxdDh6X25RLU5yeHQ2bUJZWUZwd3NUUFhXalhxeUI1alJBZFdORTFGOHhUVGVJZUpWTjNvTUIzTDdIdnVzbVlMdFpoclRiUFFYb2hYX0k4OGxCX0VBUi02YkY0RzlSd3NBNDVvbTBRbXFvRVhMR2ZGM21NV2h3QlEyU3dyckVscFRKaFpOc0pMMWdCZHJvOTlQV1VCU3dTWWx6OHl0Wm9lM3hEbEk2T2dDNXhvQ3JDMldIZDZhd2c?oc=5)\n- [Meet President Donald Trump's 3 Largest Stock Holdings - Nasdaq](https://news.google.com/rss/articles/CBMijgFBVV95cUxOS2hBcTN4ajlYZDVJbkVkSndMdGhpQzd5TVg3Z0RRQW51N3pzWGdxNE1EdE9YLXhFcG9JN0swemxQWVNrU0lpU1Y2WEZVWjBsdHRGNjFieWlFRjdKa2tCZG5nb2RLQUpSTTFvYlhYd185SXNQZ1ZJQllCenFwSUtrdEc4UXRXQnNvb19lMjJ3?oc=5)\n- [Google vs. Microsoft vs. Amazon: Which Stock Could Benefit Most From AI in 2027? - CryptoRank](https://news.google.com/rss/articles/CBMitAFBVV95cUxNQmhST0ZRdDdHTi13aFpUdGlIUHpiUmhHTUxIVHlXZWtBc3AtT1ZTU1hkd0Z5ZWg5eGVhclBYNVRXYW1qejVQMXlHVXV1UERaYTVCUWZNbXBMejhPZFlXVFpJOEJPMlF0X1drcG8td3lsVFVkS2xHNnZJQ2hpVTUwVlhYM0NaY2N3SlRkdW9aNlBzTjlVMkZfTTRHRE01aTFDR09NYVFFeFNWVldjZ3NwaTVnN2Q?oc=5)\n- [GOOGL, GOOG, GOOGM, GOOGN Investors Have Opportunity to Lead Alphabet Inc. Securities Lawsuit - PR Newswire](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPajBoSEtKcEN2Wm9zUjl1VVhvY2xSRTVUalpydGw2MUcxVjhOek45RFE2ZXBjcGluVFBwNndaeEdYREIzQmdnbnl1RWJBa2xlaXItQ2l0S2RQMDU3cXV2WXVNb2RORnd6Mzk0WFRWREVSeUpDSmFzeEtqOHBDblRIeUc5UGZVQkJKMDFIOEF6WkY4QU12TWY3a1dpNS04RWtJZnRLWUY2STdFLXJJbGM0MHNjNTBNSUJ3WVVuWXBlN1Nma3ZGT1J2TWRocS1jQlhWalZWZnNBeUhYMWEycnc?oc=5)\n- [Jensen Huang Faces Congress, Elon Musk Mocks SPCX-TSLA Merger Collapse, Sundar Pichai Bets On Quantum: Mag 7 Voices This Week - Stocktwits](https://news.google.com/rss/articles/CBMilAJBVV95cUxOMjkweHVuaHFfU2t6aENYQ3cwS3RCZ3cwLS1wdnNvcGZXTjVHbUt2Q2RoWGtIWnZobHplRlpMVXdYM1U2RjlneENCVmpBSVBMeVF2S1AxQU5tZHVtdmlsS19uQjdSYTd1UnVlc1k1a1BOVWJTLXdocmE3WHZzM2FTclBLc05OQ3hiU2Q2cjBXWldjbTFXSUVBYnd0eHF0SVcyNGR4ZXdBRGd1cEQ3NnYwcFp6bnVSUUJtMkhhb2xaOEpidjhXblpGby1HVnBYVWZOcng4T1BDUVBrbndRaHlpS3g2NFpxRmx0TDhpdnJOeUIxMkhtUFNiQXdIaHhOeDVkTFh1TTdiNWlEUDZ4ejNXa1R4UGI?oc=5)\n- [OGE filings list Alphabet, Apple and Nvidia amo... - Pluang](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbzEtdF9yNHpReFJzWjJzb0Z5dDBHX1RmTWQxUHlQaVFETVFEZ1NSX2J6YlNvUUI0S3FuR1lndGZ6djlNWnR0V3VjRUpiakV0Y3lSZVlZVC00NVhmS18xY24wdGJkWENlZjdnTWt4UWNBRXVWdzROLUJJOFc5SFJUekhWd3ppZXlN?oc=5)\n- [GOOP Breaks Below $26.81 Support - Stock Traders Daily](https://news.google.com/rss/articles/CBMixAFBVV95cUxQU0lwZFZabVdfNGR5X20wYmNPRWRmQ0ZOQjVxdFZ1YklSdVl0N2ljdjZnRmwtOTV5UkFiX3pWamhVbVBybUJZQm10bjJJa3g5UXQtS2hkTThUWjNlZjlyYWpIaGN3ME9Fdl9oRVpxTngyN1N2V1p3eUpjby1tUUNfVGlYYVhUUFYxQVVkY0VTM0kyRVVQa2drNFdfMXkzZ0pYTkoyV2dXV1ZWcUJqdjJHNW5PeWgwRVdrUWlmaF9YcXozd1Jv?oc=5)\n\n### XLV - Health Care Select Sector SPDR Fund\n\n**News Summary:**\nThe healthcare sector maintains a steady technical posture while individual components navigate clinical data milestones.\n\n**Possible Impact:**\nOffers a defensive sectoral cushion against volatility in high-beta technology holdings.\n\n**Good Points:**\n- Solid upward technical trend supported by moving averages.\n- Ongoing sector catalysts including oncology and drug pipeline readouts.\n\n**Bad Points:**\n- Broader macroeconomic rate uncertainty affecting defensive sector valuations.\n- Sub-industry volatility tied to specific clinical trial outcomes.\n\n**Valuation Context:**\nPriced relative to defensive sector averages, offering stable characteristics compared to cyclical segments.\n\n**Technical Context:**\nClosed at 181.48, holding above the 20-day (179.79), 50-day (178.97), and 200-day (167.55) EMAs in an established uptrend with an RSI of 54.07.\n\n**Relevance:**\nMedium - Reflects sector-level stability and healthcare industry momentum.\n\n**Alert Tags:**\n- Macro\n\n**Why It Matters:**\nPortfolio holdings can move when company-specific or fund-specific headlines affect expectations for growth, valuation, sector sentiment, regulation, liquidity, or macro exposure.\n\n**What To Monitor Next:**\nSupport near 180.44 and resistance overhead at 183.07.\n\n**Sources:**\n- [XLV Jan 2027 150.000 call (XLV270122C00150000) stock price, news, quote and history - Yahoo Finance Australia](https://news.google.com/rss/articles/CBMiZEFVX3lxTE14TDRLQnVMZTlfY0F6RlVTOVZpcHkxQkh1Ml80blFqQlRNSVRBcm5SRHVvWGFNeGV4RDNSaEt6VXl3T0FpaUJvdjlUcGJaSDJ3andYWTFTSGc1RU91eTBYQkpkQmg?oc=5)\n- [MRNA Stock Eyes Best Year Ever: Analyst Calls China’s AI Drug Lead ‘Baseless’ As Moderna Awaits Cancer Data - Stocktwits](https://news.google.com/rss/articles/CBMiygFBVV95cUxPMDNHaUVLMWY5ZkJEWjNrRXlvY0FYRUw4eVVZaG9CNUZrNkJqbXlTUkw2b1hXZVRFTlVDakpNYmZ1ZW91a00zVFV1ZXNUek5jMUctckV3SVlUcDVObk5tWFVsNl8xamhOYUVYSDUwR3Z4NHJPMGZzSmltSUl3ZzFObDVFYlFud0pGd2R3azZxTTBSMlZkWUNwRTV6R3Q4SXlWckpGTFoyNEpnSTZpcUs0Vlo5WDB4Y0tQMDVKalVwSFVuWXhYa1EteHFn?oc=5)\n\n### VXUS - Vanguard Total International Stock ETF\n\n**News Summary:**\nInternational equities face regional crosscurrents, particularly regarding U.S. monetary policy impacts and tech debt relief needs abroad.\n\n**Possible Impact:**\nDetermines diversification benefits relative to domestic equity performance.\n\n**Good Points:**\n- Potential for relief rallies if U.S. tech debt and global financing pressures ease.\n- Attractive relative valuation spans across several international markets.\n\n**Bad Points:**\n- Continued sensitivity to Federal Reserve rate paths strengthening the dollar.\n- Mixed technical momentum across global exchanges.\n\n**Valuation Context:**\nTrades at a discount relative to U.S. large-cap indexes, though influenced by global macro conditions.\n\n**Technical Context:**\nClosed at 78.50, sitting near the 20-day EMA (77.69) but below the 50-day (79.08) and 200-day (80.36) EMAs, showing a weaker trend with an RSI of 52.79.\n\n**Relevance:**\nLow - Minimal direct stock-specific news, primarily driven by broader international macro factors.\n\n**Alert Tags:**\n- Macro\n\n**Why It Matters:**\nPortfolio holdings can move when company-specific or fund-specific headlines affect expectations for growth, valuation, sector sentiment, regulation, liquidity, or macro exposure.\n\n**What To Monitor Next:**\nSupport zones around 77.97 and resistance at 78.52.\n\n**Sources:**\n- No source links available.\n\n### PLTR - Palantir Technologies Inc.\n\n**News Summary:**\nPalantir trades near record levels as discussions focus on long-term growth sustainability versus rich valuation multiples.\n\n**Possible Impact:**\nHigh sensitivity to institutional positioning and momentum shifts within high-growth software segments.\n\n**Good Points:**\n- Strong operational growth metrics and robust multi-year appreciation.\n- Expanding enterprise and government adoption of artificial intelligence platforms.\n\n**Bad Points:**\n- High valuation multiples prompting some prominent investors to pull back on risk exposure.\n- Elevated technical indicators suggesting overbought near-term conditions.\n\n**Valuation Context:**\nNews highlights debate over whether premium earnings multiples are fully justified by forward growth rates.\n\n**Technical Context:**\nClosed at 208.16, well above the 20-day (189.61), 50-day (182.35), and 200-day (170.14) EMAs in a strong uptrend. RSI is elevated at 68.74 with strong positive MACD.\n\n**Relevance:**\nHigh - Captures significant debate regarding valuation multiples, high growth, and institutional portfolio adjustments.\n\n**Alert Tags:**\n- AI\n- Fund flows\n\n**Why It Matters:**\nPortfolio holdings can move when company-specific or fund-specific headlines affect expectations for growth, valuation, sector sentiment, regulation, liquidity, or macro exposure.\n\n**What To Monitor Next:**\nSupport near 204.26 and immediate resistance around 208.67.\n\n**Sources:**\n- [A 3% Position in Palantir Stock 4 Years Ago Could Be a Third of a Portfolio Today. Here's How Much I'd Keep. - The Motley Fool](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNS3JKU2xEOURMWHlqNy1JZl9BelE1Z3FVWEprRDBJaE5RMmZYLU5GNE1VajF2d1RUVzhXQkg2SlNHZUxkcC1sS1hOdjBMWENmSFRBZG1iQjFFc0VVeF9jSzFERDdBN2tudlFxYmpzSDl4bWpBTmJGNEdoNnRtQWV5NGNUSm45ZGo3dTdZZEstY01LNnppbXNIckRuZTBmYTl5dFI4clE1b3dlSkg3T1ozZnMtV1d6VW5Tb3kyUjZOWE4zNkxGM2NYNE9IRjZ1S1NzMmZQX0VFM1dkcU9Mc1BQbk9B?oc=5)\n- [What Palantir Technologies (PLTR) Doubters Overlooked - Simply Wall St](https://news.google.com/rss/articles/CBMiywFBVV95cUxPQlBRYUZ2d2dzSTBJR3NKZXpVdlJWSy1rN0oxQlYxaWZQR1FaM0NEdFpmRW9kNUk3NGtJd215cmYwNGV5R21rU0hIZzVDSkM2WEhxWnVUaHNOZnFTeFJ0d3Q4aDhLQS1ob2NtMFZsZGdKY2tpR3l6Q2tLWlBleE4zbDU0anBEcTFnTmtMSTYxX2RWXzgxNlhOSjVuMmJpd2E4cXJ0ekZEX0RHcTl3NWY5OUU5c3ZHcjFhVFJxaFVtM1U1Y2FhbjJhaV91VdIB0AFBVV95cUxPOW44eDBvakFCV0taYjVDdnR2NW5aMUh1SFVDTnZERld4VTh2S2pWQ3pWQ0V4UUdma2dDeC1MYUdxeXJHT25FSThydFJObGN0WTRRYkxlbU1YZXVtRmJxLU9vRm1oXzdYRDJlY0pocVgyck1JSWpUQ3k2Q0lSeUdVYm9GZmpTQk40akUzUVFRZVpyZEtnUFJjR0JFOFFDYnEtc2Y3Z1VNZnU1OEU4Z2hYWW1yQ3g0b0dDMkdsUjA3LXQySGVGZGpTQUR6Q2p1SGlf?oc=5)\n- [Michael Burry Sells NVDA, PLTR December 2026 Puts Amid Portfolio-Wide Cuts – Says He’s ‘Pulling Back’ On Risk - Stocktwits](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUV9xc3dFUnpsV0VBVURBYnkzM1ZRQWR5dUQwenkxejB0U0xscTUwTGJBeHVXejhjTWRCOV8wb1RUY01ZV1VXcGJlTmN1NXNqWGdwajZ6Ulo5T1A4dDRYam1zT3hkeFhVTFRreVJTN3FmVmozenh6LWU1aWF2MUZpbWNDWXZoaGwyNXVPbnVOU0xxLWJSNDhEYmdpeVlpbFBhU1Q0ZDljdWVzNkpLd3VEd3ZHR2g2WGtyTlFN?oc=5)\n- [Palantir Technologies Tokenized Stock (Robinhood) price today, PLTR to USD live price, marketcap and chart - CoinMarketCap](https://news.google.com/rss/articles/CBMijgFBVV95cUxObUpxQXF0c1A1bU1GYW5RN1NwaDlKWjdDZ2pEWUxFbTBJcktnWS1wVWc2d2o3X0pzNm5xNHpJYjhCNi03UEVwSldlSkMzUmxQbGRzazdaVG1weGNIbzFEeWhoMkQ2T1J2NmE3Yk5jejZjaE95R3lSZUxNU2Z1Q0tqR2E3V2U3X1RVdTRudlZR?oc=5)\n- [Palantir Stock Near Record: Can 55% Growth Justify 81x Earnings? - TradingKey](https://news.google.com/rss/articles/CBMitAJBVV95cUxQaGd3YmNNdU4xNUpuQzl3WVplNC1UVWtFMUl1eEg3bTZ2djBfWTAzcUVZdmxScGpXSWJLaDdILWJKa3VqeFYyTld0RjhlcVI1YU1IUUVvWl93dGd3R0lrMXlPY0dKa2RDRmVPSE1vdlF2bmZjV05FZkFNYXhqNXRCaVpYcWU0NHVnSnRHWDFpNl9uRjh0Nm5iTEktbi1CbHpxYXNkR2trekY1V2F4YjZ6ZUV2MHpSeXFpcTRWMHFWaWpvWHJCeW5ySFB0X3kwNVFTTE9EWDhWZ0g0SVhqVUd5MTNyY1UxYklreWhIS0RpUGVxcVFOT1ZZLXhsa2JXM1hFcmx4N3lJc0NrRkxTLWM3a09JT0UyWlBfdDM1bUlBNW43Tm1kRFlhSFRDTnNVUDhsQ2l2Uw?oc=5)\n- [Jensen Huang Says AI Models Need to Be ‘Practically Free’ to Keep Us Safe as Cybersecurity Threats Mount - Yahoo Finance](https://news.google.com/rss/articles/CBMilgFBVV95cUxPME1wcnFONG9YVVVrRHVsajBtNHphcGIwbVRsUkYyOUVyR3NFNHhzUVpVdW9OaldQNlpOSG4tR3l6am9WTmFqLXF2WEQxX3Z2bmJNVkJraW5ic0Z2ZDJWS2pTUlZKLXJKdExEX3BRbTBfTTVzNmFfVm9id3BoYzY2cUpNTDNQOElxMS01S0t4YWgtcGtNN0E?oc=5)\n- [T. Rowe Nearly Tripled Its Palantir (PLTR) Stake, to $4.6B - FourWeekMBA](https://news.google.com/rss/articles/CBMidEFVX3lxTE9Ha2lXaFd6ejNYamxMdlFkc1ctVkE5MzY2eVBqYVMtajdiaDAxZWVtXzNvMzdqZ3FyR0tsQ1FkOXpja0syMDVtbG1KQW4yUElBNTVIbVVDTHdBQVI5ODZ5NzRNcThvOW1yZG5WeDhXbkhLN3Y2?oc=5)\n- [Palantir (PLTR) Spends $40,000 a Day on Its CEO’s Own Jet - FourWeekMBA](https://news.google.com/rss/articles/CBMibEFVX3lxTE5lcHM3dEppMkhwTFdsazNuNnRqZ0xwM2FWZ2kyTXNVdHo4Mm55Zk9UNTRRZ0EyYk5rajdvdE0teXQtdG9mdEQ4YkNsQmU2NkdidXJHVXA1RHlkTXZyOEQzVnUwMmgzbU44dE9ORQ?oc=5)\n\n### MSFT - Microsoft Corporation\n\n**News Summary:**\nMicrosoft remains under scrutiny regarding sales growth trajectories and its competitive positioning in enterprise artificial intelligence.\n\n**Possible Impact:**\nActs as a primary barometer for enterprise tech spending and cloud infrastructure demand.\n\n**Good Points:**\n- Continued leadership in enterprise cloud services and artificial intelligence integration.\n- Steady long-term revenue expansion models.\n\n**Bad Points:**\n- Intense competitive pressures from other cloud and AI hyperscalers.\n- Sideways technical price action reflecting recent consolidation.\n\n**Valuation Context:**\nEvaluated against historical cloud software multiples and ongoing capital expenditure demands.\n\n**Technical Context:**\nClosed at 466.63, hovering near the 20-day EMA (460.86) and 200-day EMA (468.64) while below the 50-day EMA (479.69). RSI is neutral at 49.79.\n\n**Relevance:**\nMedium - Highlighted in comparative AI adoption discussions and sales growth analyses.\n\n**Alert Tags:**\n- AI\n- Earnings\n\n**Why It Matters:**\nPortfolio holdings can move when company-specific or fund-specific headlines affect expectations for growth, valuation, sector sentiment, regulation, liquidity, or macro exposure.\n\n**What To Monitor Next:**\nSupport near 462.95 and resistance near 476.54.\n\n**Sources:**\n- [Is Microsoft still growing its sales for NASDAQ:MSFT by chanceuponatrade - TradingView](https://news.google.com/rss/articles/CBMijgFBVV95cUxPR2FSTFF1NU9CS2twNC04Y29KQzd5TGxBNTRNeU5lZEI2MjZKNk1TRWRkal8tQzBhZ2NuNnp3elBTYmkzWFZ2SEdFQXdCbDFoNTNiNEQxZUtjbmdUb1l0ck9ydTBOTUlkRDUtREdjeWpyS2I0NGxwVGQ3bFhCajJWcUNmVm5CT3Z5elRock93?oc=5)\n- [Microsoft (MSFT), What Is Behind The Fresh Attention? - Simply Wall St](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS3RmZzloYW1WWWZKRTdOa21PdGVzVGctRkQ3REJRbG82dGRrYVZRbXgyWUlkQ05vZERBNHFUZlNYX2lQeDRYUHdPT2RnZldHMVBodE1TSUJ0NUNIUEE1SGxLNXlabVhNbFVaUGhldlJHZTlxT3lyYzhqaEtpSlVjbU14Mk9TYkJnRUJ5NnVCSEJpTjgzMFFURUc2VmZBMFdZdk04enQ3SWQzaEQ1bkVHUjJ2YTUxTExK0gG-AUFVX3lxTFB5bmp2VTdKTHk2Nzg0YWdweE51Ym1XZUEwMGRGQzhDTHZ5bFhQNWdIaWJzaUdvY29xUHBaWE15S1pXWVF0VGJKcVBLYWo1eEpjcVBmWFFLMEQzejlVdGJuRS1NbmxscWx5anprVkU0X0RTaU96T1Y3ZlAwaWd5WjVMSjJQN3V0X2FKQ3VkQkwwYTMyQzlxY1N6UUUtQTdhSVZKM0NhQWVRLW56MFUxUDV4NTNsNGRCRkRjWWhMTkE?oc=5)\n- [Microsoft Tokenized Stock (Robinhood) price today, MSFT to USD live price, marketcap and chart - CoinMarketCap](https://news.google.com/rss/articles/CBMifkFVX3lxTE45Sks0LVd2blBILTJwVUo2cTNvMmFKby1pekdfYkMzakNZejJHazdqb3JDOUg0ZXdiMDhZb0xDYUl0bXc4U2dzU0pmSHdUX19kYXhQdUVZUXBjaVBrVFVhdzBxSmRBTmF1NlY0QkNCNXFETnpaR01uVGlWM2w4Zw?oc=5)\n- [DE,GOOGL,NDAQ,AAPL,ADI,AEP,ECL,MSFT,TFC,TMUS,MA,LLY,TRV,GE,WMT | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMioAFBVV95cUxPd2tORFV0Z3pIckRnaTMxNVV4R2RJRUswM3NRQ2VheWR6QUxLMk9XWEtpMnhNZmJMb1FONWZkZks3UjRVd184SGRPNDRuMnRvTHV6b2V5Q1pGRE1DenpHWEJ6bldXdDh5SmlQMVpUZ0VuOXgwdHpjUU5FMlhraUVwX042REIzWnhzanYtTWl6d1gyS2FydTlHdnBId0ZGaWll?oc=5)\n- [Google vs. Microsoft vs. Amazon: Which Stock Could Benefit Most From AI in 2027? - CryptoRank](https://news.google.com/rss/articles/CBMitAFBVV95cUxNQmhST0ZRdDdHTi13aFpUdGlIUHpiUmhHTUxIVHlXZWtBc3AtT1ZTU1hkd0Z5ZWg5eGVhclBYNVRXYW1qejVQMXlHVXV1UERaYTVCUWZNbXBMejhPZFlXVFpJOEJPMlF0X1drcG8td3lsVFVkS2xHNnZJQ2hpVTUwVlhYM0NaY2N3SlRkdW9aNlBzTjlVMkZfTTRHRE01aTFDR09NYVFFeFNWVldjZ3NwaTVnN2Q?oc=5)\n- [41% of S&P 500 Stocks Couldn’t Beat Treasury Bills This Year - 24/7 Wall St.](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNM3dDTFR5YVpmakt0MzZSazFubFBsYnpwYnJLcU1FaXZrdHRVTnY4d0ZpeDJwY1lzSGV2Y0k5R3M0MFhvSk0zaVBLa1ZscGR5aVlnemJxaWJ5cTJFbzlDUGsyZEhRa2xfSDBxRlNkeFMzdGwycTNLMlNpMEVaN3ZzY2ZYWHp5eVFVUUhISlZ5NnppbHlGNS1BNGZBMDdzWERWOVU1SWhITFNZUThqTG1OR0drR2ZoRFFMaV9TZldET3RZekF4U0xyUXY2ZEJ0TDhNb1E?oc=5)\n- [Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the \"Magnificent Seven\" Stocks - The Motley Fool](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa3dlcVFSV2tmbG54Ri1SbHVfNDA3MVh3NnY1YlY5enZMalg0dktPeWt6S21UVDZwU3pIUDgwd3U0amRoaXpDT2taNWhzdV9ibHAyWkFLWVc3dm1jMDFuQmJ5ZUNBNDBudmM1dzFxN1B6UXlteFcxZm9FV2xyTGc0YWFYNkE1WWdOWndZMnVVM2Fabl9FbVFUcFQyT00tZllwdDBBVlpUWGt3NjZhRlh2aUhtOVlSekt6Z2JoRE00V2NiUQ?oc=5)\n- [CART Stock Draws Wall Street’s Attention After Report Of Potential Sale Discussions —A Look At Some Key Analyst Takes - Stocktwits](https://news.google.com/rss/articles/CBMijAJBVV95cUxPZHNMZUE2ZzFHNmg5WmpnWmpBWjdwSmVwMmtlOE5xZzB4UjRaSHlrcFBJeE5CRGtJYmRpU1g4bmZYa3VHeWlOeG5ndXBZRllORUoyaU5yN3Yzd2tsNTVnbXRqUHFEdTQ5Y3VxU0FSb2NwdGtoZnZ4bzZKMHVPZTBzOXdnUGVScFIxYkJmRUwzdFhXcTN3bkZBNjVzTDM2MjB5aUNNXy1hQjNYWWxOdXFubHVhYzFoYjVpTU5LNHpsV3Zoa0sxRzduODBuNGVLTGs2cFZVekNaNHlZWW9zN0k2X3JOWExRUi11d21QeGZUbWNyWThBeXRiZ3RqLU1PbGNKSVBMM0JhN2VvQ0VU?oc=5)\n\n\n## 4. Macro & Market Overview\n\nFederal Reserve minutes and rate projections through 2027 suggest a cautious monetary policy environment, keeping borrowing costs elevated and creating potential friction with government agendas. Meanwhile, broader economic data highlights resilient underlying metrics alongside persistent hurdles in housing and credit markets.\n\n### Market Context\n\n- Federal Reserve signaling higher rates through 2027, pushing relief expectations further out.\n- Holiday-shortened trading week characterized by repositioning and 2027 outlook forecasts.\n\n## 5. Risk Alerts\n\n- Potential policy friction between the Federal Reserve and administration goals in 2027.\n- Elevated valuation multiples in high-growth technology sectors facing strict performance scrutiny.\n- This is decision support, not financial advice.\n- The report does not recommend buying, selling, holding, or trading.\n\n## 6. Read More\n\n- [VOO - Top Reasons Goldman Sachs, UBS, and Deutsche Bank Are Bullish on S&P 500 in 2027](https://news.google.com/rss/articles/CBMizwFBVV95cUxQVzZnaXd1eHZrcU1Qc2RIb0QzRW9KUzR1V2ZqX0tidHEyck50SkFpUnZiQ0NtellUeldKX1lTZlZSUmNqNTZDX1ZBNThBN3MzeS1YM2M0WmxTR3l3YXZLcGVRMUEyT1hBRFZoSm04YlRKZDR4S3pNN3h4aXBPdHBTbFhQSU5tRDRZTFh1bXhMS0VmNG0tX2FNMmFLNzNmdkp3MnRjczFZWG9FU01lR3cweFBib3pWdV9RRmhCVVotdDZZcU9OYnFIcWJjay1BTDg?oc=5) | Benzinga | Provides institutional perspectives on broad index drivers heading into the upcoming year.\n- [GOOGL - Alphabet (GOOGL) Stock Could Be A Bargain After Heavy AI Spending](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS0dFa1dndEg3RjJwUGN4SEJzNVNEUEVUdjh1VFAteUJwdW93Q0xDd3FISEtVMzFCUE12cXFWTUJQNGE5SUxFcWZCZTVvaW5xNmxVZ2FCQzRGNzJYYnlRZmZtaEY3Z2JzVWt5czBIck5KcjNzRnpjWmdTWHNxRElwSTNYUVRwcHFiZEhIMzA5SUFQVnpXN051dTBTWVhlUjdvdXNiejlDOWtTV1ZGNWI0X0loSWNxRGo5NV9rZi1EMnhOOXfSAcgBQVVfeXFMTlF5WFpCOGd4U1lxdDh6X25RLU5yeHQ2bUJZWUZwd3NUUFhXalhxeUI1alJBZFdORTFGOHhUVGVJZUpWTjNvTUIzTDdIdnVzbVlMdFpoclRiUFFYb2hYX0k4OGxCX0VBUi02YkY0RzlSd3NBNDVvbTBRbXFvRVhMR2ZGM21NV2h3QlEyU3dyckVscFRKaFpOc0pMMWdCZHJvOTlQV1VCU3dTWWx6OHl0Wm9lM3hEbEk2T2dDNXhvQ3JDMldIZDZhd2c?oc=5) | Simply Wall St | Analyzes the balance between massive AI investments and fundamental valuation metrics.\n- [PLTR - What Palantir Technologies (PLTR) Doubters Overlooked](https://news.google.com/rss/articles/CBMiywFBVV95cUxPQlBRYUZ2d2dzSTBJR3NKZXpVdlJWSy1rN0oxQlYxaWZQR1FaM0NEdFpmRW9kNUk3NGtJd215cmYwNGV5R21rU0hIZzVDSkM2WEhxWnVUaHNOZnFTeFJ0d3Q4aDhLQS1ob2NtMFZsZGdKY2tpR3l6Q2tLWlBleE4zbDU0anBEcTFnTmtMSTYxX2RWXzgxNlhOSjVuMmJpd2E4cXJ0ekZEX0RHcTl3NWY5OUU5c3ZHcjFhVFJxaFVtM1U1Y2FhbjJhaV91VdIB0AFBVV95cUxPOW44eDBvakFCV0taYjVDdnR2NW5aMUh1SFVDTnZERld4VTh2S2pWQ3pWQ0V4UUdma2dDeC1MYUdxeXJHT25FSThydFJObGN0WTRRYkxlbU1YZXVtRmJxLU9vRm1oXzdYRDJlY0pocVgyck1JSWpUQ3k2Q0lSeUdVYm9GZmpTQk40akUzUVFRZVpyZEtnUFJjR0JFOFFDYnEtc2Y3Z1VNZnU1OEU4Z2hYWW1yQ3g0b0dDMkdsUjA3LXQySGVGZGpTQUR6Q2p1SGlf?oc=5) | Simply Wall St | Examines the underlying business performance that shaped the narrative around high-growth tech valuations.\n\n## 7. Stocks With No Important News Today\n\n- VXUS - Vanguard Total International Stock ETF\n\n## 8. Notes / Errors\n\n- None.",
+  "markdown_report": "# Portfolio News Report - 2026-12-28\n\n## 1. Executive Summary\n\nThe portfolio navigates a complex macroeconomic backdrop defined by political pressure on the Federal Reserve and ongoing regulatory scrutiny surrounding AI technologies. Core index and sector holdings demonstrate resilience, while individual tech components face specific legal developments and policy constraints. Market participants remain focused on upcoming central bank minutes and early 2027 monetary policy expectations.\n\n### Daily Briefing\n\nPolitical rhetoric intensified at the start of the week as President Donald Trump labeled the Federal Reserve the country's most dangerous enemy, ramping up pressure for lower interest rates while benchmark rates hover near 4.25%. Against this volatile macroeconomic stage, tech giants across the portfolio made headlines regarding AI safety and corporate footprint expansions. Alphabet's Google implemented new policy limits preventing Gemini from assisting in breaking encryption, while facing a fresh class action lawsuit regarding mid-2026 stock offerings. Meanwhile, Microsoft expanded its cloud footprint in India amidst regional competition and faced inquiries tied to White House offshoring restrictions. Palantir generated discussion as its CEO highlighted the distribution of AI wealth following robust revenue metrics, though opinions among analysts and high-profile short sellers remain split ahead of upcoming earnings. Broad market indices like VOO and sector funds like XLV and VXUS continue to see steady investor flow dynamics, balancing equal-weight indexing strategies against mega-concentration risks.\n\n### Cross-Portfolio Themes\n\n- AI Governance and Policy: Alphabet and Microsoft navigate evolving regulatory boundaries and internal model restrictions surrounding advanced artificial intelligence capabilities.\n- Macroeconomic Headwinds: Central bank interest rate debates and executive-level policy pressure impact overall market sentiment across large-cap tech and broad indices.\n\n## 2. Portfolio Impact Table\n\n| Ticker | Company | Key News | Impact | Time Horizon | Confidence |\n|---|---|---|---|---|---|\n| VOO | Vanguard S&P 500 ETF | The broad market index ETF remains a primary vehicle for passive flows, with ongoing discussions centered on equal-weight hedging strategies to mitigate mega-cap concentration risks. | Broad market stability depends heavily on mega-cap performance trends and shifting macroeconomic interest rate expectations. | Long term | High |\n| GOOGL | Alphabet Inc. | Alphabet updated its AI safety protocols by restricting Gemini from aiding in encryption cracking, while simultaneously facing a new class action lawsuit related to mid-2026 stock offerings. | Regulatory caution and legal headlines could introduce episodic volatility, though foundational AI development positioning remains central to retail and institutional interest. | Medium term | High |\n| XLV | Health Care Select Sector SPDR Fund | The healthcare sector fund continues to be analyzed as a defensive asset allocation choice for retirees alongside utilities, maintaining a steady uptrend. | Defensive sector rotation may accelerate if macroeconomic volatility or political friction increases broader market uncertainty. | Medium term | Medium |\n| VXUS | Vanguard Total International Stock ETF | International equities continue to experience routine on-chain and weekly trading report mentions, reflecting diversified global portfolio indexing. | Global macroeconomic divergence and currency fluctuations may influence relative performance against domestic U.S. indexes. | Long term | Medium |\n| PLTR | Palantir Technologies Inc. | Palantir faces sharply divided investor sentiment ahead of February earnings, highlighted by contrasting high institutional price targets and high-profile short positions, alongside executive commentary on AI wealth distribution. | High volatility is likely as market participants weigh slowing contract growth metrics against strong recent revenue performance and divergent analyst opinions. | Short term | High |\n| MSFT | Microsoft Corporation | Microsoft expanded its cloud infrastructure footprint in India amid intense competition, while also being referenced in discussions surrounding White House offshoring memos and international AI risk cooperation. | Global regulatory policy shifts and regional cloud expansion efforts could shape enterprise adoption timelines and operational compliance costs. | Medium term | High |\n\n## 3. Stock-by-Stock News\n\n### VOO - Vanguard S&P 500 ETF\n\n**News Summary:**\nThe broad market index ETF remains a primary vehicle for passive flows, with ongoing discussions centered on equal-weight hedging strategies to mitigate mega-cap concentration risks.\n\n**Possible Impact:**\nBroad market stability depends heavily on mega-cap performance trends and shifting macroeconomic interest rate expectations.\n\n**Good Points:**\n- Consistent historical inflows and status as a core portfolio holding.\n- Constructive technical trend supporting steady baseline participation.\n\n**Bad Points:**\n- Vulnerability to broader equity market corrections if macro pressures intensify.\n- High concentration in top-tier technology components.\n\n**Valuation Context:**\nValuation reflects the aggregate multiple of the underlying S&P 500 constituents without specific standalone mispricing mentions in the current news cycle.\n\n**Technical Context:**\nTrading near 680.68, above key moving averages including EMA20 (664.71) and EMA50 (673.49). RSI stands at a neutral 57.59 with MACD above its signal line, reflecting constructive momentum.\n\n**Relevance:**\nMedium - Covered via general ETF flow analysis and discussions regarding index concentration risk.\n\n**Alert Tags:**\n- Macro\n- Fund flows\n\n**Why It Matters:**\nPortfolio holdings can move when company-specific or fund-specific headlines affect expectations for growth, valuation, sector sentiment, regulation, liquidity, or macro exposure.\n\n**What To Monitor Next:**\nMacroeconomic data releases, Federal Reserve communications, and overall S&P 500 support levels around 679.\n\n**Sources:**\n- [VOO 261231 475.00P (VOO261231P475000) Stock Options Chain | Quotes & News - Moomoo](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6djA1WWlYYURCREpOWjRMY1JBbk85QmZ4Ql9WeVN0R1pYaUFLamNMeXpxWnhkNHJ0Y3lfR29kNEVSaDBfcVJvUmZRdzVBZUR4TEt6eTlaWElPb1FZYmpn?oc=5)\n- [VOO Dec 2026 632.500 put (VOO261231P00632500) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiZEFVX3lxTE82Rmw0ck9ZeVkxSjgzQXAycWFMb3RkUTFGcWd2WE9DS0hRTVJwRzVkTjctekNFNzlTQkhLeVVPU1JyMFFpM0NsckxXQ29HUXEyZVFnN0dFU0tCM2xDU2FFNlM1dGQ?oc=5)\n- [2 ETFs I'm Buying in 2027 and Holding Forever - The Motley Fool](https://news.google.com/rss/articles/CBMikgFBVV95cUxNdktZUGVNaWlFcUFXWm9KSnZxaFNZN3RwdEQtMzRrS3R2RDg4NXkyNTBYWVZLT29jNTU0SWx2QTBVSFNDQnhZc3ByUjBTZU9SOGVLb1VESWQ2MWExQ3JnRlZ0T003ajlQS0NxOVB5QXRLU0ptNU56UW9ZbWRyVVRWczhPWFFDeTQyX0xnMXJyd3h4UQ?oc=5)\n- [An Equal-Weight ETF Could Hedge Mega-Cap Risk When Investing in the S&P 500 Index (GSPC). Here's the Catch. - The Motley Fool](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQV0lRakdBRkd2eDA1QzBjTHVaaXlvV3JoeXBSd0JhT19mMEZIbTVWZlZWUTBjUTNCX0Y3clVBN1VkTXEzb2pWMmQtZFE3WnJyamVVVzRVNFBrSTFBN1RXbGlJY0tmTXZkYi1HNERzbzZLckRtTU4tWU1nSVhvUGtWUE9zYkNhV0hQYjE1N0JRTlFaRk0wNHRMcVc0YVZ5WG9qSXR3bEN5ZnBHOFdZQ0h1VDBZUFZsN2VPeUFCbUlGU1NxWkZDbzFjSXA0Rl8wLWdXb2NZRUEzUnF3SlZJLWQ2MmpoaGg?oc=5)\n- [One of Vanguard’s cheapest ETFs is quietly crushing the S&P 500 - Yahoo Finance](https://news.google.com/rss/articles/CBMioAFBVV95cUxPSmpnVE1lMFV4al9WbUY1ektkc1pZa0lXTFF6QklCQ3FCNFd5bHc4Q1U3VHpwNVk4OWtMQWZ3NTljUThtZFF3WGNGUElsYWlFQ0pyMUlsSjNOb1VKdXFxN05jdzQzZ01QbHplbWJyX2xTUnE3d1JfN1J1MnVRUHo1OUNRNDlnbDk1RDNvX1pldDR1eHpRaXpSRlVxcDhMZG04?oc=5)\n- [Old Faithfuls Win the ETF Flows Race - The Daily Upside](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSjhRSzBMSUFySlFwOXZ3X3FKUUliOG1JNGZORHowdmZ5SzVuX25WQ0dxWjFDc1l4UDF1aElHd2lJdS1udnl1LVBpMlBkaHZNM2RvMmlBa09uTHUtcmtlSGdjUDFDTEVvT3pTQndPaWVsbS12ZmIxQW03TEljb21BV2Rva0lhYmczQUJWSlpLSXRJYnlJ?oc=5)\n- [Fair Isaac Corporation: Will the Worst-Performing S&P 500 Stock Rebound? - Benzinga](https://news.google.com/rss/articles/CBMixAFBVV95cUxNUTZ5WENTMnplbF9aOU55bzFLLVVyRjFTX2xwLXRVajF0LXQ1Z1VsWEJNRl9mekZXRmF6LTY4ZDQwOHV1N0ZSc19IM0VVLW15WTkwb2d5THUzQ3JSS055ekwtWTktUXZvV0lGRXFJeGJLTDhuMWRySGJqcEVadzFSNEMtdXJPQVhTZFR6RnZQZk5hOGhLVzJNeS1RMTc5VXVlTVJNQ1RmV3MzQmlJQTZtZFNYX29uMU0yc0lwM3M0eFg0MEpk?oc=5)\n- [There Is 1 Big Obvious Risk Facing the Stock Market in 2027. But History Shows That the Biggest Risks Might Be Unimaginable. - The Motley Fool](https://news.google.com/rss/articles/CBMi-AFBVV95cUxONUZnMFQyTzJoR1ZOSkZNWXlBOWhtdmVMRzdyb0gxWVhqOW1oR2tsYUFUa0k1Z0pBM1FQSWxaRkQ4YUhvQUxnX2Z5bUppOWZPM24zWUY2VlZWTzZuYm1GRmE5WUV1cmZOdmZvaEJzZW1FVEhPMFlfLVVDU0dnRFEyelBfT0hBa2RDQnpfV25FQ2xUSDF5MjJnSDJtQ01wYmhDT09EREc5Zks5UUNHcjAwbTBTRkpLZUphY3dQMzJRZ2ZNLTRESW85Vm41OEpSbmc2WXd0VVA4c0F1cnZsbFUwOUtjbERrN0MySEp2OUFkZEFiR1ZRNHhIUQ?oc=5)\n\n### GOOGL - Alphabet Inc.\n\n**News Summary:**\nAlphabet updated its AI safety protocols by restricting Gemini from aiding in encryption cracking, while simultaneously facing a new class action lawsuit related to mid-2026 stock offerings.\n\n**Possible Impact:**\nRegulatory caution and legal headlines could introduce episodic volatility, though foundational AI development positioning remains central to retail and institutional interest.\n\n**Good Points:**\n- Continued leadership and deep engagement in the AI developer ecosystem.\n- Positive MACD momentum indicating stabilizing near-term price action.\n\n**Bad Points:**\n- New class action lawsuit regarding stock offerings introduces legal noise.\n- Self-imposed restrictions on AI capabilities may invite policy scrutiny regarding competitive boundaries.\n\n**Valuation Context:**\nNews highlights active retail and institutional focus on developer positioning relative to peers, without explicit valuation metrics cited directly.\n\n**Technical Context:**\nLast closed at 292.91, positioned near the EMA20 (283.46) and EMA50 (294.18) with an RSI of 56.02. MACD remains above the signal line, indicating neutral-to-positive momentum.\n\n**Relevance:**\nHigh - Featured prominently due to new AI policy constraints and legal filings.\n\n**Alert Tags:**\n- AI\n- Legal\n- Regulation\n\n**Why It Matters:**\nPortfolio holdings can move when company-specific or fund-specific headlines affect expectations for growth, valuation, sector sentiment, regulation, liquidity, or macro exposure.\n\n**What To Monitor Next:**\nDevelopments in the new class action lawsuit and further updates regarding AI safety implementation policies.\n\n**Sources:**\n- [SA Asks: What's the best-positioned AI developer stock right now? (GOOG) - Seeking Alpha](https://news.google.com/rss/articles/CBMiogFBVV95cUxQd1J6dzhjNmNkNHBpSkUtejBsX0p6cVZKTWhMS3o2X05iaWkyLVV6SnFnY1llUTJFQktjWm5ONDJnWkxhZXNvSmxCQ0JBbjZISUlEOEtfVUl2UDlyUXplQ2w5LVlCMVI3QkZPTU5UeW9LMXlhd0t0MDZmVWhFMjNxM1JZcnNsUWxWZjVWQm0ybVpNOWEzLWNMeHRpbkRwa25EdFE?oc=5)\n- [GOOGL Limits Gemini From Cracking Encryption in New Policy - GuruFocus](https://news.google.com/rss/articles/CBMingFBVV95cUxOLXFySUpodUZ1U2l4Y0x3UU8wZnZJdDM1RkpwRXFKd3pKakh3ZmNGTDBISEZqSENORTZfM0hoaC1JOWU3bUtWMy1McU9EQVdyVTQ2bVBvcGRlRHlPeUJXMWFSVllpZ3lKUUhvR01WTUhKdS0wVjk0WWJWR2VHLVpSUFF4REVWemYtSE5yNzl3N2NpSENmcklEUnFmSWxjQQ?oc=5)\n- [Alphabet (GOOGL) Draws New Class Action Over June 2026 Stock Offerings - Simply Wall St](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSjVOSkJLZjhoeHFBLTQyMFVCYzFUMGhhOWduZjFUMElOWUZvZUs2aDR5MHc5VFlzN3ZUc1B5SW52eVJ2SkRfMF9pelF2LXdQWGRTc00zNU4tUlNZblBLdFBXUWVrNUtGUV9vOVBzMVlHS0JkTVdmdkFYaGhCUTNCR0s4NlZna2FSZmtBRk5sbkh1bDZHWkcxd2JyeUlxem96TTVaWURBdl9QTy00WGZoWk50Vm1LVGRGY0dONG9HWEk5WFnSAcgBQVVfeXFMUDhHV3lGaThlRGthQWV4dTFjT1U2QnZGUG1KZFlyZG1zOVZVZktiODJ1TXp1QVFZNFJ3TFlDY0FMNVBCMlo5SFV1YUJhMDFqSlI3aE9taWx4M3F3SlExdVIwYkNmZ2tzZWstUDk4QzhNWDhNQ3dtNkRFSlVWSVVjT0h6end2aWdPR1hmc2Fia21hdGJIb2x4OHc1V0t2YXQ5SlkwV0g0NUZsRU1LM3ZPWE51b00zRFVuTzlXcENsSzd3ZndhNUs0Y1k?oc=5)\n- [GOOGL Dec 2026 255.000 put (GOOGL261228P00255000) stock price, news, quote and history - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SNHBQNnVQU1l5Sm44OXFOV18wZ05wU1ZCSXNvRlZVLVhDNkhNRlZBZE1ibmFaTjZSSG1Ba05zVEstQUd1V0NGTHNXOXFmLXR6YnZDR3c1WEhoS1ZQajBmV3JTZl9nYWM?oc=5)\n- [SPCX, GOOGL, AMZN, META, INTC— Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week - Stocktwits](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRVlTWDdzRzFkeHdiZkVKaVdMM0NYRTJndEFWNFRGVEtSQjgwTjBmRkoxeVEyTjV2RXF1dkZVME5ObHhkc05uTmdTZmRpWkpBYzlqUFhVREtPTG90dHRaS3dYU0NWSlRNU1hENnd3bzdxREFybzlVSmNZSXl1bVdYU3BMMjl3dG1zUHF5NlptYlY4Vnlxa1o5ZFBCS3IzLTEwNXNSSFpsVEdqa05wSWVvRDdMN1VCd3NoekF2eUxNZWZhWGtBMkFsOGs1N2NZX2RpSU85M3BZS2tiemhLRThxTkdFV0tJcld4SDkxXzBLdWw?oc=5)\n- [Google bars Gemini from helping crack encryption (GOOG) - Seeking Alpha](https://news.google.com/rss/articles/CBMijwFBVV95cUxQNmhJYTRnZnRLMkVKYlVVdEZZMUc4aW1ESG15WHVQbEtsbU41UU9TeG4wd2lQUTAzeVY3VTV4X0ZyN1ljOUxzc0NQTHkzUmJPQXQyekJJRWY4dEtaa2pWQ1V4V0pfeGhHcWx6bGNOYlVESmhOT3ExZ2RPSXUxdkg0OTlTaV95N01BemszVzNLZw?oc=5)\n- [GOOGL: Google Adds Safeguards to Block Encryption Cracking - GuruFocus](https://news.google.com/rss/articles/CBMinAFBVV95cUxNc2RwOHV4Rnpyd0M0S1N4akpaVXdKNmsyR09iY3RyZFA5cVpOMmJ3bXdRaFowM0I3bWtqRTNXWmFtSExQZ1ExOC1YbmR6RTZOallqaDVZYW9DbFpEcmY1MWptZi1meFdsdURYcGdSNDFoM1NWZ1NIYTV6dUdHbGtBVjJfcmphZUhWTjdaRXdMNFYtaWNJLXhYYVNHY20?oc=5)\n- [GOOGL Dec 2026 295.000 call (GOOGL261230C00295000) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjOExzX0FIVWREdFVsTTRpaktYOXdyaWRVcDJTYzdFc08xa0FyT0RIZ19VYjQxeTl6VzJXR1ZaTUJydVljUWN3bkhxM3l0LWc5NjBSYmFUXzdIX2EtdkRwWnFLaVVhVkE?oc=5)\n\n### XLV - Health Care Select Sector SPDR Fund\n\n**News Summary:**\nThe healthcare sector fund continues to be analyzed as a defensive asset allocation choice for retirees alongside utilities, maintaining a steady uptrend.\n\n**Possible Impact:**\nDefensive sector rotation may accelerate if macroeconomic volatility or political friction increases broader market uncertainty.\n\n**Good Points:**\n- Established uptrend supported by moving averages.\n- Stable positioning within defensive allocation models for conservative portfolios.\n\n**Bad Points:**\n- Potential underperformance during aggressive technology-led bull market rallies.\n- Sensitivity to policy and regulatory commentary regarding healthcare costs.\n\n**Valuation Context:**\nEvaluated primarily for income and asset allocation utility rather than explicit pricing anomalies.\n\n**Technical Context:**\nTrading at 181.48, well above the EMA200 (167.52) and EMA50 (178.97). RSI is neutral at 54.07, and the trend remains classified as an uptrend.\n\n**Relevance:**\nLow - Mentioned primarily in comparative asset allocation discussions for retirees.\n\n**Alert Tags:**\n- Macro\n- Fund flows\n\n**Why It Matters:**\nPortfolio holdings can move when company-specific or fund-specific headlines affect expectations for growth, valuation, sector sentiment, regulation, liquidity, or macro exposure.\n\n**What To Monitor Next:**\nSector rotation flows and broader defensive positioning trends.\n\n**Sources:**\n- [XLV Feb 2027 162.000 put (XLV270219P00162000) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yV1kyM2hxamFfZGgtMV84dmtzR0JRQnNSZ0ZCdE1WakxQalFBUzZrR0ZkMFRSSC1TZGpPT3JSa3pPVVV3S2FUcUJnMDEzQ2xISWN1VlFzWWVCQ1JWalI3dmE4Yk4?oc=5)\n- [XLV Or XLU: What Retirees Get From $100,000 - Yahoo Finance](https://news.google.com/rss/articles/CBMikwFBVV95cUxNWmdtenEwOEh3WjNMX0xyWDdteWdqQ1QwSjNtWlRlZGtubEVSR21QU3RZVzB2WXBkX01fRUpsSUpJS1YtWXhNMVItZ2tWRG8zQXhZdmVkUjlFcnYxU0ZHNXVjVlVqSThEYmRQWk1ZUnRjNjVaN2lkOUNOc19zQnpCNGktd2toMjNqNEhrYkJzTDdkN1U?oc=5)\n- [Horizon Active Asset Allocation Fund's State Street Health Care Select Sector SPDR ETF(XLV) Holding History - GuruFocus](https://news.google.com/rss/articles/CBMikwFBVV95cUxOeWJ0Ui0tSTFwZWdJWVlmR19pU0hMSFlMRmhuOGdGTjBEQTN6bWI3OFdLczJmWEZpZTFsaExHWk9GOTBOdDUzVjdES1lmV3JCRzBCakRiNkNwcFFWcGVWZFBuczlMRW40NHk0YTZnR1hWS3dmTDJHaktiN3l6dmFjV0hlRmZnYmhSMjhFeFJmWW5PY3c?oc=5)\n- [Futures Fall; This Is Our 'Biggest Enemy,' Trump Says - Investor's Business Daily](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQjRhYWE3bWFjTl85ZnpLX0hFNlByZHhhRmxCLTQ3c3BqaExFSEQzMDcxVDVfYmx5cENXZENTU05yQ2ZMVWJlX0JZWkdlTERYOVJRV3RpV05BVjFpb3JTR3JRSWJjX3daUWhaS2FNckhpOUtOVHlpS3NMZ2xOM1hLN0VUb0RsSzNDUnZwaDdLQ2hNM2NjcHMtU3Z4dkdDSjViM09EQUJDZ2pqZHJnOENUQVktU2ZqYzVWTGJZdTJPM25WR0pYX2pNVEdiWjdEVmttX1RpcXNR?oc=5)\n\n### VXUS - Vanguard Total International Stock ETF\n\n**News Summary:**\nInternational equities continue to experience routine on-chain and weekly trading report mentions, reflecting diversified global portfolio indexing.\n\n**Possible Impact:**\nGlobal macroeconomic divergence and currency fluctuations may influence relative performance against domestic U.S. indexes.\n\n**Good Points:**\n- Provides broad geographic diversification outside the U.S. market.\n- RSI sits in a neutral zone, suggesting orderly trading ranges.\n\n**Bad Points:**\n- Weak trend designation relative to domestic counterparts.\n- Exposure to international regulatory and geopolitical developments.\n\n**Valuation Context:**\nValuation is tied to international market baskets without specific standalone commentary.\n\n**Technical Context:**\nLast close at 78.50, sitting near the EMA20 (77.69) with an RSI of 52.79. MACD is slightly above signal, though the overarching trend remains weak.\n\n**Relevance:**\nLow - Limited news volume beyond routine trading reports and on-chain market listings.\n\n**Alert Tags:**\n- Macro\n- Fund flows\n\n**Why It Matters:**\nPortfolio holdings can move when company-specific or fund-specific headlines affect expectations for growth, valuation, sector sentiment, regulation, liquidity, or macro exposure.\n\n**What To Monitor Next:**\nInternational macroeconomic data and cross-border currency movements.\n\n**Sources:**\n- [Phildunn Weekly Trading Report (4th Week Dec) - Moomoo](https://news.google.com/rss/articles/CBMingFBVV95cUxQZnV0VmlBcnBvSWctSThvV1pFX01TczV0Y3lhbGNsMVVaU3BjY3BXVzdhaE0yR1BxNTVnQkdCamRaczA0ZUROb0V4dVdZbGF1cDg2TUM2ZU9mMm9zQzROWl9KUG94c3NlVWhxZHdTTk9udFhYMHpJem95TFhJQlp3aUExeTBzd3ZGZzk1SVlraGU0a2RjaGptY1Q1RXh6QQ?oc=5)\n- [VXUSx 361.28831212 - Vanguard Total International Stock ETF xStock (VXUSx) On-chain Spot Market Trading - Phemex](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYzRSUVlQcncwMTlMN0dZcnBPenNLUlZsMnFrZl9Rc19fbVRlSnRZbGRCQ3Bfa2RTZHdhcm5adlRWS3ZmQWh1d3VGbnFPZi1JbmFaaUd1cVdzaGJBanJ4WC1CNFNTVjRFcGdxaXNGekR6NU1ubTAtUGdZU2szSVR3TVFReUl4Tk9veXgw?oc=5)\n\n### PLTR - Palantir Technologies Inc.\n\n**News Summary:**\nPalantir faces sharply divided investor sentiment ahead of February earnings, highlighted by contrasting high institutional price targets and high-profile short positions, alongside executive commentary on AI wealth distribution.\n\n**Possible Impact:**\nHigh volatility is likely as market participants weigh slowing contract growth metrics against strong recent revenue performance and divergent analyst opinions.\n\n**Good Points:**\n- Robust revenue expansion and high-profile institutional projections.\n- Strong technical momentum with an established uptrend.\n\n**Bad Points:**\n- Divisive market camps including high-profile short interest.\n- Concerns regarding slowing contract growth rates heading into the February earnings test.\n\n**Valuation Context:**\nValuation discourse remains exceptionally polarized between high bull targets and prominent short seller skepticism.\n\n**Technical Context:**\nTrading at 208.16, comfortably above rising short-term moving averages. RSI at 68.74 approaches upper neutral thresholds, supported by positive MACD (8.63).\n\n**Relevance:**\nHigh - Active debate among institutional forecasters, short sellers, and executive commentary drives heavy news attention.\n\n**Alert Tags:**\n- AI\n- Earnings\n- Fund flows\n\n**Why It Matters:**\nPortfolio holdings can move when company-specific or fund-specific headlines affect expectations for growth, valuation, sector sentiment, regulation, liquidity, or macro exposure.\n\n**What To Monitor Next:**\nNew contract announcements and pre-earnings sentiment leading up to the February report.\n\n**Sources:**\n- [PLTR Feb 2027 190.000 put (PLTR270205P00190000) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1wU2lONUN5SDVtNkx5LTlLVlEtcUhhQjFjNG01eFdCYlZIc1pvOFJ2VzhkUm9WdGo1RE1rcnNxREhBWTRrWkdQYURZOXYxMTEtcXBhQkVpSUh2bGNWNE9oblpncVp1UQ?oc=5)\n- [PLTR CEO Says AI Wealth Must Be Shared as Revenue Jumps 93% - GuruFocus](https://news.google.com/rss/articles/CBMingFBVV95cUxNaWJMbFFDeU1zckppcnc4ak1NSmlZODBFU3dtVWwyeTlwZUE5b2E2ajRsZDlqd1AzZk91MXFERlk0T0ZBWmkwaklpRnFXTmFydDJqMm11TVhJSVJFSUs3clNVMlpGZkZRd3psdWFvckxjWndHWmpmU0V0S3Z3YU5ENGhtV1NwbGtaSldieUlCQkVZNGN0REd0bV9aVGVSZw?oc=5)\n- [Palantir (NASDAQ: PLTR) Stock Faces February Earnings Test As Contract Growth Slows And Investor Camps Divide - Foreign Policy Journal](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNGo0aWNVRWJ4bGxQbmZCRGVodnE0RE9JWTduUktnRzhnakVmcjJPcHdkNGtiM2tEY2h5ZnBKcC1lYUJDVm5uVllLbzJQb2JXRHZLQ2JxcXotSVFtS2RDdmlqVXhkZDlTWm16OVhqRGl6ZHY0WnRHZ2VqMnhBNDNFYjZ5TFdxREFoYkxXWlhtVTlhMlpDb0J5UzNGeXJQbVZzYW1sS0dXT0FkWFE0MFFYd0FDN2lfNEhDb0dKZ25ibm1WbVJ2LXVzTkwtXy1FN1A2T1ZjWFlRVWR1SFhwZDNDekNrZU5URU4xaVln?oc=5)\n- [PLTR Dec 2026 190.000 call (PLTR261231C00190000) stock price, news, quote and history - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aNURtRkhRVGpQQ0lGR2NXNVNvNkVDQkM4M1hlVlg5cUNSdG5FSHNlNzVOTm5SdXAyRjY4aUtlOTZhZmw4T3F3ajNhQ1ptQnhYYVRsY0hUOWF3Q3hiVHlRYlBqTklUdw?oc=5)\n- [$PLTR 270115 200.00P$ - Moomoo](https://news.google.com/rss/articles/CBMi6wJBVV95cUxPeWpJY01DU0Fod0F2SnN0bi1zSXZtNThaaUprRVVkQ1VJWEdpeUdXQnV3b2cwTUg5akJLYlc2ZHlJbjFDSmZBaGhxcXFxZHJYTkFid1F4cWpMOWlXMFB4OXhWNzVKZnQ4T2JOYTFsYndoX0dpbFVqTFdGQ04zTEI0bXZMRnVnZDA4X3pkNW5XNkRRdU11M1NBZWlKUnc1cEI3UlpNVEFydWZWTkRQWnpMd253QVNhZVljeU1iVUZMLU5HZjdQMHo2N0xFSHlET3VUSko3X1FBWGJFVnhCQU9reDFWU0RTZU9tM2hRSEtFVHVUWXBuNTBJSzFmS3d1TXR4UUZsWVppMUZram5ObHR2Z19oWWZqQWp5eHNmcXA3S0kzblFnWEg2TmxQOFNOaUVoODk2Z2gzaGc2blZ4bVo5SUNoVUR1a2tDZDJ1SUNKX0tNOVZocHhON21OSXdyTWhhRGNJMlVYRFZEN3c?oc=5)\n- [JPMorgan Sees Palantir at $262. Michael Burry Is Short. New Contracts Will Settle It - Yahoo Finance](https://news.google.com/rss/articles/CBMioAFBVV95cUxQNl9pTnhhVFZleG0yLWFnMHM2Nm1JNXdtNHMzWnRINEgxcy1uMUtwRnBadkp4OUJvcGJ1b0EtY2YtTEtmTlN3NjM3cG5QOHlmSzN2aGIzXy1Eb3UxSmxKTms1WDdtOHRGODlMTHhuLXdRZXkyc3NkNmVzTXhXNG41a1kzaGx6TTFOdGRoUVRkZjh1OU5qbS1zdnRsbGhJZkRf?oc=5)\n- [PLTR May 2027 185.000 put (PLTR270521P00185000) stock price, news, quote and history - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CaEt5dlJqb3ExcG41X3Q5M042cU5xZVRTYno0UmRyRWJ5dmFQNUczWmI3WTBQNEJ3ZGJqeHVFdjhjT0c1ZjlLN2JOYVBJNFBEQUc1bHB6RlRVMkluYThsUFdyVzRnQQ?oc=5)\n- [PLTR May 2027 195.000 put (PLTR270521P00195000) stock price, news, quote and history - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YMHFEOVBPNDVoR1ZuSmxsXzBiTWs2VjNBWGd3ckRZTTdCRDJieEdUcVdPY0RmYkxSOG9Fa0NOdk42TE95Z0dxYUtMOFZsSHZVZjNoYm5wMXpKWFR3djIyNDVvRXpEQQ?oc=5)\n\n### MSFT - Microsoft Corporation\n\n**News Summary:**\nMicrosoft expanded its cloud infrastructure footprint in India amid intense competition, while also being referenced in discussions surrounding White House offshoring memos and international AI risk cooperation.\n\n**Possible Impact:**\nGlobal regulatory policy shifts and regional cloud expansion efforts could shape enterprise adoption timelines and operational compliance costs.\n\n**Good Points:**\n- Continued aggressive expansion of global cloud and AI infrastructure footprints.\n- Active engagement in international dialogues regarding AI risk management.\n\n**Bad Points:**\n- Potential exposure to federal policy crackdowns on offshoring practices.\n- Mixed technical trend indicating consolidation phases.\n\n**Valuation Context:**\nNews focuses on strategic geographic expansion and regulatory policy exposure rather than specific valuation multiples.\n\n**Technical Context:**\nLast closed at 466.63, hovering near the EMA200 (468.80) and EMA20 (460.86). RSI is neutral at 49.79, and the trend is categorized as sideways/mixed with negative MACD values.\n\n**Relevance:**\nHigh - Featured in multiple reports regarding cloud expansion, AI governance calls, and offshoring policy mentions.\n\n**Alert Tags:**\n- AI\n- Regulation\n- Macro\n\n**Why It Matters:**\nPortfolio holdings can move when company-specific or fund-specific headlines affect expectations for growth, valuation, sector sentiment, regulation, liquidity, or macro exposure.\n\n**What To Monitor Next:**\nClarifications regarding White House offshoring policies and international cloud market execution.\n\n**Sources:**\n- [What Could Trump’s Offshoring Memo Mean For Microsoft (MSFT) Stock? - Yahoo Finance](https://news.google.com/rss/articles/CBMingFBVV95cUxPMldEQ3lBSU80d042QlJ3MHQ4aFFMWVdrWjduZVEwZTRWQkpYLS03YzNacXRWZ2dQOW1RcEYwbjU0b0tSV1laTkRTSmdtaDRyNWpiNDZHblk0dVI5b1dvVDNSc2tMMW9PRi1fNklYN1huUktNdmJvZi1kU2hzbl9YMGtiVUwteVpERVdkRzVSWktGaHJUM3ZLbG5RRE82QQ?oc=5)\n- [MSFT Stock Gains After Microsoft Grows India Cloud Footprint In Battle With Google Cloud, AWS - Stocktwits](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdE9IbEFXQ0RYT2hKYmM0bG96cmpIQ2wwUUFDRkJITzAxdHZxUE84Mi1Kc0xOc29vdmJ2YWVabzR1dV96Qk9mVXBSZEFaQ3lORVJSZTlwUlNndE9rR0dSYnVmaW1VbUdtdXFvYnNfNGV2VEI2Q1JOaUtwUXZzUmJobG4ycnp5MVVjdVl0QU8tcE1YbGh1TFFCZVkzUHhNbjNkeWNHS3pPdUJDckZEQjBXc0lfRHpuVEg2YnYyWGM1TUx5MVhmb2tqZW1oeG9JdHN2dnJBV0pBZmM?oc=5)\n- [Trading (MSFT) With Integrated Risk Controls (MSFT:CA) - Stock Traders Daily](https://news.google.com/rss/articles/CBMiogFBVV95cUxOdkJVZFRiMjFTR291RmNBc0RDa2h4b1YwT01QS3hqQl9LR0IzRHFlYlEyREE4NUoyblZuQTVBbE52Z1h0ckozNTlaYW1DdzZ4NEUtM2RHVHo2U0xaZkRIUXVZaTRVa3VpODhfSER6aFNxQm1lbXl4bFN0ZnNHREgxU09yN2dHYkNjUTVIZElPdUxxWWphbHRMTFpSd2lVYW9WZ3c?oc=5)\n- [Microsoft's Nadella calls for multinational cooperation on AI risks - Seeking Alpha](https://news.google.com/rss/articles/CBMinwFBVV95cUxOczFVaVZUSE9hQUR5ekNLcFREbW9QQ285MWgwVUNyb0hRYWNZQ0d6bkRTRUE3LV9qSHdINEZ2T0xRUVg3T3hpQmNtNktRUnRaV1ZCRVA1M0gxM0tCVFc4ckVnYl8wcDN6X09fY2ozUFJqR2FZOWtUTXNnQ01wX0xCYWRKM3BwMkJ1MHRoX0xhRFVDVk1tUkdFbF9WNmhRQkE?oc=5)\n- [Microsoft (MSFT) CEO Doubts AI Will Truly Improve Lives - GuruFocus](https://news.google.com/rss/articles/CBMilwFBVV95cUxOeGZNcmNCYkFLUnJsQkxrZXByVm5PU3lSejFydW16bkdqZ1VQX1NHaDhYbFJPaTBaZk94ZEJzX292Sll0T0ZhZVN3WDFnbWhxbXkzZmtRMmVTeFJNaFI3R1NEWXRjMV9wX1lUQm41NDVMZ0UxTU95LUhyRmJWVUVQREk3WWpoc2RYR2FaS2xhSy1YcnFGOEhZ?oc=5)\n- [Why Is Microsoft (MSFT) Named In The White House Offshoring Crackdown? - Simply Wall St](https://news.google.com/rss/articles/CBMixwFBVV95cUxNNVpLR3o3Y2ZvbWZ3MEI0VEQxN1VXd08wN19YNTRlY0JYeXFacDFOZmJ5TjVnbFp6eGZELXRJU2sxQ01BOU9TUXBZMElsbVFDTl9MakJpVVZtbm1UNkkwcmdaRVpkU0ZiSFczbTdKbUJ0YXZHMDNhV1F3S3NHYUlWel9BTDNsMXRLS1pwWU1BbU1lbFE0NkJ3WVN0SmZ2ME1EZDN6RjViMlNWUDFuZ29qSXFCakRscWtISWtvOUlBaHdCNlVrUUcw0gHMAUFVX3lxTE1rSlFEaTZOM043ZHVpRkVpRU9aU1Rtbi1BcF9DVkVHNVl1a0NtaTRQUGVRZXJQdm5ZYlNyQTBQNHlfZzdxbTNCbzQ5cWVacW94LU5ZSXRkeGh6bFZtS201MTFRNF8xVko2VGExcHl5ZzBodTN4XzZvaGxveFZNYkxRaVJhZVNOTWl2OUhncnN3TklLOS03OUlFTWhYZzdnMHBQN1FaZGJqQ204SHo3RnJ6RTFwb2hCLWVmZHQwRnJjSE9DcVRIRUlIQ1d1VQ?oc=5)\n- [Microsoft Stock Price Today | MSFT Live Chart & News - Traders Union](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5BRGhNOFlkNWpaeldNcFpPWDJBd3E1VXRqWlJKbGwtU3daU3oySlBJS1JpMXZNUVNsMG94bXNuTWJDcDFEZnVuMlBNZHF6Wl9nSzdoTkhvUWpxM0JnWklMMVZ3?oc=5)\n- [Microsoft (NASDAQ: MSFT) Bosch Cockpit AI Deal Sharpens Valuation Debate As Stock Trades 11% Above Estimated Fair Value - Foreign Policy Journal](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUUlJR1hESW9iQzdBd1plVXp2NnhBUVRua1hpU2VYOEtyYjRRMklDRWhkenVxd2hIUE5iQ1B4NTZHSGZVNkI0b3hpYmtaTnNUOGY5YnJDeHAtNWZZeVV6bjJDd2k0YkZvVXFxdTBJTTRIQldma05wekQzLUpEYXZFbVVNVDRidlFCMVoyVHM3MmxkNTl4c3BsRE1fdnEwcGxwNDdxZHlJM0hIVmtOOHFaVTg0R2d1UTRwdC02TmtUbENLRW9fSzVXR1RiSlBCUlVYM1RoQ3dJUFFzN0V1Z3UwNDFaNDlyVUVzUzRwblhubWdsbFJreGtJ?oc=5)\n\n\n## 4. Macro & Market Overview\n\nPresident Trump publicly designated the Federal Reserve as a major economic threat, demanding rate cuts as traders price in an active probability of upcoming monetary adjustments. Investors await upcoming Fed minutes for directional clarity amid broader market volatility.\n\n### Market Context\n\n- Traders estimate a significant probability of a January rate move following heightened political friction with the Federal Reserve.\n- Equity futures faced downward pressure in early Monday trading sessions amid ongoing central bank policy uncertainty.\n- Passive ETF flows show continued investor preference for broad market and dividend-oriented sector funds.\n\n## 5. Risk Alerts\n\n- Heightened political rhetoric targeting the Federal Reserve introduces short-term macro volatility.\n- Regulatory and legal scrutiny surrounding AI developers and offshore operations could affect tech sector sentiment.\n- This is decision support, not financial advice.\n- The report does not recommend buying, selling, holding, or trading.\n\n## 6. Read More\n\n- [GOOGL - Google bars Gemini from helping crack encryption (GOOG)](https://news.google.com/rss/articles/CBMijwFBVV95cUxQNmhJYTRnZnRLMkVKYlVVdEZZMUc4aW1ESG15WHVQbEtsbU41UU9TeG4wd2lQUTAzeVY3VTV4X0ZyN1ljOUxzc0NQTHkzUmJPQXQyekJJRWY4dEtaa2pWQ1V4V0pfeGhHcWx6bGNOYlVESmhOT3ExZ2RPSXUxdkg0OTlTaV95N01BemszVzNLZw?oc=5) | Seeking Alpha | Provides insight into corporate policy adjustments regarding AI safety and encryption limits.\n- [MSFT - Why Is Microsoft (MSFT) Named In The White House Offshoring Crackdown?](https://news.google.com/rss/articles/CBMixwFBVV95cUxNNVpLR3o3Y2ZvbWZ3MEI0VEQxN1VXd08wN19YNTRlY0JYeXFacDFOZmJ5TjVnbFp6eGZELXRJU2sxQ01BOU9TUXBZMElsbVFDTl9MakJpVVZtbm1UNkkwcmdaRVpkU0ZiSFczbTdKbUJ0YXZHMDNhV1F3S3NHYUlWel9BTDNsMXRLS1pwWU1BbU1lbFE0NkJ3WVN0SmZ2ME1EZDN6RjViMlNWUDFuZ29qSXFCakRscWtISWtvOUlBaHdCNlVrUUcw0gHMAUFVX3lxTE1rSlFEaTZOM043ZHVpRkVpRU9aU1Rtbi1BcF9DVkVHNVl1a0NtaTRQUGVRZXJQdm5ZYlNyQTBQNHlfZzdxbTNCbzQ5cWVacW94LU5ZSXRkeGh6bFZtS201MTFRNF8xVko2VGExcHl5ZzBodTN4XzZvaGxveFZNYkxRaVJhZVNOTWl2OUhncnN3TklLOS03OUlFTWhYZzdnMHBQN1FaZGJqQ204SHo3RnJ6RTFwb2hCLWVmZHQwRnjjSE9DcVRIRUlIQ1d1VQ?oc=5) | Simply Wall St | Details potential federal policy impacts on multinational cloud and technology operators.\n- [PLTR - JPMorgan Sees Palantir at $262. Michael Burry Is Short. New Contracts Will Settle It](https://news.google.com/rss/articles/CBMioAFBVV95cUxQNl9pTnhhVFZleG0yLWFnMHM2Nm1JNXdtNHMzWnRINEgxcy1uMUtwRnBadkp4OUJvcGJ1b0EtY2YtTEtmTlN3NjM3cG5QOHlmSzN2aGIzXy1Eb3UxSmxKTms1WDdtOHRGODlMTHhuLXdRZXkyc3NkNmVzTXhXNG41a1kzaGx6TTFOdGRoUVRkZjh1OU5qbS1zdnRsbGhJZkRf?oc=5) | Yahoo Finance | Outlines contrasting institutional views and upcoming catalysts for contract performance.\n\n## 7. Stocks With No Important News Today\n\n- Every configured stock had at least one matching RSS headline.\n\n## 8. Notes / Errors\n\n- None.",
   "summary": {
     "mode": "gemini",
-    "portfolio_summary": "The portfolio dashboard highlights late-December positioning across broad equities, mega-cap tech, healthcare, and international indexes. Macro factors such as Federal Reserve rate expectations and potential policy friction remain central themes. Individual holdings show varying technical momentum, ranging from strong uptrends in specialized software to constructive patterns in broader index funds.",
-    "daily_briefing": "As 2026 winds down, market commentary heavily focuses on expectations for 2027, balancing enthusiasm for artificial intelligence initiatives against ongoing macroeconomic headwinds like high borrowing costs and potential Federal Reserve friction. Federal Reserve minutes and projected interest rate paths dominate the macro narrative, keeping credit conditions tight. Broad indexes like VOO reflect constructive technical structures near their EMAs, though discussions persist regarding concentration risk and whether a significant portion of stocks can outperform risk-free rates. Mega-cap names like Alphabet and Microsoft continue to navigate massive AI infrastructure outlays alongside regulatory and litigation backdrop discussions. Meanwhile, specialized tech names like Palantir remain near record ranges with robust growth metrics, even as some high-profile investors adjust risk exposure. Healthcare (XLV) maintains a steady uptrend supported by sector-specific catalysts, providing a defensive counterbalance to high-growth tech volatility as market participants prepare for January catalysts.",
-    "macro_overview": "Federal Reserve minutes and rate projections through 2027 suggest a cautious monetary policy environment, keeping borrowing costs elevated and creating potential friction with government agendas. Meanwhile, broader economic data highlights resilient underlying metrics alongside persistent hurdles in housing and credit markets.",
+    "portfolio_summary": "The portfolio navigates a complex macroeconomic backdrop defined by political pressure on the Federal Reserve and ongoing regulatory scrutiny surrounding AI technologies. Core index and sector holdings demonstrate resilience, while individual tech components face specific legal developments and policy constraints. Market participants remain focused on upcoming central bank minutes and early 2027 monetary policy expectations.",
+    "daily_briefing": "Political rhetoric intensified at the start of the week as President Donald Trump labeled the Federal Reserve the country's most dangerous enemy, ramping up pressure for lower interest rates while benchmark rates hover near 4.25%. Against this volatile macroeconomic stage, tech giants across the portfolio made headlines regarding AI safety and corporate footprint expansions. Alphabet's Google implemented new policy limits preventing Gemini from assisting in breaking encryption, while facing a fresh class action lawsuit regarding mid-2026 stock offerings. Meanwhile, Microsoft expanded its cloud footprint in India amidst regional competition and faced inquiries tied to White House offshoring restrictions. Palantir generated discussion as its CEO highlighted the distribution of AI wealth following robust revenue metrics, though opinions among analysts and high-profile short sellers remain split ahead of upcoming earnings. Broad market indices like VOO and sector funds like XLV and VXUS continue to see steady investor flow dynamics, balancing equal-weight indexing strategies against mega-concentration risks.",
+    "macro_overview": "President Trump publicly designated the Federal Reserve as a major economic threat, demanding rate cuts as traders price in an active probability of upcoming monetary adjustments. Investors await upcoming Fed minutes for directional clarity amid broader market volatility.",
     "market_context": [
-      "Federal Reserve signaling higher rates through 2027, pushing relief expectations further out.",
-      "Holiday-shortened trading week characterized by repositioning and 2027 outlook forecasts."
+      "Traders estimate a significant probability of a January rate move following heightened political friction with the Federal Reserve.",
+      "Equity futures faced downward pressure in early Monday trading sessions amid ongoing central bank policy uncertainty.",
+      "Passive ETF flows show continued investor preference for broad market and dividend-oriented sector funds."
     ],
     "cross_portfolio_themes": [
-      "Heavy artificial intelligence capital expenditure and monetization scrutiny across mega-cap technology holdings.",
-      "Macro sensitivity to interest rate trajectories and Federal Reserve policy directions impacting equity valuations."
+      "AI Governance and Policy: Alphabet and Microsoft navigate evolving regulatory boundaries and internal model restrictions surrounding advanced artificial intelligence capabilities.",
+      "Macroeconomic Headwinds: Central bank interest rate debates and executive-level policy pressure impact overall market sentiment across large-cap tech and broad indices."
     ],
     "risk_alerts": [
-      "Potential policy friction between the Federal Reserve and administration goals in 2027.",
-      "Elevated valuation multiples in high-growth technology sectors facing strict performance scrutiny."
+      "Heightened political rhetoric targeting the Federal Reserve introduces short-term macro volatility.",
+      "Regulatory and legal scrutiny surrounding AI developers and offshore operations could affect tech sector sentiment."
     ],
     "read_more": [
       {
-        "ticker": "VOO",
-        "title": "Top Reasons Goldman Sachs, UBS, and Deutsche Bank Are Bullish on S&P 500 in 2027",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVzZnaXd1eHZrcU1Qc2RIb0QzRW9KUzR1V2ZqX0tidHEyck50SkFpUnZiQ0NtellUeldKX1lTZlZSUmNqNTZDX1ZBNThBN3MzeS1YM2M0WmxTR3l3YXZLcGVRMUEyT1hBRFZoSm04YlRKZDR4S3pNN3h4aXBPdHBTbFhQSU5tRDRZTFh1bXhMS0VmNG0tX2FNMmFLNzNmdkp3MnRjczFZWG9FU01lR3cweFBib3pWdV9RRmhCVVotdDZZcU9OYnFIcWJjay1BTDg?oc=5",
-        "source": "Benzinga",
-        "why_read": "Provides institutional perspectives on broad index drivers heading into the upcoming year."
+        "ticker": "GOOGL",
+        "title": "Google bars Gemini from helping crack encryption (GOOG)",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNmhJYTRnZnRLMkVKYlVVdEZZMUc4aW1ESG15WHVQbEtsbU41UU9TeG4wd2lQUTAzeVY3VTV4X0ZyN1ljOUxzc0NQTHkzUmJPQXQyekJJRWY4dEtaa2pWQ1V4V0pfeGhHcWx6bGNOYlVESmhOT3ExZ2RPSXUxdkg0OTlTaV95N01BemszVzNLZw?oc=5",
+        "source": "Seeking Alpha",
+        "why_read": "Provides insight into corporate policy adjustments regarding AI safety and encryption limits."
       },
       {
-        "ticker": "GOOGL",
-        "title": "Alphabet (GOOGL) Stock Could Be A Bargain After Heavy AI Spending",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS0dFa1dndEg3RjJwUGN4SEJzNVNEUEVUdjh1VFAteUJwdW93Q0xDd3FISEtVMzFCUE12cXFWTUJQNGE5SUxFcWZCZTVvaW5xNmxVZ2FCQzRGNzJYYnlRZmZtaEY3Z2JzVWt5czBIck5KcjNzRnpjWmdTWHNxRElwSTNYUVRwcHFiZEhIMzA5SUFQVnpXN051dTBTWVhlUjdvdXNiejlDOWtTV1ZGNWI0X0loSWNxRGo5NV9rZi1EMnhOOXfSAcgBQVVfeXFMTlF5WFpCOGd4U1lxdDh6X25RLU5yeHQ2bUJZWUZwd3NUUFhXalhxeUI1alJBZFdORTFGOHhUVGVJZUpWTjNvTUIzTDdIdnVzbVlMdFpoclRiUFFYb2hYX0k4OGxCX0VBUi02YkY0RzlSd3NBNDVvbTBRbXFvRVhMR2ZGM21NV2h3QlEyU3dyckVscFRKaFpOc0pMMWdCZHJvOTlQV1VCU3dTWWx6OHl0Wm9lM3hEbEk2T2dDNXhvQ3JDMldIZDZhd2c?oc=5",
+        "ticker": "MSFT",
+        "title": "Why Is Microsoft (MSFT) Named In The White House Offshoring Crackdown?",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNVpLR3o3Y2ZvbWZ3MEI0VEQxN1VXd08wN19YNTRlY0JYeXFacDFOZmJ5TjVnbFp6eGZELXRJU2sxQ01BOU9TUXBZMElsbVFDTl9MakJpVVZtbm1UNkkwcmdaRVpkU0ZiSFczbTdKbUJ0YXZHMDNhV1F3S3NHYUlWel9BTDNsMXRLS1pwWU1BbU1lbFE0NkJ3WVN0SmZ2ME1EZDN6RjViMlNWUDFuZ29qSXFCakRscWtISWtvOUlBaHdCNlVrUUcw0gHMAUFVX3lxTE1rSlFEaTZOM043ZHVpRkVpRU9aU1Rtbi1BcF9DVkVHNVl1a0NtaTRQUGVRZXJQdm5ZYlNyQTBQNHlfZzdxbTNCbzQ5cWVacW94LU5ZSXRkeGh6bFZtS201MTFRNF8xVko2VGExcHl5ZzBodTN4XzZvaGxveFZNYkxRaVJhZVNOTWl2OUhncnN3TklLOS03OUlFTWhYZzdnMHBQN1FaZGJqQ204SHo3RnJ6RTFwb2hCLWVmZHQwRnjjSE9DcVRIRUlIQ1d1VQ?oc=5",
         "source": "Simply Wall St",
-        "why_read": "Analyzes the balance between massive AI investments and fundamental valuation metrics."
+        "why_read": "Details potential federal policy impacts on multinational cloud and technology operators."
       },
       {
         "ticker": "PLTR",
-        "title": "What Palantir Technologies (PLTR) Doubters Overlooked",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQlBRYUZ2d2dzSTBJR3NKZXpVdlJWSy1rN0oxQlYxaWZQR1FaM0NEdFpmRW9kNUk3NGtJd215cmYwNGV5R21rU0hIZzVDSkM2WEhxWnVUaHNOZnFTeFJ0d3Q4aDhLQS1ob2NtMFZsZGdKY2tpR3l6Q2tLWlBleE4zbDU0anBEcTFnTmtMSTYxX2RWXzgxNlhOSjVuMmJpd2E4cXJ0ekZEX0RHcTl3NWY5OUU5c3ZHcjFhVFJxaFVtM1U1Y2FhbjJhaV91VdIB0AFBVV95cUxPOW44eDBvakFCV0taYjVDdnR2NW5aMUh1SFVDTnZERld4VTh2S2pWQ3pWQ0V4UUdma2dDeC1MYUdxeXJHT25FSThydFJObGN0WTRRYkxlbU1YZXVtRmJxLU9vRm1oXzdYRDJlY0pocVgyck1JSWpUQ3k2Q0lSeUdVYm9GZmpTQk40akUzUVFRZVpyZEtnUFJjR0JFOFFDYnEtc2Y3Z1VNZnU1OEU4Z2hYWW1yQ3g0b0dDMkdsUjA3LXQySGVGZGpTQUR6Q2p1SGlf?oc=5",
-        "source": "Simply Wall St",
-        "why_read": "Examines the underlying business performance that shaped the narrative around high-growth tech valuations."
+        "title": "JPMorgan Sees Palantir at $262. Michael Burry Is Short. New Contracts Will Settle It",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNl9pTnhhVFZleG0yLWFnMHM2Nm1JNXdtNHMzWnRINEgxcy1uMUtwRnBadkp4OUJvcGJ1b0EtY2YtTEtmTlN3NjM3cG5QOHlmSzN2aGIzXy1Eb3UxSmxKTms1WDdtOHRGODlMTHhuLXdRZXkyc3NkNmVzTXhXNG41a1kzaGx6TTFOdGRoUVRkZjh1OU5qbS1zdnRsbGhJZkRf?oc=5",
+        "source": "Yahoo Finance",
+        "why_read": "Outlines contrasting institutional views and upcoming catalysts for contract performance."
       }
     ],
     "stock_count": 6,
-    "total_articles": 106,
+    "total_articles": 130,
     "total_portfolio_value_thb": 18571.04,
     "errors": [],
     "technical_errors": []
@@ -60,21 +61,21 @@
       "target_weight_pct": 45.56,
       "weight_gap_pct": 0.0,
       "allocation_status": "Near target",
-      "article_count": 6,
-      "key_news": "Broader index positioning enters 2027 amid positive institutional forecasts tempered by concentration and rate debates.",
-      "key_takeaway": "Broader index positioning enters 2027 amid positive institutional forecasts tempered by concentration and rate debates.",
-      "impact": "Reflects overall market sentiment regarding large-cap domestic equities as the new year approaches.",
-      "possible_impact": "Reflects overall market sentiment regarding large-cap domestic equities as the new year approaches.",
+      "article_count": 9,
+      "key_news": "The broad market index ETF remains a primary vehicle for passive flows, with ongoing discussions centered on equal-weight hedging strategies to mitigate mega-cap concentration risks.",
+      "key_takeaway": "The broad market index ETF remains a primary vehicle for passive flows, with ongoing discussions centered on equal-weight hedging strategies to mitigate mega-cap concentration risks.",
+      "impact": "Broad market stability depends heavily on mega-cap performance trends and shifting macroeconomic interest rate expectations.",
+      "possible_impact": "Broad market stability depends heavily on mega-cap performance trends and shifting macroeconomic interest rate expectations.",
       "bullish_points": [
-        "Major institutional desks maintain favorable outlooks for the S&P 500 into 2027.",
-        "Constructive price action holding above key moving averages."
+        "Consistent historical inflows and status as a core portfolio holding.",
+        "Constructive technical trend supporting steady baseline participation."
       ],
       "bearish_points": [
-        "A notable percentage of index components struggle to outpace risk-free Treasury yields.",
-        "Macro headwinds from persistent interest rate pressures."
+        "Vulnerability to broader equity market corrections if macro pressures intensify.",
+        "High concentration in top-tier technology components."
       ],
-      "valuation_context": "Evaluated in the context of broader market multiples, with analysts weighing earnings growth against elevated historical benchmarks.",
-      "technical_summary": "Trading near 680.68, staying above the 20-day (664.71), 50-day (673.49), and 200-day (672.34) EMAs. RSI stands at a neutral 57.59 with positive MACD momentum.",
+      "valuation_context": "Valuation reflects the aggregate multiple of the underlying S&P 500 constituents without specific standalone mispricing mentions in the current news cycle.",
+      "technical_summary": "Trading near 680.68, above key moving averages including EMA20 (664.71) and EMA50 (673.49). RSI stands at a neutral 57.59 with MACD above its signal line, reflecting constructive momentum.",
       "technical": {
         "ticker": "VOO",
         "company": "Vanguard S&P 500 ETF",
@@ -82,7 +83,7 @@
         "last_date": "2026-12-24",
         "ema20": 664.71,
         "ema50": 673.49,
-        "ema200": 672.34,
+        "ema200": 672.57,
         "rsi14": 57.59,
         "macd": -1.31,
         "macd_signal": -5.65,
@@ -101,51 +102,64 @@
         "technical_note": "RSI is in a neutral range. MACD is above signal, suggesting positive momentum.",
         "disclaimer": "Technical levels are context only, not buy or sell advice."
       },
-      "what_to_monitor": "Support around 679.34 and resistance near 682.80, alongside broader macroeconomic data prints.",
+      "what_to_monitor": "Macroeconomic data releases, Federal Reserve communications, and overall S&P 500 support levels around 679.",
       "risk_level": "Low",
       "relevance_score": "Medium",
-      "relevance_reason": "Provides baseline index context for overall market health and sentiment.",
+      "relevance_reason": "Covered via general ETF flow analysis and discussions regarding index concentration risk.",
       "alert_tags": [
-        "Macro"
+        "Macro",
+        "Fund flows"
       ],
       "time_horizon": "Long term",
       "confidence": "High",
       "articles": [
         {
-          "title": "VOO vs. QQQ: Which ETF Is Better for 2027? - Coinpaper",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oZG5Ddkh2LUlXUGgwQ0hsMWhxckZuS1FUQ1JqenV1NC1vN1BHcEpMa1dTT2t0NUhUTzVwTUtPcUtQaXplZEFscWw2S01KNVRHd09HRVB1aWxBUkx0RDg4UERVZHFxM0d5VmgwU0NKSy1sUUFYSVE?oc=5",
-          "source": "Coinpaper",
-          "published": "Sat, 26 Dec 2026 22:54:09 GMT"
+          "title": "VOO 261231 475.00P (VOO261231P475000) Stock Options Chain | Quotes & News - Moomoo",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6djA1WWlYYURCREpOWjRMY1JBbk85QmZ4Ql9WeVN0R1pYaUFLamNMeXpxWnhkNHJ0Y3lfR29kNEVSaDBfcVJvUmZRdzVBZUR4TEt6eTlaWElPb1FZYmpn?oc=5",
+          "source": "Moomoo",
+          "published": "Sun, 27 Dec 2026 12:45:18 GMT"
         },
         {
-          "title": "VOO Jan 2029 605.000 call (VOO290119C00605000) interactive stock chart - Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hSDR6OGw1Z0hzc1V2LUZ3aTlTOTVSZGpEbURLZGJYX0NlODhZZWZ4WmxLSExob3BvQUJqZEF2TEdKSlo5ZWN0c3NlSFFOamJhNmRfMk5YRkoyUE5oTDlDbXUzSTNLWUYxVWpHUA?oc=5",
-          "source": "Yahoo Finance UK",
-          "published": "Sat, 26 Dec 2026 17:50:34 GMT"
+          "title": "VOO Dec 2026 632.500 put (VOO261231P00632500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82Rmw0ck9ZeVkxSjgzQXAycWFMb3RkUTFGcWd2WE9DS0hRTVJwRzVkTjctekNFNzlTQkhLeVVPU1JyMFFpM0NsckxXQ29HUXEyZVFnN0dFU0tCM2xDU2FFNlM1dGQ?oc=5",
+          "source": "Yahoo! Finance Canada",
+          "published": "Sun, 27 Dec 2026 12:37:06 GMT"
         },
         {
-          "title": "Will the S&P 500 Reach 8,500 or 9,000 in 2027? I Don't Care. These 3 Numbers Matter More. - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPSVdQcmFmNmFRaC13eUFDNDZSb0xxeTB5YUk1bTdxQ0Rwb0ZCNGQ4QWFFUlZQV1RhV2llNkZfeTJEYll1NU15QXJNN205YzN3dTRpa25pSWM0UDJpWl85dVFyRnV6S1ZvTXNsVEdaZzRHSWpqeXFxbTJweHFjVkROanUxeWhuYUlfMnQtcms3bVFEOWJjWmtBRnNROGdFc2xJS2hXazVESDF6NjQtY3cwaWlHRS1wX0Y1M0lYaDAwUjB4dUJxYXBKX09DOXJlU0tXUVVzQ1ZxNEdFTTBxRUtxeFhPUkViZGFjNHJ1NU5MQWE2QkY2U2QzVlRkOFJRYzBT?oc=5",
-          "source": "The Globe and Mail",
-          "published": "Sat, 26 Dec 2026 16:57:25 GMT"
-        },
-        {
-          "title": "Top Reasons Goldman Sachs, UBS, and Deutsche Bank Are Bullish on S&P 500 in 2027 - Benzinga",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVzZnaXd1eHZrcU1Qc2RIb0QzRW9KUzR1V2ZqX0tidHEyck50SkFpUnZiQ0NtellUeldKX1lTZlZSUmNqNTZDX1ZBNThBN3MzeS1YM2M0WmxTR3l3YXZLcGVRMUEyT1hBRFZoSm04YlRKZDR4S3pNN3h4aXBPdHBTbFhQSU5tRDRZTFh1bXhMS0VmNG0tX2FNMmFLNzNmdkp3MnRjczFZWG9FU01lR3cweFBib3pWdV9RRmhCVVotdDZZcU9OYnFIcWJjay1BTDg?oc=5",
-          "source": "Benzinga",
-          "published": "Sat, 26 Dec 2026 20:30:05 GMT"
-        },
-        {
-          "title": "SCHD ETF Had Its Best Performance in Years, But Faces a Real Test in 2027 - Benzinga",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUmpIaEZiUlJ4V19JSHdlTlRQemFLOTNLbXlsVWEtaW1Bc29jY1NPSzV1c1cxVmF4NkluRzhIVEVUcVdMOGpkYVQ3c2FQejZKWnRNSWY2VEpJNVVMZ1hlODFNNzRsV0l5M1NOYTdVd0ZSMnh5N3lid1FibUpqUTRVc2ZtNW1Sc21LbHV6QzNiY3k5SFdhbFVqcHU1ZzFQWDVYdURaTmRXdVJ2X3VtcXZwOXdINVVEczFERXNPZE0wZDNmOXVLelZVNg?oc=5",
-          "source": "Benzinga",
-          "published": "Sat, 26 Dec 2026 20:57:13 GMT"
-        },
-        {
-          "title": "If a Recession Is Coming, History Says This Is the Single Best Investing Move to Make Right Now - The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOGNHc1EzYXk4VGJhT2M5NmVYakdxUHBVY1VEdHRIZEVMd2Y1ME4tb0dTbm5DRzBRVTJjS0dyVlBmMW9vbHh0VU5kcWYtYWZzQmhMWkhsYjRvNDhjaWlDLW9ydHl6UXpycjROZF9femxiN2pEdEJnaklQN2FDLWFRZ2k1Z0s4SzdUdERYMGUxeFBtWFVuQWlRYXhKdTlObDVRc1k5SmcxUU5kei1BYUpyWVVCX3UzMTZBRkJVSjhSbkVOOXN0eTUxNHJLMmdTdG02MG9V?oc=5",
+          "title": "2 ETFs I'm Buying in 2027 and Holding Forever - The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdktZUGVNaWlFcUFXWm9KSnZxaFNZN3RwdEQtMzRrS3R2RDg4NXkyNTBYWVZLT29jNTU0SWx2QTBVSFNDQnhZc3ByUjBTZU9SOGVLb1VESWQ2MWExQ3JnRlZ0T003ajlQS0NxOVB5QXRLU0ptNU56UW9ZbWRyVVRWczhPWFFDeTQyX0xnMXJyd3h4UQ?oc=5",
           "source": "The Motley Fool",
-          "published": "Sat, 26 Dec 2026 20:30:02 GMT"
+          "published": "Sun, 27 Dec 2026 19:07:02 GMT"
+        },
+        {
+          "title": "An Equal-Weight ETF Could Hedge Mega-Cap Risk When Investing in the S&P 500 Index (GSPC). Here's the Catch. - The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQV0lRakdBRkd2eDA1QzBjTHVaaXlvV3JoeXBSd0JhT19mMEZIbTVWZlZWUTBjUTNCX0Y3clVBN1VkTXEzb2pWMmQtZFE3WnJyamVVVzRVNFBrSTFBN1RXbGlJY0tmTXZkYi1HNERzbzZLckRtTU4tWU1nSVhvUGtWUE9zYkNhV0hQYjE1N0JRTlFaRk0wNHRMcVc0YVZ5WG9qSXR3bEN5ZnBHOFdZQ0h1VDBZUFZsN2VPeUFCbUlGU1NxWkZDbzFjSXA0Rl8wLWdXb2NZRUEzUnF3SlZJLWQ2MmpoaGg?oc=5",
+          "source": "The Motley Fool",
+          "published": "Mon, 28 Dec 2026 02:54:00 GMT"
+        },
+        {
+          "title": "One of Vanguard’s cheapest ETFs is quietly crushing the S&P 500 - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSmpnVE1lMFV4al9WbUY1ektkc1pZa0lXTFF6QklCQ3FCNFd5bHc4Q1U3VHpwNVk4OWtMQWZ3NTljUThtZFF3WGNGUElsYWlFQ0pyMUlsSjNOb1VKdXFxN05jdzQzZ01QbHplbWJyX2xTUnE3d1JfN1J1MnVRUHo1OUNRNDlnbDk1RDNvX1pldDR1eHpRaXpSRlVxcDhMZG04?oc=5",
+          "source": "Yahoo Finance",
+          "published": "Sun, 27 Dec 2026 15:07:00 GMT"
+        },
+        {
+          "title": "Old Faithfuls Win the ETF Flows Race - The Daily Upside",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSjhRSzBMSUFySlFwOXZ3X3FKUUliOG1JNGZORHowdmZ5SzVuX25WQ0dxWjFDc1l4UDF1aElHd2lJdS1udnl1LVBpMlBkaHZNM2RvMmlBa09uTHUtcmtlSGdjUDFDTEVvT3pTQndPaWVsbS12ZmIxQW03TEljb21BV2Rva0lhYmczQUJWSlpLSXRJYnlJ?oc=5",
+          "source": "The Daily Upside",
+          "published": "Mon, 28 Dec 2026 05:01:00 GMT"
+        },
+        {
+          "title": "Fair Isaac Corporation: Will the Worst-Performing S&P 500 Stock Rebound? - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUTZ5WENTMnplbF9aOU55bzFLLVVyRjFTX2xwLXRVajF0LXQ1Z1VsWEJNRl9mekZXRmF6LTY4ZDQwOHV1N0ZSc19IM0VVLW15WTkwb2d5THUzQ3JSS055ekwtWTktUXZvV0lGRXFJeGJLTDhuMWRySGJqcEVadzFSNEMtdXJPQVhTZFR6RnZQZk5hOGhLVzJNeS1RMTc5VXVlTVJNQ1RmV3MzQmlJQTZtZFNYX29uMU0yc0lwM3M0eFg0MEpk?oc=5",
+          "source": "Benzinga",
+          "published": "Sun, 27 Dec 2026 20:07:46 GMT"
+        },
+        {
+          "title": "There Is 1 Big Obvious Risk Facing the Stock Market in 2027. But History Shows That the Biggest Risks Might Be Unimaginable. - The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONUZnMFQyTzJoR1ZOSkZNWXlBOWhtdmVMRzdyb0gxWVhqOW1oR2tsYUFUa0k1Z0pBM1FQSWxaRkQ4YUhvQUxnX2Z5bUppOWZPM24zWUY2VlZWTzZuYm1GRmE5WUV1cmZOdmZvaEJzZW1FVEhPMFlfLVVDU0dnRFEyelBfT0hBa2RDQnpfV25FQ2xUSDF5MjJnSDJtQ01wYmhDT09EREc5Zks5UUNHcjAwbTBTRkpLZUphY3dQMzJRZ2ZNLTRESW85Vm41OEpSbmc2WXd0VVA4c0F1cnZsbFUwOUtjbERrN0MySEp2OUFkZEFiR1ZRNHhIUQ?oc=5",
+          "source": "The Motley Fool",
+          "published": "Sun, 27 Dec 2026 23:15:02 GMT"
         }
       ]
     },
@@ -158,21 +172,21 @@
       "target_weight_pct": 22.8,
       "weight_gap_pct": 0.0,
       "allocation_status": "Near target",
-      "article_count": 38,
-      "key_news": "Alphabet finishes the year with discussions centered on heavy artificial intelligence capital deployment and its ultimate valuation attractiveness.",
-      "key_takeaway": "Alphabet finishes the year with discussions centered on heavy artificial intelligence capital deployment and its ultimate valuation attractiveness.",
-      "impact": "Sentiment shifts depend on how effectively heavy infrastructure investments translate into clear commercial returns.",
-      "possible_impact": "Sentiment shifts depend on how effectively heavy infrastructure investments translate into clear commercial returns.",
+      "article_count": 48,
+      "key_news": "Alphabet updated its AI safety protocols by restricting Gemini from aiding in encryption cracking, while simultaneously facing a new class action lawsuit related to mid-2026 stock offerings.",
+      "key_takeaway": "Alphabet updated its AI safety protocols by restricting Gemini from aiding in encryption cracking, while simultaneously facing a new class action lawsuit related to mid-2026 stock offerings.",
+      "impact": "Regulatory caution and legal headlines could introduce episodic volatility, though foundational AI development positioning remains central to retail and institutional interest.",
+      "possible_impact": "Regulatory caution and legal headlines could introduce episodic volatility, though foundational AI development positioning remains central to retail and institutional interest.",
       "bullish_points": [
-        "Views suggesting the stock presents relative value following extensive AI spending phases.",
-        "Ongoing advancements across core digital and emerging quantum computing initiatives."
+        "Continued leadership and deep engagement in the AI developer ecosystem.",
+        "Positive MACD momentum indicating stabilizing near-term price action."
       ],
       "bearish_points": [
-        "Pending securities litigation headlines and investor scrutiny over spending efficiency.",
-        "Short-term price weakness relative to historical moving averages."
+        "New class action lawsuit regarding stock offerings introduces legal noise.",
+        "Self-imposed restrictions on AI capabilities may invite policy scrutiny regarding competitive boundaries."
       ],
-      "valuation_context": "News highlights debate over whether heavy capital outlays render the equity a bargain relative to projected future earnings power.",
-      "technical_summary": "Closed at 292.91, positioned above the 20-day EMA (283.46) but below the 50-day (294.18) and 200-day (320.66) EMAs, showing a weak broader trend with an RSI of 56.02.",
+      "valuation_context": "News highlights active retail and institutional focus on developer positioning relative to peers, without explicit valuation metrics cited directly.",
+      "technical_summary": "Last closed at 292.91, positioned near the EMA20 (283.46) and EMA50 (294.18) with an RSI of 56.02. MACD remains above the signal line, indicating neutral-to-positive momentum.",
       "technical": {
         "ticker": "GOOGL",
         "company": "Alphabet Inc.",
@@ -180,7 +194,7 @@
         "last_date": "2026-12-24",
         "ema20": 283.46,
         "ema50": 294.18,
-        "ema200": 320.66,
+        "ema200": 321.02,
         "rsi14": 56.02,
         "macd": -1.25,
         "macd_signal": -4.27,
@@ -199,65 +213,65 @@
         "technical_note": "RSI is in a neutral range. MACD is above signal, suggesting positive momentum.",
         "disclaimer": "Technical levels are context only, not buy or sell advice."
       },
-      "what_to_monitor": "Support levels near 287.16 and resistance around 293.22.",
+      "what_to_monitor": "Developments in the new class action lawsuit and further updates regarding AI safety implementation policies.",
       "risk_level": "Medium",
       "relevance_score": "High",
-      "relevance_reason": "Directly addresses AI spending levels, litigation updates, and valuation positioning.",
+      "relevance_reason": "Featured prominently due to new AI policy constraints and legal filings.",
       "alert_tags": [
         "AI",
         "Legal",
-        "Earnings"
+        "Regulation"
       ],
       "time_horizon": "Medium term",
-      "confidence": "Medium",
+      "confidence": "High",
       "articles": [
         {
-          "title": "Alphabet Could End 2026 in Red. Here’s What GOOGL Stock Investors Can Expect in 2027. - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaGtmSU9OTXNOSUx2OHhyd2syaDFGemRPMXVBSVFueUU3TUpjZUVlbGRKTW80bHNUbEx6YVVNb2J2NUpjcGFFN1N2al92by1Wc1JTVHBvNjkzWUhsMGpSaFk4eEE5N0c5S3k0ZlE3WGJoWVVZU09OTGJ6QmdQa3JmQlJBNXVZTW1wSTVaQi1hZHhiR0pNaGtB?oc=5",
-          "source": "Yahoo Finance",
-          "published": "Sat, 26 Dec 2026 16:30:03 GMT"
+          "title": "SA Asks: What's the best-positioned AI developer stock right now? (GOOG) - Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd1J6dzhjNmNkNHBpSkUtejBsX0p6cVZKTWhMS3o2X05iaWkyLVV6SnFnY1llUTJFQktjWm5ONDJnWkxhZXNvSmxCQ0JBbjZISUlEOEtfVUl2UDlyUXplQ2w5LVlCMVI3QkZPTU5UeW9LMXlhd0t0MDZmVWhFMjNxM1JZcnNsUWxWZjVWQm0ybVpNOWEzLWNMeHRpbkRwa25EdFE?oc=5",
+          "source": "Seeking Alpha",
+          "published": "Sun, 27 Dec 2026 22:42:31 GMT"
         },
         {
-          "title": "Alphabet (GOOGL) Stock Could Be A Bargain After Heavy AI Spending - Simply Wall St",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS0dFa1dndEg3RjJwUGN4SEJzNVNEUEVUdjh1VFAteUJwdW93Q0xDd3FISEtVMzFCUE12cXFWTUJQNGE5SUxFcWZCZTVvaW5xNmxVZ2FCQzRGNzJYYnlRZmZtaEY3Z2JzVWt5czBIck5KcjNzRnpjWmdTWHNxRElwSTNYUVRwcHFiZEhIMzA5SUFQVnpXN051dTBTWVhlUjdvdXNiejlDOWtTV1ZGNWI0X0loSWNxRGo5NV9rZi1EMnhOOXfSAcgBQVVfeXFMTlF5WFpCOGd4U1lxdDh6X25RLU5yeHQ2bUJZWUZwd3NUUFhXalhxeUI1alJBZFdORTFGOHhUVGVJZUpWTjNvTUIzTDdIdnVzbVlMdFpoclRiUFFYb2hYX0k4OGxCX0VBUi02YkY0RzlSd3NBNDVvbTBRbXFvRVhMR2ZGM21NV2h3QlEyU3dyckVscFRKaFpOc0pMMWdCZHJvOTlQV1VCU3dTWWx6OHl0Wm9lM3hEbEk2T2dDNXhvQ3JDMldIZDZhd2c?oc=5",
+          "title": "GOOGL Limits Gemini From Cracking Encryption in New Policy - GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLXFySUpodUZ1U2l4Y0x3UU8wZnZJdDM1RkpwRXFKd3pKakh3ZmNGTDBISEZqSENORTZfM0hoaC1JOWU3bUtWMy1McU9EQVdyVTQ2bVBvcGRlRHlPeUJXMWFSVllpZ3lKUUhvR01WTUhKdS0wVjk0WWJWR2VHLVpSUFF4REVWemYtSE5yNzl3N2NpSENmcklEUnFmSWxjQQ?oc=5",
+          "source": "GuruFocus",
+          "published": "Mon, 28 Dec 2026 07:18:44 GMT"
+        },
+        {
+          "title": "Alphabet (GOOGL) Draws New Class Action Over June 2026 Stock Offerings - Simply Wall St",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSjVOSkJLZjhoeHFBLTQyMFVCYzFUMGhhOWduZjFUMElOWUZvZUs2aDR5MHc5VFlzN3ZUc1B5SW52eVJ2SkRfMF9pelF2LXdQWGRTc00zNU4tUlNZblBLdFBXUWVrNUtGUV9vOVBzMVlHS0JkTVdmdkFYaGhCUTNCR0s4NlZna2FSZmtBRk5sbkh1bDZHWkcxd2JyeUlxem96TTVaWURBdl9QTy00WGZoWk50Vm1LVGRGY0dONG9HWEk5WFnSAcgBQVVfeXFMUDhHV3lGaThlRGthQWV4dTFjT1U2QnZGUG1KZFlyZG1zOVZVZktiODJ1TXp1QVFZNFJ3TFlDY0FMNVBCMlo5SFV1YUJhMDFqSlI3aE9taWx4M3F3SlExdVIwYkNmZ2tzZWstUDk4QzhNWDhNQ3dtNkRFSlVWSVVjT0h6end2aWdPR1hmc2Fia21hdGJIb2x4OHc1V0t2YXQ5SlkwV0g0NUZsRU1LM3ZPWE51b00zRFVuTzlXcENsSzd3ZndhNUs0Y1k?oc=5",
           "source": "Simply Wall St",
-          "published": "Sat, 26 Dec 2026 15:12:39 GMT"
+          "published": "Sun, 27 Dec 2026 17:09:05 GMT"
         },
         {
-          "title": "Meet President Donald Trump's 3 Largest Stock Holdings - Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS2hBcTN4ajlYZDVJbkVkSndMdGhpQzd5TVg3Z0RRQW51N3pzWGdxNE1EdE9YLXhFcG9JN0swemxQWVNrU0lpU1Y2WEZVWjBsdHRGNjFieWlFRjdKa2tCZG5nb2RLQUpSTTFvYlhYd185SXNQZ1ZJQllCenFwSUtrdEc4UXRXQnNvb19lMjJ3?oc=5",
-          "source": "Nasdaq",
-          "published": "Sat, 26 Dec 2026 16:26:00 GMT"
+          "title": "GOOGL Dec 2026 255.000 put (GOOGL261228P00255000) stock price, news, quote and history - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SNHBQNnVQU1l5Sm44OXFOV18wZ05wU1ZCSXNvRlZVLVhDNkhNRlZBZE1ibmFaTjZSSG1Ba05zVEstQUd1V0NGTHNXOXFmLXR6YnZDR3c1WEhoS1ZQajBmV3JTZl9nYWM?oc=5",
+          "source": "Yahoo Finance UK",
+          "published": "Sun, 27 Dec 2026 22:14:16 GMT"
         },
         {
-          "title": "Google vs. Microsoft vs. Amazon: Which Stock Could Benefit Most From AI in 2027? - CryptoRank",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQmhST0ZRdDdHTi13aFpUdGlIUHpiUmhHTUxIVHlXZWtBc3AtT1ZTU1hkd0Z5ZWg5eGVhclBYNVRXYW1qejVQMXlHVXV1UERaYTVCUWZNbXBMejhPZFlXVFpJOEJPMlF0X1drcG8td3lsVFVkS2xHNnZJQ2hpVTUwVlhYM0NaY2N3SlRkdW9aNlBzTjlVMkZfTTRHRE01aTFDR09NYVFFeFNWVldjZ3NwaTVnN2Q?oc=5",
-          "source": "CryptoRank",
-          "published": "Sat, 26 Dec 2026 17:15:32 GMT"
-        },
-        {
-          "title": "GOOGL, GOOG, GOOGM, GOOGN Investors Have Opportunity to Lead Alphabet Inc. Securities Lawsuit - PR Newswire",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPajBoSEtKcEN2Wm9zUjl1VVhvY2xSRTVUalpydGw2MUcxVjhOek45RFE2ZXBjcGluVFBwNndaeEdYREIzQmdnbnl1RWJBa2xlaXItQ2l0S2RQMDU3cXV2WXVNb2RORnd6Mzk0WFRWREVSeUpDSmFzeEtqOHBDblRIeUc5UGZVQkJKMDFIOEF6WkY4QU12TWY3a1dpNS04RWtJZnRLWUY2STdFLXJJbGM0MHNjNTBNSUJ3WVVuWXBlN1Nma3ZGT1J2TWRocS1jQlhWalZWZnNBeUhYMWEycnc?oc=5",
-          "source": "PR Newswire",
-          "published": "Sat, 26 Dec 2026 15:01:00 GMT"
-        },
-        {
-          "title": "Jensen Huang Faces Congress, Elon Musk Mocks SPCX-TSLA Merger Collapse, Sundar Pichai Bets On Quantum: Mag 7 Voices This Week - Stocktwits",
-          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOMjkweHVuaHFfU2t6aENYQ3cwS3RCZ3cwLS1wdnNvcGZXTjVHbUt2Q2RoWGtIWnZobHplRlpMVXdYM1U2RjlneENCVmpBSVBMeVF2S1AxQU5tZHVtdmlsS19uQjdSYTd1UnVlc1k1a1BOVWJTLXdocmE3WHZzM2FTclBLc05OQ3hiU2Q2cjBXWldjbTFXSUVBYnd0eHF0SVcyNGR4ZXdBRGd1cEQ3NnYwcFp6bnVSUUJtMkhhb2xaOEpidjhXblpGby1HVnBYVWZOcng4T1BDUVBrbndRaHlpS3g2NFpxRmx0TDhpdnJOeUIxMkhtUFNiQXdIaHhOeDVkTFh1TTdiNWlEUDZ4ejNXa1R4UGI?oc=5",
+          "title": "SPCX, GOOGL, AMZN, META, INTC— Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week - Stocktwits",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRVlTWDdzRzFkeHdiZkVKaVdMM0NYRTJndEFWNFRGVEtSQjgwTjBmRkoxeVEyTjV2RXF1dkZVME5ObHhkc05uTmdTZmRpWkpBYzlqUFhVREtPTG90dHRaS3dYU0NWSlRNU1hENnd3bzdxREFybzlVSmNZSXl1bVdYU3BMMjl3dG1zUHF5NlptYlY4Vnlxa1o5ZFBCS3IzLTEwNXNSSFpsVEdqa05wSWVvRDdMN1VCd3NoekF2eUxNZWZhWGtBMkFsOGs1N2NZX2RpSU85M3BZS2tiemhLRThxTkdFV0tJcld4SDkxXzBLdWw?oc=5",
           "source": "Stocktwits",
-          "published": "Sat, 26 Dec 2026 15:30:20 GMT"
+          "published": "Sun, 27 Dec 2026 12:06:00 GMT"
         },
         {
-          "title": "OGE filings list Alphabet, Apple and Nvidia amo... - Pluang",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbzEtdF9yNHpReFJzWjJzb0Z5dDBHX1RmTWQxUHlQaVFETVFEZ1NSX2J6YlNvUUI0S3FuR1lndGZ6djlNWnR0V3VjRUpiakV0Y3lSZVlZVC00NVhmS18xY24wdGJkWENlZjdnTWt4UWNBRXVWdzROLUJJOFc5SFJUekhWd3ppZXlN?oc=5",
-          "source": "Pluang",
-          "published": "Sat, 26 Dec 2026 16:27:35 GMT"
+          "title": "Google bars Gemini from helping crack encryption (GOOG) - Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNmhJYTRnZnRLMkVKYlVVdEZZMUc4aW1ESG15WHVQbEtsbU41UU9TeG4wd2lQUTAzeVY3VTV4X0ZyN1ljOUxzc0NQTHkzUmJPQXQyekJJRWY4dEtaa2pWQ1V4V0pfeGhHcWx6bGNOYlVESmhOT3ExZ2RPSXUxdkg0OTlTaV95N01BemszVzNLZw?oc=5",
+          "source": "Seeking Alpha",
+          "published": "Mon, 28 Dec 2026 05:39:44 GMT"
         },
         {
-          "title": "GOOP Breaks Below $26.81 Support - Stock Traders Daily",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQU0lwZFZabVdfNGR5X20wYmNPRWRmQ0ZOQjVxdFZ1YklSdVl0N2ljdjZnRmwtOTV5UkFiX3pWamhVbVBybUJZQm10bjJJa3g5UXQtS2hkTThUWjNlZjlyYWpIaGN3ME9Fdl9oRVpxTngyN1N2V1p3eUpjby1tUUNfVGlYYVhUUFYxQVVkY0VTM0kyRVVQa2drNFdfMXkzZ0pYTkoyV2dXV1ZWcUJqdjJHNW5PeWgwRVdrUWlmaF9YcXozd1Jv?oc=5",
-          "source": "Stock Traders Daily",
-          "published": "Sat, 26 Dec 2026 07:20:02 GMT"
+          "title": "GOOGL: Google Adds Safeguards to Block Encryption Cracking - GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNc2RwOHV4Rnpyd0M0S1N4akpaVXdKNmsyR09iY3RyZFA5cVpOMmJ3bXdRaFowM0I3bWtqRTNXWmFtSExQZ1ExOC1YbmR6RTZOallqaDVZYW9DbFpEcmY1MWptZi1meFdsdURYcGdSNDFoM1NWZ1NIYTV6dUdHbGtBVjJfcmphZUhWTjdaRXdMNFYtaWNJLXhYYVNHY20?oc=5",
+          "source": "GuruFocus",
+          "published": "Sun, 27 Dec 2026 22:37:55 GMT"
+        },
+        {
+          "title": "GOOGL Dec 2026 295.000 call (GOOGL261230C00295000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjOExzX0FIVWREdFVsTTRpaktYOXdyaWRVcDJTYzdFc08xa0FyT0RIZ19VYjQxeTl6VzJXR1ZaTUJydVljUWN3bkhxM3l0LWc5NjBSYmFUXzdIX2EtdkRwWnFLaVVhVkE?oc=5",
+          "source": "Yahoo! Finance Canada",
+          "published": "Sun, 27 Dec 2026 21:09:15 GMT"
         }
       ]
     },
@@ -270,21 +284,21 @@
       "target_weight_pct": 11.3,
       "weight_gap_pct": 0.0,
       "allocation_status": "Near target",
-      "article_count": 0,
-      "key_news": "International equities face regional crosscurrents, particularly regarding U.S. monetary policy impacts and tech debt relief needs abroad.",
-      "key_takeaway": "International equities face regional crosscurrents, particularly regarding U.S. monetary policy impacts and tech debt relief needs abroad.",
-      "impact": "Determines diversification benefits relative to domestic equity performance.",
-      "possible_impact": "Determines diversification benefits relative to domestic equity performance.",
+      "article_count": 2,
+      "key_news": "International equities continue to experience routine on-chain and weekly trading report mentions, reflecting diversified global portfolio indexing.",
+      "key_takeaway": "International equities continue to experience routine on-chain and weekly trading report mentions, reflecting diversified global portfolio indexing.",
+      "impact": "Global macroeconomic divergence and currency fluctuations may influence relative performance against domestic U.S. indexes.",
+      "possible_impact": "Global macroeconomic divergence and currency fluctuations may influence relative performance against domestic U.S. indexes.",
       "bullish_points": [
-        "Potential for relief rallies if U.S. tech debt and global financing pressures ease.",
-        "Attractive relative valuation spans across several international markets."
+        "Provides broad geographic diversification outside the U.S. market.",
+        "RSI sits in a neutral zone, suggesting orderly trading ranges."
       ],
       "bearish_points": [
-        "Continued sensitivity to Federal Reserve rate paths strengthening the dollar.",
-        "Mixed technical momentum across global exchanges."
+        "Weak trend designation relative to domestic counterparts.",
+        "Exposure to international regulatory and geopolitical developments."
       ],
-      "valuation_context": "Trades at a discount relative to U.S. large-cap indexes, though influenced by global macro conditions.",
-      "technical_summary": "Closed at 78.50, sitting near the 20-day EMA (77.69) but below the 50-day (79.08) and 200-day (80.36) EMAs, showing a weaker trend with an RSI of 52.79.",
+      "valuation_context": "Valuation is tied to international market baskets without specific standalone commentary.",
+      "technical_summary": "Last close at 78.50, sitting near the EMA20 (77.69) with an RSI of 52.79. MACD is slightly above signal, though the overarching trend remains weak.",
       "technical": {
         "ticker": "VXUS",
         "company": "Vanguard Total International Stock ETF",
@@ -292,7 +306,7 @@
         "last_date": "2026-12-24",
         "ema20": 77.69,
         "ema50": 79.08,
-        "ema200": 80.36,
+        "ema200": 80.4,
         "rsi14": 52.79,
         "macd": -0.46,
         "macd_signal": -0.72,
@@ -311,16 +325,30 @@
         "technical_note": "RSI is in a neutral range. MACD is above signal, suggesting positive momentum.",
         "disclaimer": "Technical levels are context only, not buy or sell advice."
       },
-      "what_to_monitor": "Support zones around 77.97 and resistance at 78.52.",
-      "risk_level": "Medium",
+      "what_to_monitor": "International macroeconomic data and cross-border currency movements.",
+      "risk_level": "Low",
       "relevance_score": "Low",
-      "relevance_reason": "Minimal direct stock-specific news, primarily driven by broader international macro factors.",
+      "relevance_reason": "Limited news volume beyond routine trading reports and on-chain market listings.",
       "alert_tags": [
-        "Macro"
+        "Macro",
+        "Fund flows"
       ],
       "time_horizon": "Long term",
       "confidence": "Medium",
-      "articles": []
+      "articles": [
+        {
+          "title": "Phildunn Weekly Trading Report (4th Week Dec) - Moomoo",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZnV0VmlBcnBvSWctSThvV1pFX01TczV0Y3lhbGNsMVVaU3BjY3BXVzdhaE0yR1BxNTVnQkdCamRaczA0ZUROb0V4dVdZbGF1cDg2TUM2ZU9mMm9zQzROWl9KUG94c3NlVWhxZHdTTk9udFhYMHpJem95TFhJQlp3aUExeTBzd3ZGZzk1SVlraGU0a2RjaGptY1Q1RXh6QQ?oc=5",
+          "source": "Moomoo",
+          "published": "Sun, 27 Dec 2026 16:04:22 GMT"
+        },
+        {
+          "title": "VXUSx 361.28831212 - Vanguard Total International Stock ETF xStock (VXUSx) On-chain Spot Market Trading - Phemex",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYzRSUVlQcncwMTlMN0dZcnBPenNLUlZsMnFrZl9Rc19fbVRlSnRZbGRCQ3Bfa2RTZHdhcm5adlRWS3ZmQWh1d3VGbnFPZi1JbmFaaUd1cVdzaGJBanJ4WC1CNFNTVjRFcGdxaXNGekR6NU1ubTAtUGdZU2szSVR3TVFReUl4Tk9veXgw?oc=5",
+          "source": "Phemex",
+          "published": "Sun, 27 Dec 2026 12:43:42 GMT"
+        }
+      ]
     },
     {
       "ticker": "XLV",
@@ -331,21 +359,21 @@
       "target_weight_pct": 10.5,
       "weight_gap_pct": 0.0,
       "allocation_status": "Near target",
-      "article_count": 2,
-      "key_news": "The healthcare sector maintains a steady technical posture while individual components navigate clinical data milestones.",
-      "key_takeaway": "The healthcare sector maintains a steady technical posture while individual components navigate clinical data milestones.",
-      "impact": "Offers a defensive sectoral cushion against volatility in high-beta technology holdings.",
-      "possible_impact": "Offers a defensive sectoral cushion against volatility in high-beta technology holdings.",
+      "article_count": 4,
+      "key_news": "The healthcare sector fund continues to be analyzed as a defensive asset allocation choice for retirees alongside utilities, maintaining a steady uptrend.",
+      "key_takeaway": "The healthcare sector fund continues to be analyzed as a defensive asset allocation choice for retirees alongside utilities, maintaining a steady uptrend.",
+      "impact": "Defensive sector rotation may accelerate if macroeconomic volatility or political friction increases broader market uncertainty.",
+      "possible_impact": "Defensive sector rotation may accelerate if macroeconomic volatility or political friction increases broader market uncertainty.",
       "bullish_points": [
-        "Solid upward technical trend supported by moving averages.",
-        "Ongoing sector catalysts including oncology and drug pipeline readouts."
+        "Established uptrend supported by moving averages.",
+        "Stable positioning within defensive allocation models for conservative portfolios."
       ],
       "bearish_points": [
-        "Broader macroeconomic rate uncertainty affecting defensive sector valuations.",
-        "Sub-industry volatility tied to specific clinical trial outcomes."
+        "Potential underperformance during aggressive technology-led bull market rallies.",
+        "Sensitivity to policy and regulatory commentary regarding healthcare costs."
       ],
-      "valuation_context": "Priced relative to defensive sector averages, offering stable characteristics compared to cyclical segments.",
-      "technical_summary": "Closed at 181.48, holding above the 20-day (179.79), 50-day (178.97), and 200-day (167.55) EMAs in an established uptrend with an RSI of 54.07.",
+      "valuation_context": "Evaluated primarily for income and asset allocation utility rather than explicit pricing anomalies.",
+      "technical_summary": "Trading at 181.48, well above the EMA200 (167.52) and EMA50 (178.97). RSI is neutral at 54.07, and the trend remains classified as an uptrend.",
       "technical": {
         "ticker": "XLV",
         "company": "Health Care Select Sector SPDR Fund",
@@ -353,7 +381,7 @@
         "last_date": "2026-12-24",
         "ema20": 179.79,
         "ema50": 178.97,
-        "ema200": 167.55,
+        "ema200": 167.52,
         "rsi14": 54.07,
         "macd": -0.66,
         "macd_signal": -0.7,
@@ -372,27 +400,40 @@
         "technical_note": "RSI is in a neutral range. MACD is above signal, suggesting positive momentum.",
         "disclaimer": "Technical levels are context only, not buy or sell advice."
       },
-      "what_to_monitor": "Support near 180.44 and resistance overhead at 183.07.",
+      "what_to_monitor": "Sector rotation flows and broader defensive positioning trends.",
       "risk_level": "Low",
-      "relevance_score": "Medium",
-      "relevance_reason": "Reflects sector-level stability and healthcare industry momentum.",
+      "relevance_score": "Low",
+      "relevance_reason": "Mentioned primarily in comparative asset allocation discussions for retirees.",
       "alert_tags": [
-        "Macro"
+        "Macro",
+        "Fund flows"
       ],
       "time_horizon": "Medium term",
-      "confidence": "High",
+      "confidence": "Medium",
       "articles": [
         {
-          "title": "XLV Jan 2027 150.000 call (XLV270122C00150000) stock price, news, quote and history - Yahoo Finance Australia",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14TDRLQnVMZTlfY0F6RlVTOVZpcHkxQkh1Ml80blFqQlRNSVRBcm5SRHVvWGFNeGV4RDNSaEt6VXl3T0FpaUJvdjlUcGJaSDJ3andYWTFTSGc1RU91eTBYQkpkQmg?oc=5",
-          "source": "Yahoo Finance Australia",
-          "published": "Sat, 26 Dec 2026 19:28:51 GMT"
+          "title": "XLV Feb 2027 162.000 put (XLV270219P00162000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yV1kyM2hxamFfZGgtMV84dmtzR0JRQnNSZ0ZCdE1WakxQalFBUzZrR0ZkMFRSSC1TZGpPT3JSa3pPVVV3S2FUcUJnMDEzQ2xISWN1VlFzWWVCQ1JWalI3dmE4Yk4?oc=5",
+          "source": "Yahoo! Finance Canada",
+          "published": "Sun, 27 Dec 2026 16:34:12 GMT"
         },
         {
-          "title": "MRNA Stock Eyes Best Year Ever: Analyst Calls China’s AI Drug Lead ‘Baseless’ As Moderna Awaits Cancer Data - Stocktwits",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMDNHaUVLMWY5ZkJEWjNrRXlvY0FYRUw4eVVZaG9CNUZrNkJqbXlTUkw2b1hXZVRFTlVDakpNYmZ1ZW91a00zVFV1ZXNUek5jMUctckV3SVlUcDVObk5tWFVsNl8xamhOYUVYSDUwR3Z4NHJPMGZzSmltSUl3ZzFObDVFYlFud0pGd2R3azZxTTBSMlZkWUNwRTV6R3Q4SXlWckpGTFoyNEpnSTZpcUs0Vlo5WDB4Y0tQMDVKalVwSFVuWXhYa1EteHFn?oc=5",
-          "source": "Stocktwits",
-          "published": "Sat, 26 Dec 2026 14:51:00 GMT"
+          "title": "XLV Or XLU: What Retirees Get From $100,000 - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWmdtenEwOEh3WjNMX0xyWDdteWdqQ1QwSjNtWlRlZGtubEVSR21QU3RZVzB2WXBkX01fRUpsSUpJS1YtWXhNMVItZ2tWRG8zQXhZdmVkUjlFcnYxU0ZHNXVjVlVqSThEYmRQWk1ZUnRjNjVaN2lkOUNOc19zQnpCNGktd2toMjNqNEhrYkJzTDdkN1U?oc=5",
+          "source": "Yahoo Finance",
+          "published": "Sun, 27 Dec 2026 15:55:07 GMT"
+        },
+        {
+          "title": "Horizon Active Asset Allocation Fund's State Street Health Care Select Sector SPDR ETF(XLV) Holding History - GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeWJ0Ui0tSTFwZWdJWVlmR19pU0hMSFlMRmhuOGdGTjBEQTN6bWI3OFdLczJmWEZpZTFsaExHWk9GOTBOdDUzVjdES1lmV3JCRzBCakRiNkNwcFFWcGVWZFBuczlMRW40NHk0YTZnR1hWS3dmTDJHaktiN3l6dmFjV0hlRmZnYmhSMjhFeFJmWW5PY3c?oc=5",
+          "source": "GuruFocus",
+          "published": "Sun, 27 Dec 2026 11:27:29 GMT"
+        },
+        {
+          "title": "Futures Fall; This Is Our 'Biggest Enemy,' Trump Says - Investor's Business Daily",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQjRhYWE3bWFjTl85ZnpLX0hFNlByZHhhRmxCLTQ3c3BqaExFSEQzMDcxVDVfYmx5cENXZENTU05yQ2ZMVWJlX0JZWkdlTERYOVJRV3RpV05BVjFpb3JTR3JRSWJjX3daUWhaS2FNckhpOUtOVHlpS3NMZ2xOM1hLN0VUb0RsSzNDUnZwaDdLQ2hNM2NjcHMtU3Z4dkdDSjViM09EQUJDZ2pqZHJnOENUQVktU2ZqYzVWTGJZdTJPM25WR0pYX2pNVEdiWjdEVmttX1RpcXNR?oc=5",
+          "source": "Investor's Business Daily",
+          "published": "Mon, 28 Dec 2026 04:00:00 GMT"
         }
       ]
     },
@@ -405,21 +446,21 @@
       "target_weight_pct": 8.01,
       "weight_gap_pct": 0.0,
       "allocation_status": "Near target",
-      "article_count": 46,
-      "key_news": "Microsoft remains under scrutiny regarding sales growth trajectories and its competitive positioning in enterprise artificial intelligence.",
-      "key_takeaway": "Microsoft remains under scrutiny regarding sales growth trajectories and its competitive positioning in enterprise artificial intelligence.",
-      "impact": "Acts as a primary barometer for enterprise tech spending and cloud infrastructure demand.",
-      "possible_impact": "Acts as a primary barometer for enterprise tech spending and cloud infrastructure demand.",
+      "article_count": 44,
+      "key_news": "Microsoft expanded its cloud infrastructure footprint in India amid intense competition, while also being referenced in discussions surrounding White House offshoring memos and international AI risk cooperation.",
+      "key_takeaway": "Microsoft expanded its cloud infrastructure footprint in India amid intense competition, while also being referenced in discussions surrounding White House offshoring memos and international AI risk cooperation.",
+      "impact": "Global regulatory policy shifts and regional cloud expansion efforts could shape enterprise adoption timelines and operational compliance costs.",
+      "possible_impact": "Global regulatory policy shifts and regional cloud expansion efforts could shape enterprise adoption timelines and operational compliance costs.",
       "bullish_points": [
-        "Continued leadership in enterprise cloud services and artificial intelligence integration.",
-        "Steady long-term revenue expansion models."
+        "Continued aggressive expansion of global cloud and AI infrastructure footprints.",
+        "Active engagement in international dialogues regarding AI risk management."
       ],
       "bearish_points": [
-        "Intense competitive pressures from other cloud and AI hyperscalers.",
-        "Sideways technical price action reflecting recent consolidation."
+        "Potential exposure to federal policy crackdowns on offshoring practices.",
+        "Mixed technical trend indicating consolidation phases."
       ],
-      "valuation_context": "Evaluated against historical cloud software multiples and ongoing capital expenditure demands.",
-      "technical_summary": "Closed at 466.63, hovering near the 20-day EMA (460.86) and 200-day EMA (468.64) while below the 50-day EMA (479.69). RSI is neutral at 49.79.",
+      "valuation_context": "News focuses on strategic geographic expansion and regulatory policy exposure rather than specific valuation multiples.",
+      "technical_summary": "Last closed at 466.63, hovering near the EMA200 (468.80) and EMA20 (460.86). RSI is neutral at 49.79, and the trend is categorized as sideways/mixed with negative MACD values.",
       "technical": {
         "ticker": "MSFT",
         "company": "Microsoft Corporation",
@@ -427,7 +468,7 @@
         "last_date": "2026-12-24",
         "ema20": 460.86,
         "ema50": 479.69,
-        "ema200": 468.64,
+        "ema200": 468.8,
         "rsi14": 49.79,
         "macd": -11.33,
         "macd_signal": -15.79,
@@ -446,64 +487,65 @@
         "technical_note": "RSI is in a neutral range. MACD is above signal, suggesting positive momentum.",
         "disclaimer": "Technical levels are context only, not buy or sell advice."
       },
-      "what_to_monitor": "Support near 462.95 and resistance near 476.54.",
+      "what_to_monitor": "Clarifications regarding White House offshoring policies and international cloud market execution.",
       "risk_level": "Medium",
-      "relevance_score": "Medium",
-      "relevance_reason": "Highlighted in comparative AI adoption discussions and sales growth analyses.",
+      "relevance_score": "High",
+      "relevance_reason": "Featured in multiple reports regarding cloud expansion, AI governance calls, and offshoring policy mentions.",
       "alert_tags": [
         "AI",
-        "Earnings"
+        "Regulation",
+        "Macro"
       ],
       "time_horizon": "Medium term",
       "confidence": "High",
       "articles": [
         {
-          "title": "Is Microsoft still growing its sales for NASDAQ:MSFT by chanceuponatrade - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR2FSTFF1NU9CS2twNC04Y29KQzd5TGxBNTRNeU5lZEI2MjZKNk1TRWRkal8tQzBhZ2NuNnp3elBTYmkzWFZ2SEdFQXdCbDFoNTNiNEQxZUtjbmdUb1l0ck9ydTBOTUlkRDUtREdjeWpyS2I0NGxwVGQ3bFhCajJWcUNmVm5CT3Z5elRock93?oc=5",
-          "source": "TradingView",
-          "published": "Sun, 27 Dec 2026 02:29:56 GMT"
+          "title": "What Could Trump’s Offshoring Memo Mean For Microsoft (MSFT) Stock? - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMldEQ3lBSU80d042QlJ3MHQ4aFFMWVdrWjduZVEwZTRWQkpYLS03YzNacXRWZ2dQOW1RcEYwbjU0b0tSV1laTkRTSmdtaDRyNWpiNDZHblk0dVI5b1dvVDNSc2tMMW9PRi1fNklYN1huUktNdmJvZi1kU2hzbl9YMGtiVUwteVpERVdkRzVSWktGaHJUM3ZLbG5RRE82QQ?oc=5",
+          "source": "Yahoo Finance",
+          "published": "Mon, 28 Dec 2026 00:17:00 GMT"
         },
         {
-          "title": "Microsoft (MSFT), What Is Behind The Fresh Attention? - Simply Wall St",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS3RmZzloYW1WWWZKRTdOa21PdGVzVGctRkQ3REJRbG82dGRrYVZRbXgyWUlkQ05vZERBNHFUZlNYX2lQeDRYUHdPT2RnZldHMVBodE1TSUJ0NUNIUEE1SGxLNXlabVhNbFVaUGhldlJHZTlxT3lyYzhqaEtpSlVjbU14Mk9TYkJnRUJ5NnVCSEJpTjgzMFFURUc2VmZBMFdZdk04enQ3SWQzaEQ1bkVHUjJ2YTUxTExK0gG-AUFVX3lxTFB5bmp2VTdKTHk2Nzg0YWdweE51Ym1XZUEwMGRGQzhDTHZ5bFhQNWdIaWJzaUdvY29xUHBaWE15S1pXWVF0VGJKcVBLYWo1eEpjcVBmWFFLMEQzejlVdGJuRS1NbmxscWx5anprVkU0X0RTaU96T1Y3ZlAwaWd5WjVMSjJQN3V0X2FKQ3VkQkwwYTMyQzlxY1N6UUUtQTdhSVZKM0NhQWVRLW56MFUxUDV4NTNsNGRCRkRjWWhMTkE?oc=5",
-          "source": "Simply Wall St",
-          "published": "Sat, 26 Dec 2026 18:07:53 GMT"
-        },
-        {
-          "title": "Microsoft Tokenized Stock (Robinhood) price today, MSFT to USD live price, marketcap and chart - CoinMarketCap",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE45Sks0LVd2blBILTJwVUo2cTNvMmFKby1pekdfYkMzakNZejJHazdqb3JDOUg0ZXdiMDhZb0xDYUl0bXc4U2dzU0pmSHdUX19kYXhQdUVZUXBjaVBrVFVhdzBxSmRBTmF1NlY0QkNCNXFETnpaR01uVGlWM2w4Zw?oc=5",
-          "source": "CoinMarketCap",
-          "published": "Sat, 26 Dec 2026 09:57:18 GMT"
-        },
-        {
-          "title": "DE,GOOGL,NDAQ,AAPL,ADI,AEP,ECL,MSFT,TFC,TMUS,MA,LLY,TRV,GE,WMT | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPd2tORFV0Z3pIckRnaTMxNVV4R2RJRUswM3NRQ2VheWR6QUxLMk9XWEtpMnhNZmJMb1FONWZkZks3UjRVd184SGRPNDRuMnRvTHV6b2V5Q1pGRE1DenpHWEJ6bldXdDh5SmlQMVpUZ0VuOXgwdHpjUU5FMlhraUVwX042REIzWnhzanYtTWl6d1gyS2FydTlHdnBId0ZGaWll?oc=5",
-          "source": "Yahoo! Finance Canada",
-          "published": "Sat, 26 Dec 2026 19:03:05 GMT"
-        },
-        {
-          "title": "Google vs. Microsoft vs. Amazon: Which Stock Could Benefit Most From AI in 2027? - CryptoRank",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQmhST0ZRdDdHTi13aFpUdGlIUHpiUmhHTUxIVHlXZWtBc3AtT1ZTU1hkd0Z5ZWg5eGVhclBYNVRXYW1qejVQMXlHVXV1UERaYTVCUWZNbXBMejhPZFlXVFpJOEJPMlF0X1drcG8td3lsVFVkS2xHNnZJQ2hpVTUwVlhYM0NaY2N3SlRkdW9aNlBzTjlVMkZfTTRHRE01aTFDR09NYVFFeFNWVldjZ3NwaTVnN2Q?oc=5",
-          "source": "CryptoRank",
-          "published": "Sat, 26 Dec 2026 17:15:32 GMT"
-        },
-        {
-          "title": "41% of S&P 500 Stocks Couldn’t Beat Treasury Bills This Year - 24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNM3dDTFR5YVpmakt0MzZSazFubFBsYnpwYnJLcU1FaXZrdHRVTnY4d0ZpeDJwY1lzSGV2Y0k5R3M0MFhvSk0zaVBLa1ZscGR5aVlnemJxaWJ5cTJFbzlDUGsyZEhRa2xfSDBxRlNkeFMzdGwycTNLMlNpMEVaN3ZzY2ZYWHp5eVFVUUhISlZ5NnppbHlGNS1BNGZBMDdzWERWOVU1SWhITFNZUThqTG1OR0drR2ZoRFFMaV9TZldET3RZekF4U0xyUXY2ZEJ0TDhNb1E?oc=5",
-          "source": "24/7 Wall St.",
-          "published": "Sat, 26 Dec 2026 15:08:00 GMT"
-        },
-        {
-          "title": "Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the \"Magnificent Seven\" Stocks - The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa3dlcVFSV2tmbG54Ri1SbHVfNDA3MVh3NnY1YlY5enZMalg0dktPeWt6S21UVDZwU3pIUDgwd3U0amRoaXpDT2taNWhzdV9ibHAyWkFLWVc3dm1jMDFuQmJ5ZUNBNDBudmM1dzFxN1B6UXlteFcxZm9FV2xyTGc0YWFYNkE1WWdOWndZMnVVM2Fabl9FbVFUcFQyT00tZllwdDBBVlpUWGt3NjZhRlh2aUhtOVlSekt6Z2JoRE00V2NiUQ?oc=5",
-          "source": "The Motley Fool",
-          "published": "Sat, 26 Dec 2026 22:15:02 GMT"
-        },
-        {
-          "title": "CART Stock Draws Wall Street’s Attention After Report Of Potential Sale Discussions —A Look At Some Key Analyst Takes - Stocktwits",
-          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPZHNMZUE2ZzFHNmg5WmpnWmpBWjdwSmVwMmtlOE5xZzB4UjRaSHlrcFBJeE5CRGtJYmRpU1g4bmZYa3VHeWlOeG5ndXBZRllORUoyaU5yN3Yzd2tsNTVnbXRqUHFEdTQ5Y3VxU0FSb2NwdGtoZnZ4bzZKMHVPZTBzOXdnUGVScFIxYkJmRUwzdFhXcTN3bkZBNjVzTDM2MjB5aUNNXy1hQjNYWWxOdXFubHVhYzFoYjVpTU5LNHpsV3Zoa0sxRzduODBuNGVLTGs2cFZVekNaNHlZWW9zN0k2X3JOWExRUi11d21QeGZUbWNyWThBeXRiZ3RqLU1PbGNKSVBMM0JhN2VvQ0VU?oc=5",
+          "title": "MSFT Stock Gains After Microsoft Grows India Cloud Footprint In Battle With Google Cloud, AWS - Stocktwits",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdE9IbEFXQ0RYT2hKYmM0bG96cmpIQ2wwUUFDRkJITzAxdHZxUE84Mi1Kc0xOc29vdmJ2YWVabzR1dV96Qk9mVXBSZEFaQ3lORVJSZTlwUlNndE9rR0dSYnVmaW1VbUdtdXFvYnNfNGV2VEI2Q1JOaUtwUXZzUmJobG4ycnp5MVVjdVl0QU8tcE1YbGh1TFFCZVkzUHhNbjNkeWNHS3pPdUJDckZEQjBXc0lfRHpuVEg2YnYyWGM1TUx5MVhmb2tqZW1oeG9JdHN2dnJBV0pBZmM?oc=5",
           "source": "Stocktwits",
-          "published": "Sat, 26 Dec 2026 17:05:33 GMT"
+          "published": "Sun, 27 Dec 2026 14:42:16 GMT"
+        },
+        {
+          "title": "Trading (MSFT) With Integrated Risk Controls (MSFT:CA) - Stock Traders Daily",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdkJVZFRiMjFTR291RmNBc0RDa2h4b1YwT01QS3hqQl9LR0IzRHFlYlEyREE4NUoyblZuQTVBbE52Z1h0ckozNTlaYW1DdzZ4NEUtM2RHVHo2U0xaZkRIUXVZaTRVa3VpODhfSER6aFNxQm1lbXl4bFN0ZnNHREgxU09yN2dHYkNjUTVIZElPdUxxWWphbHRMTFpSd2lVYW9WZ3c?oc=5",
+          "source": "Stock Traders Daily",
+          "published": "Mon, 28 Dec 2026 05:20:10 GMT"
+        },
+        {
+          "title": "Microsoft's Nadella calls for multinational cooperation on AI risks - Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOczFVaVZUSE9hQUR5ekNLcFREbW9QQ285MWgwVUNyb0hRYWNZQ0d6bkRTRUE3LV9qSHdINEZ2T0xRUVg3T3hpQmNtNktRUnRaV1ZCRVA1M0gxM0tCVFc4ckVnYl8wcDN6X09fY2ozUFJqR2FZOWtUTXNnQ01wX0xCYWRKM3BwMkJ1MHRoX0xhRFVDVk1tUkdFbF9WNmhRQkE?oc=5",
+          "source": "Seeking Alpha",
+          "published": "Sun, 27 Dec 2026 18:02:40 GMT"
+        },
+        {
+          "title": "Microsoft (MSFT) CEO Doubts AI Will Truly Improve Lives - GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeGZNcmNCYkFLUnJsQkxrZXByVm5PU3lSejFydW16bkdqZ1VQX1NHaDhYbFJPaTBaZk94ZEJzX292Sll0T0ZhZVN3WDFnbWhxbXkzZmtRMmVTeFJNaFI3R1NEWXRjMV9wX1lUQm41NDVMZ0UxTU95LUhyRmJWVUVQREk3WWpoc2RYR2FaS2xhSy1YcnFGOEhZ?oc=5",
+          "source": "GuruFocus",
+          "published": "Mon, 28 Dec 2026 07:22:45 GMT"
+        },
+        {
+          "title": "Why Is Microsoft (MSFT) Named In The White House Offshoring Crackdown? - Simply Wall St",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNVpLR3o3Y2ZvbWZ3MEI0VEQxN1VXd08wN19YNTRlY0JYeXFacDFOZmJ5TjVnbFp6eGZELXRJU2sxQ01BOU9TUXBZMElsbVFDTl9MakJpVVZtbm1UNkkwcmdaRVpkU0ZiSFczbTdKbUJ0YXZHMDNhV1F3S3NHYUlWel9BTDNsMXRLS1pwWU1BbU1lbFE0NkJ3WVN0SmZ2ME1EZDN6RjViMlNWUDFuZ29qSXFCakRscWtISWtvOUlBaHdCNlVrUUcw0gHMAUFVX3lxTE1rSlFEaTZOM043ZHVpRkVpRU9aU1Rtbi1BcF9DVkVHNVl1a0NtaTRQUGVRZXJQdm5ZYlNyQTBQNHlfZzdxbTNCbzQ5cWVacW94LU5ZSXRkeGh6bFZtS201MTFRNF8xVko2VGExcHl5ZzBodTN4XzZvaGxveFZNYkxRaVJhZVNOTWl2OUhncnN3TklLOS03OUlFTWhYZzdnMHBQN1FaZGJqQ204SHo3RnJ6RTFwb2hCLWVmZHQwRnJjSE9DcVRIRUlIQ1d1VQ?oc=5",
+          "source": "Simply Wall St",
+          "published": "Sun, 27 Dec 2026 20:10:32 GMT"
+        },
+        {
+          "title": "Microsoft Stock Price Today | MSFT Live Chart & News - Traders Union",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5BRGhNOFlkNWpaeldNcFpPWDJBd3E1VXRqWlJKbGwtU3daU3oySlBJS1JpMXZNUVNsMG94bXNuTWJDcDFEZnVuMlBNZHF6Wl9nSzdoTkhvUWpxM0JnWklMMVZ3?oc=5",
+          "source": "Traders Union",
+          "published": "Sun, 27 Dec 2026 14:58:03 GMT"
+        },
+        {
+          "title": "Microsoft (NASDAQ: MSFT) Bosch Cockpit AI Deal Sharpens Valuation Debate As Stock Trades 11% Above Estimated Fair Value - Foreign Policy Journal",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUUlJR1hESW9iQzdBd1plVXp2NnhBUVRua1hpU2VYOEtyYjRRMklDRWhkenVxd2hIUE5iQ1B4NTZHSGZVNkI0b3hpYmtaTnNUOGY5YnJDeHAtNWZZeVV6bjJDd2k0YkZvVXFxdTBJTTRIQldma05wekQzLUpEYXZFbVVNVDRidlFCMVoyVHM3MmxkNTl4c3BsRE1fdnEwcGxwNDdxZHlJM0hIVmtOOHFaVTg0R2d1UTRwdC02TmtUbENLRW9fSzVXR1RiSlBCUlVYM1RoQ3dJUFFzN0V1Z3UwNDFaNDlyVUVzUzRwblhubWdsbFJreGtJ?oc=5",
+          "source": "Foreign Policy Journal",
+          "published": "Sun, 27 Dec 2026 13:39:00 GMT"
         }
       ]
     },
@@ -516,21 +558,21 @@
       "target_weight_pct": 1.83,
       "weight_gap_pct": 0.0,
       "allocation_status": "Near target",
-      "article_count": 14,
-      "key_news": "Palantir trades near record levels as discussions focus on long-term growth sustainability versus rich valuation multiples.",
-      "key_takeaway": "Palantir trades near record levels as discussions focus on long-term growth sustainability versus rich valuation multiples.",
-      "impact": "High sensitivity to institutional positioning and momentum shifts within high-growth software segments.",
-      "possible_impact": "High sensitivity to institutional positioning and momentum shifts within high-growth software segments.",
+      "article_count": 23,
+      "key_news": "Palantir faces sharply divided investor sentiment ahead of February earnings, highlighted by contrasting high institutional price targets and high-profile short positions, alongside executive commentary on AI wealth distribution.",
+      "key_takeaway": "Palantir faces sharply divided investor sentiment ahead of February earnings, highlighted by contrasting high institutional price targets and high-profile short positions, alongside executive commentary on AI wealth distribution.",
+      "impact": "High volatility is likely as market participants weigh slowing contract growth metrics against strong recent revenue performance and divergent analyst opinions.",
+      "possible_impact": "High volatility is likely as market participants weigh slowing contract growth metrics against strong recent revenue performance and divergent analyst opinions.",
       "bullish_points": [
-        "Strong operational growth metrics and robust multi-year appreciation.",
-        "Expanding enterprise and government adoption of artificial intelligence platforms."
+        "Robust revenue expansion and high-profile institutional projections.",
+        "Strong technical momentum with an established uptrend."
       ],
       "bearish_points": [
-        "High valuation multiples prompting some prominent investors to pull back on risk exposure.",
-        "Elevated technical indicators suggesting overbought near-term conditions."
+        "Divisive market camps including high-profile short interest.",
+        "Concerns regarding slowing contract growth rates heading into the February earnings test."
       ],
-      "valuation_context": "News highlights debate over whether premium earnings multiples are fully justified by forward growth rates.",
-      "technical_summary": "Closed at 208.16, well above the 20-day (189.61), 50-day (182.35), and 200-day (170.14) EMAs in a strong uptrend. RSI is elevated at 68.74 with strong positive MACD.",
+      "valuation_context": "Valuation discourse remains exceptionally polarized between high bull targets and prominent short seller skepticism.",
+      "technical_summary": "Trading at 208.16, comfortably above rising short-term moving averages. RSI at 68.74 approaches upper neutral thresholds, supported by positive MACD (8.63).",
       "technical": {
         "ticker": "PLTR",
         "company": "Palantir Technologies Inc.",
@@ -538,7 +580,7 @@
         "last_date": "2026-12-24",
         "ema20": 189.61,
         "ema50": 182.35,
-        "ema200": 170.14,
+        "ema200": 170.16,
         "rsi14": 68.74,
         "macd": 8.63,
         "macd_signal": 5.43,
@@ -557,64 +599,65 @@
         "technical_note": "RSI is in a neutral range. MACD is above signal, suggesting positive momentum.",
         "disclaimer": "Technical levels are context only, not buy or sell advice."
       },
-      "what_to_monitor": "Support near 204.26 and immediate resistance around 208.67.",
+      "what_to_monitor": "New contract announcements and pre-earnings sentiment leading up to the February report.",
       "risk_level": "High",
       "relevance_score": "High",
-      "relevance_reason": "Captures significant debate regarding valuation multiples, high growth, and institutional portfolio adjustments.",
+      "relevance_reason": "Active debate among institutional forecasters, short sellers, and executive commentary drives heavy news attention.",
       "alert_tags": [
         "AI",
+        "Earnings",
         "Fund flows"
       ],
       "time_horizon": "Short term",
-      "confidence": "Medium",
+      "confidence": "High",
       "articles": [
         {
-          "title": "A 3% Position in Palantir Stock 4 Years Ago Could Be a Third of a Portfolio Today. Here's How Much I'd Keep. - The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNS3JKU2xEOURMWHlqNy1JZl9BelE1Z3FVWEprRDBJaE5RMmZYLU5GNE1VajF2d1RUVzhXQkg2SlNHZUxkcC1sS1hOdjBMWENmSFRBZG1iQjFFc0VVeF9jSzFERDdBN2tudlFxYmpzSDl4bWpBTmJGNEdoNnRtQWV5NGNUSm45ZGo3dTdZZEstY01LNnppbXNIckRuZTBmYTl5dFI4clE1b3dlSkg3T1ozZnMtV1d6VW5Tb3kyUjZOWE4zNkxGM2NYNE9IRjZ1S1NzMmZQX0VFM1dkcU9Mc1BQbk9B?oc=5",
-          "source": "The Motley Fool",
-          "published": "Sat, 26 Dec 2026 22:47:02 GMT"
+          "title": "PLTR Feb 2027 190.000 put (PLTR270205P00190000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1wU2lONUN5SDVtNkx5LTlLVlEtcUhhQjFjNG01eFdCYlZIc1pvOFJ2VzhkUm9WdGo1RE1rcnNxREhBWTRrWkdQYURZOXYxMTEtcXBhQkVpSUh2bGNWNE9oblpncVp1UQ?oc=5",
+          "source": "Yahoo! Finance Canada",
+          "published": "Mon, 28 Dec 2026 04:32:25 GMT"
         },
         {
-          "title": "What Palantir Technologies (PLTR) Doubters Overlooked - Simply Wall St",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQlBRYUZ2d2dzSTBJR3NKZXpVdlJWSy1rN0oxQlYxaWZQR1FaM0NEdFpmRW9kNUk3NGtJd215cmYwNGV5R21rU0hIZzVDSkM2WEhxWnVUaHNOZnFTeFJ0d3Q4aDhLQS1ob2NtMFZsZGdKY2tpR3l6Q2tLWlBleE4zbDU0anBEcTFnTmtMSTYxX2RWXzgxNlhOSjVuMmJpd2E4cXJ0ekZEX0RHcTl3NWY5OUU5c3ZHcjFhVFJxaFVtM1U1Y2FhbjJhaV91VdIB0AFBVV95cUxPOW44eDBvakFCV0taYjVDdnR2NW5aMUh1SFVDTnZERld4VTh2S2pWQ3pWQ0V4UUdma2dDeC1MYUdxeXJHT25FSThydFJObGN0WTRRYkxlbU1YZXVtRmJxLU9vRm1oXzdYRDJlY0pocVgyck1JSWpUQ3k2Q0lSeUdVYm9GZmpTQk40akUzUVFRZVpyZEtnUFJjR0JFOFFDYnEtc2Y3Z1VNZnU1OEU4Z2hYWW1yQ3g0b0dDMkdsUjA3LXQySGVGZGpTQUR6Q2p1SGlf?oc=5",
-          "source": "Simply Wall St",
-          "published": "Sun, 27 Dec 2026 04:12:32 GMT"
+          "title": "PLTR CEO Says AI Wealth Must Be Shared as Revenue Jumps 93% - GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaWJMbFFDeU1zckppcnc4ak1NSmlZODBFU3dtVWwyeTlwZUE5b2E2ajRsZDlqd1AzZk91MXFERlk0T0ZBWmkwaklpRnFXTmFydDJqMm11TVhJSVJFSUs3clNVMlpGZkZRd3psdWFvckxjWndHWmpmU0V0S3Z3YU5ENGhtV1NwbGtaSldieUlCQkVZNGN0REd0bV9aVGVSZw?oc=5",
+          "source": "GuruFocus",
+          "published": "Mon, 28 Dec 2026 07:22:45 GMT"
         },
         {
-          "title": "Michael Burry Sells NVDA, PLTR December 2026 Puts Amid Portfolio-Wide Cuts – Says He’s ‘Pulling Back’ On Risk - Stocktwits",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUV9xc3dFUnpsV0VBVURBYnkzM1ZRQWR5dUQwenkxejB0U0xscTUwTGJBeHVXejhjTWRCOV8wb1RUY01ZV1VXcGJlTmN1NXNqWGdwajZ6Ulo5T1A4dDRYam1zT3hkeFhVTFRreVJTN3FmVmozenh6LWU1aWF2MUZpbWNDWXZoaGwyNXVPbnVOU0xxLWJSNDhEYmdpeVlpbFBhU1Q0ZDljdWVzNkpLd3VEd3ZHR2g2WGtyTlFN?oc=5",
-          "source": "Stocktwits",
-          "published": "Sat, 26 Dec 2026 16:44:07 GMT"
+          "title": "Palantir (NASDAQ: PLTR) Stock Faces February Earnings Test As Contract Growth Slows And Investor Camps Divide - Foreign Policy Journal",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNGo0aWNVRWJ4bGxQbmZCRGVodnE0RE9JWTduUktnRzhnakVmcjJPcHdkNGtiM2tEY2h5ZnBKcC1lYUJDVm5uVllLbzJQb2JXRHZLQ2JxcXotSVFtS2RDdmlqVXhkZDlTWm16OVhqRGl6ZHY0WnRHZ2VqMnhBNDNFYjZ5TFdxREFoYkxXWlhtVTlhMlpDb0J5UzNGeXJQbVZzYW1sS0dXT0FkWFE0MFFYd0FDN2lfNEhDb0dKZ25ibm1WbVJ2LXVzTkwtXy1FN1A2T1ZjWFlRVWR1SFhwZDNDekNrZU5URU4xaVln?oc=5",
+          "source": "Foreign Policy Journal",
+          "published": "Sun, 27 Dec 2026 22:53:00 GMT"
         },
         {
-          "title": "Palantir Technologies Tokenized Stock (Robinhood) price today, PLTR to USD live price, marketcap and chart - CoinMarketCap",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObUpxQXF0c1A1bU1GYW5RN1NwaDlKWjdDZ2pEWUxFbTBJcktnWS1wVWc2d2o3X0pzNm5xNHpJYjhCNi03UEVwSldlSkMzUmxQbGRzazdaVG1weGNIbzFEeWhoMkQ2T1J2NmE3Yk5jejZjaE95R3lSZUxNU2Z1Q0tqR2E3V2U3X1RVdTRudlZR?oc=5",
-          "source": "CoinMarketCap",
-          "published": "Sat, 26 Dec 2026 11:24:34 GMT"
+          "title": "PLTR Dec 2026 190.000 call (PLTR261231C00190000) stock price, news, quote and history - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aNURtRkhRVGpQQ0lGR2NXNVNvNkVDQkM4M1hlVlg5cUNSdG5FSHNlNzVOTm5SdXAyRjY4aUtlOTZhZmw4T3F3ajNhQ1ptQnhYYVRsY0hUOWF3Q3hiVHlRYlBqTklUdw?oc=5",
+          "source": "Yahoo Finance UK",
+          "published": "Sun, 27 Dec 2026 22:07:06 GMT"
         },
         {
-          "title": "Palantir Stock Near Record: Can 55% Growth Justify 81x Earnings? - TradingKey",
-          "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQaGd3YmNNdU4xNUpuQzl3WVplNC1UVWtFMUl1eEg3bTZ2djBfWTAzcUVZdmxScGpXSWJLaDdILWJKa3VqeFYyTld0RjhlcVI1YU1IUUVvWl93dGd3R0lrMXlPY0dKa2RDRmVPSE1vdlF2bmZjV05FZkFNYXhqNXRCaVpYcWU0NHVnSnRHWDFpNl9uRjh0Nm5iTEktbi1CbHpxYXNkR2trekY1V2F4YjZ6ZUV2MHpSeXFpcTRWMHFWaWpvWHJCeW5ySFB0X3kwNVFTTE9EWDhWZ0g0SVhqVUd5MTNyY1UxYklreWhIS0RpUGVxcVFOT1ZZLXhsa2JXM1hFcmx4N3lJc0NrRkxTLWM3a09JT0UyWlBfdDM1bUlBNW43Tm1kRFlhSFRDTnNVUDhsQ2l2Uw?oc=5",
-          "source": "TradingKey",
-          "published": "Sat, 26 Dec 2026 12:01:27 GMT"
+          "title": "$PLTR 270115 200.00P$ - Moomoo",
+          "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPeWpJY01DU0Fod0F2SnN0bi1zSXZtNThaaUprRVVkQ1VJWEdpeUdXQnV3b2cwTUg5akJLYlc2ZHlJbjFDSmZBaGhxcXFxZHJYTkFid1F4cWpMOWlXMFB4OXhWNzVKZnQ4T2JOYTFsYndoX0dpbFVqTFdGQ04zTEI0bXZMRnVnZDA4X3pkNW5XNkRRdU11M1NBZWlKUnc1cEI3UlpNVEFydWZWTkRQWnpMd253QVNhZVljeU1iVUZMLU5HZjdQMHo2N0xFSHlET3VUSko3X1FBWGJFVnhCQU9reDFWU0RTZU9tM2hRSEtFVHVUWXBuNTBJSzFmS3d1TXR4UUZsWVppMUZram5ObHR2Z19oWWZqQWp5eHNmcXA3S0kzblFnWEg2TmxQOFNOaUVoODk2Z2gzaGc2blZ4bVo5SUNoVUR1a2tDZDJ1SUNKX0tNOVZocHhON21OSXdyTWhhRGNJMlVYRFZEN3c?oc=5",
+          "source": "Moomoo",
+          "published": "Sun, 27 Dec 2026 16:15:30 GMT"
         },
         {
-          "title": "Jensen Huang Says AI Models Need to Be ‘Practically Free’ to Keep Us Safe as Cybersecurity Threats Mount - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPME1wcnFONG9YVVVrRHVsajBtNHphcGIwbVRsUkYyOUVyR3NFNHhzUVpVdW9OaldQNlpOSG4tR3l6am9WTmFqLXF2WEQxX3Z2bmJNVkJraW5ic0Z2ZDJWS2pTUlZKLXJKdExEX3BRbTBfTTVzNmFfVm9id3BoYzY2cUpNTDNQOElxMS01S0t4YWgtcGtNN0E?oc=5",
+          "title": "JPMorgan Sees Palantir at $262. Michael Burry Is Short. New Contracts Will Settle It - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNl9pTnhhVFZleG0yLWFnMHM2Nm1JNXdtNHMzWnRINEgxcy1uMUtwRnBadkp4OUJvcGJ1b0EtY2YtTEtmTlN3NjM3cG5QOHlmSzN2aGIzXy1Eb3UxSmxKTms1WDdtOHRGODlMTHhuLXdRZXkyc3NkNmVzTXhXNG41a1kzaGx6TTFOdGRoUVRkZjh1OU5qbS1zdnRsbGhJZkRf?oc=5",
           "source": "Yahoo Finance",
-          "published": "Sat, 26 Dec 2026 22:30:05 GMT"
+          "published": "Sun, 27 Dec 2026 15:36:11 GMT"
         },
         {
-          "title": "T. Rowe Nearly Tripled Its Palantir (PLTR) Stake, to $4.6B - FourWeekMBA",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Ha2lXaFd6ejNYamxMdlFkc1ctVkE5MzY2eVBqYVMtajdiaDAxZWVtXzNvMzdqZ3FyR0tsQ1FkOXpja0syMDVtbG1KQW4yUElBNTVIbVVDTHdBQVI5ODZ5NzRNcThvOW1yZG5WeDhXbkhLN3Y2?oc=5",
-          "source": "FourWeekMBA",
-          "published": "Sat, 26 Dec 2026 15:45:01 GMT"
+          "title": "PLTR May 2027 185.000 put (PLTR270521P00185000) stock price, news, quote and history - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CaEt5dlJqb3ExcG41X3Q5M042cU5xZVRTYno0UmRyRWJ5dmFQNUczWmI3WTBQNEJ3ZGJqeHVFdjhjT0c1ZjlLN2JOYVBJNFBEQUc1bHB6RlRVMkluYThsUFdyVzRnQQ?oc=5",
+          "source": "Yahoo Finance UK",
+          "published": "Sun, 27 Dec 2026 13:18:24 GMT"
         },
         {
-          "title": "Palantir (PLTR) Spends $40,000 a Day on Its CEO’s Own Jet - FourWeekMBA",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lcHM3dEppMkhwTFdsazNuNnRqZ0xwM2FWZ2kyTXNVdHo4Mm55Zk9UNTRRZ0EyYk5rajdvdE0teXQtdG9mdEQ4YkNsQmU2NkdidXJHVXA1RHlkTXZyOEQzVnUwMmgzbU44dE9ORQ?oc=5",
-          "source": "FourWeekMBA",
-          "published": "Sat, 26 Dec 2026 21:21:39 GMT"
+          "title": "PLTR May 2027 195.000 put (PLTR270521P00195000) stock price, news, quote and history - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YMHFEOVBPNDVoR1ZuSmxsXzBiTWs2VjNBWGd3ckRZTTdCRDJieEdUcVdPY0RmYkxSOG9Fa0NOdk42TE95Z0dxYUtMOFZsSHZVZjNoYm5wMXpKWFR3djIyNDVvRXpEQQ?oc=5",
+          "source": "Yahoo Finance UK",
+          "published": "Sun, 27 Dec 2026 08:29:18 GMT"
         }
       ]
     }
